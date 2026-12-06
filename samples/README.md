@@ -24,7 +24,7 @@ waits, temp files, autovacuum and recovery conflicts logged.
 | `postgresql.log` | `pg1`, stderr |
 | `postgresql.csv` | `pg1`, the same log as csvlog |
 | `postgresql.json` | `pg1`, the same log as jsonlog |
-| `syslog-rsyslog-debian.log` | `pg1`, the same log through rsyslog |
+| `syslog-rsyslog-debian.log` | `pg1`, the same log through rsyslog, plus the lines of the point-in-time restore instance run on the same host |
 | `postgresql.log.gz`, `.log.zst`, `.tar.gz`, `.zip` | `postgresql.log` compressed and archived |
 | `postgresql-pg2.log`, `postgresql-pg3.log` | the two other members, stderr |
 | `pitr-postgresql.log` | the instance of the point-in-time restore, stopped by a missing WAL |
