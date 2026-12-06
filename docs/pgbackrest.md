@@ -205,7 +205,7 @@ Example:
 ## HTML report
 
 !!! tip "Demo"
-    **[Open the demo on a pgBackRest lab run →](https://alain-l.github.io/quellog/demo.html?demo=pgbackrest)**: a PostgreSQL log and pgBackRest's own logs, analyzed in your browser.
+    **[Open the demo on its pgBackRest section →](https://alain-l.github.io/quellog/demo.html?demo=pgbackrest)**: a lab cluster's PostgreSQL logs and pgBackRest's own logs (`samples/`), analyzed in your browser.
 
 ![pgBackRest stanzas](img/pgbackrest-overview.png)
 

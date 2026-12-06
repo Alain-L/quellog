@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file.
 
 ### Added
 - **The browser demo reads pgBouncer logs**: dropped alone or together with PostgreSQL, pgBackRest or Patroni logs, a pgBouncer log gives the pooler report the command line gives; it used to be refused. Split periods stay PostgreSQL's alone, as on the command line.
+- **One example in the browser demo, the whole of `samples/`**: "See example report" now opens the lab cluster of `samples/` (three PostgreSQL members, pgBouncer, pgBackRest and Patroni, 25 files), every section of the report filled from one run. It replaces the three separate examples; `?demo=pgbouncer`, `?demo=pgbackrest` and `?demo=patroni` open it on their section.
 
 ### Fixed
 - **pgBackRest's own logs dropped together in the browser demo**: read as several files, they were not named, so the report listed none of them and a failure's detail lines (`repo1: [FileOpenError] …`) were not joined to it; `archive-get` failures and missing segments were also miscounted. Each file is now named as on the command line, and the report is the command line's.

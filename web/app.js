@@ -75,19 +75,14 @@ const main = document.getElementById('main');
 // Setup drag and drop with processFile callback
 setupDragDrop(dropZone, fileInput, processFile);
 
-// Wire the bundled-demo entry points (standalone build only). The sample
-// log is injected by web/standalone.go into window.DEMO_LOG_ZST_B64; when
-// it is absent (unbundled dev page) the button stays hidden. The ?demo
-// URL param auto-loads the example once the wasm is ready, for shareable
-// links; ?demo=pgbackrest loads the pgBackRest example, ?demo=patroni the
-// Patroni one.
+// Wire the bundled demo (standalone build only): the samples/ cluster,
+// injected by web/standalone.go into window.DEMO_FILES; when it is absent
+// (unbundled dev page) the link stays hidden. The ?demo URL param
+// auto-loads it once the wasm is ready, for shareable links; ?demo=pgbouncer,
+// ?demo=pgbackrest or ?demo=patroni opens it on that section.
 const demoBtn = document.getElementById('demoBtn');
-if (demoBtn && window.DEMO_LOG_ZST_B64) {
+if (demoBtn && window.DEMO_FILES?.length) {
     demoBtn.style.display = '';
-    const pgbr = document.getElementById('demoPgbr');
-    if (pgbr && window.DEMO_PGBR_ZST_B64) pgbr.style.display = '';
-    const patroni = document.getElementById('demoPatroni');
-    if (patroni && window.DEMO_PATRONI?.length) patroni.style.display = '';
     const m = location.search.match(/[?&]demo(?:=(\w+))?\b/);
     if (m) {
         (async function () {
@@ -130,33 +125,17 @@ function byteContent(content) {
     return content instanceof Uint8Array || Array.isArray(content);
 }
 
-// Load the bundled example log — the standalone "See example report"
-// button and the ?demo URL param. The sample ships zstd-compressed +
-// base64 in window.DEMO_LOG_ZST_B64 (injected by web/standalone.go);
-// decompress it with the same fzstd path used for the wasm payload, then
-// run the normal analysis pipeline so the demo behaves exactly like a
-// dropped file. Absent in the unbundled dev page → the button stays hidden.
+// Load the bundled example: the samples/ cluster's files, each zstd +
+// base64 in window.DEMO_FILES (injected by web/standalone.go), read as the
+// CLI reads its arguments, so the demo behaves exactly like dropped files.
+// kind, from the ?demo param, names the section to open on.
 async function loadDemo(kind) {
     if (!wasmReady && !window.wasmReady) { alert('WASM not ready'); return; }
-    if (kind === 'patroni') {
-        // Several files, as given to the CLI: a Patroni log per member.
-        const files = window.DEMO_PATRONI || [];
-        if (!files.length) { alert('No example log is bundled in this build.'); return; }
-        await runAnalysis(() => files.map(f => unzstd(Uint8Array.from(atob(f.b64), c => c.charCodeAt(0)).buffer)),
-            `${files.length} files`, 0, files.map(f => f.name));
-        scrollToSection('patroni');
-        return;
-    }
-    const pgbr = kind === 'pgbackrest';
-    const b64 = pgbr ? window.DEMO_PGBR_ZST_B64 : window.DEMO_LOG_ZST_B64;
-    if (!b64) { alert('No example log is bundled in this build.'); return; }
-    const name = (pgbr ? window.DEMO_PGBR_NAME : window.DEMO_LOG_NAME) || 'demo.log';
-    await runAnalysis(() => {
-        const zst = Uint8Array.from(atob(b64), c => c.charCodeAt(0));
-        return unzstd(zst.buffer);
-    }, name, 0);
-    // The pgBackRest example opens on its section.
-    if (pgbr) scrollToSection('pgbackrest');
+    const files = window.DEMO_FILES || [];
+    if (!files.length) { alert('No example log is bundled in this build.'); return; }
+    await runAnalysis(() => files.map(f => unzstd(Uint8Array.from(atob(f.b64), c => c.charCodeAt(0)).buffer)),
+        `${files.length} files`, 0, files.map(f => f.name));
+    if (['pgbouncer', 'pgbackrest', 'patroni'].includes(kind)) scrollToSection(kind);
 }
 
 // scrollToSection brings a section to the top, below the sticky header.
