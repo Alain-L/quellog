@@ -100,7 +100,7 @@ func parseFromReader(parser LogParser, r io.Reader, out chan<- []LogEntry) error
 	case *JsonParser:
 		return p.parseReader(r, out)
 	case *StderrParser:
-		return p.parseReader(r, out)
+		return p.parseStream(r, out)
 	default:
 		return fmt.Errorf("unsupported parser type: %T", p)
 	}

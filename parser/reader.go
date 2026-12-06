@@ -19,7 +19,7 @@ func ParseFromReader(r io.Reader, format string, out chan<- []LogEntry) error {
 		return p.parseReader(r, out)
 	case "stderr", "log":
 		p := &StderrParser{}
-		return p.parseReader(r, out)
+		return p.parseStream(r, out)
 	case "patroni":
 		skipped, err := (&PatroniParser{}).parseReader(r, out)
 		warnSkippedPatroni("", skipped)
@@ -62,6 +62,11 @@ func DetectFormatFromContent(sample string) string {
 // linear memory leaked under tinygo gc=leaking on big JSON/CSV files.
 func ParseFromBytesStream(data []byte, format string, out chan<- []LogEntry) error {
 	if format == "stderr" || format == "log" {
+		// Syslog takes the per-PID reader, as in Parse: the byte parser
+		// does not reassemble [N-k] continuation lines.
+		if f := detectSyslogFormat(data[:min(len(data), 64<<10)]); f != SyslogNone {
+			return parseSyslogReader(bytes.NewReader(data), f, out)
+		}
 		p := &StderrParser{}
 		return p.parseFromBytes(data, out)
 	}

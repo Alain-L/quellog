@@ -6,6 +6,7 @@ import (
 	"io"
 	"os"
 	"os/exec"
+	"path/filepath"
 	"strings"
 	"testing"
 )
@@ -121,5 +122,39 @@ func TestRegression_StdinInput(t *testing.T) {
 		}
 	} else {
 		t.Error("missing 'locks' section in stdin output")
+	}
+}
+
+// TestRegression_SyslogWhateverThePackaging pins that a syslog log gives
+// the same report compressed or on stdin as plain. Those paths read a
+// stream, and used to skip the per-PID syslog reader: the [N-k]
+// continuation lines were left as entries of their own, and the queries
+// whose text starts on one were lost (1385 → 181 on syslog_rfc5424.log).
+func TestRegression_SyslogWhateverThePackaging(t *testing.T) {
+	for _, name := range []string{"syslog.log", "syslog_bsd.log", "syslog_rfc5424.log"} {
+		t.Run(name, func(t *testing.T) {
+			plain := "testdata/" + name
+			data := mustRead(t, plain)
+			want := jsonOf(runJSON(t, plain))
+			dir := t.TempDir()
+			gz := filepath.Join(dir, name+".gz")
+			zst := filepath.Join(dir, name+".zst")
+			if err := os.WriteFile(gz, gzipBytes(t, data), 0o644); err != nil {
+				t.Fatal(err)
+			}
+			if err := os.WriteFile(zst, zstdBytes(t, data), 0o644); err != nil {
+				t.Fatal(err)
+			}
+			variants := map[string]map[string]any{
+				"gzip":  runJSON(t, gz),
+				"zstd":  runJSON(t, zst),
+				"stdin": runJSONWithStdin(t, data),
+			}
+			for variant, doc := range variants {
+				if got := jsonOf(doc); got != want {
+					t.Errorf("%s report differs from the plain file's", variant)
+				}
+			}
+		})
 	}
 }
