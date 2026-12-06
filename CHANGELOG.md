@@ -4,10 +4,14 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Added
+- **The browser demo reads pgBouncer logs**: dropped alone or together with PostgreSQL, pgBackRest or Patroni logs, a pgBouncer log gives the pooler report the command line gives; it used to be refused. Split periods stay PostgreSQL's alone, as on the command line.
+- **One example in the browser demo, the whole of `samples/`**: "See example report" now opens the lab cluster of `samples/` (three PostgreSQL members, pgBouncer, pgBackRest and Patroni, 25 files), every section of the report filled from one run. It replaces the three separate examples; `?demo=pgbouncer`, `?demo=pgbackrest` and `?demo=patroni` open it on their section.
+
 ### Fixed
+- **pgBackRest's own logs dropped together in the browser demo**: read as several files, they were not named, so the report listed none of them and a failure's detail lines (`repo1: [FileOpenError] …`) were not joined to it; `archive-get` failures and missing segments were also miscounted. Each file is now named as on the command line, and the report is the command line's.
 - **Misleading "No data available" in the HTML report**: an empty section only said "Check: `log_checkpoints = on`", even when the setting was on and a filter had left the section empty (`--dbname` also drops instance-level entries such as checkpoints). It now adds "The filters can leave it empty." (#7).
 - **No connection count with `--dbname`, `--dbuser` or `--appname`**: PostgreSQL logs `connection received` before it knows the database, user or application (`db=[unknown]`), so the filter dropped it and the connection report was missing (no CONNECTIONS & SESSIONS section in text, "No data available" in HTML). The line is now kept when a later line of the same session passes the filter (#7).
-
 - **Syslog logs lost most of their queries when compressed, piped or opened in the browser demo**: a `.gz` or `.zst` syslog log, one read from standard input, or one dropped on the demo page was read line by line, so the lines PostgreSQL numbers `[N-2]`, `[N-3]`… were not joined back to their message, and a query whose text starts on such a line was lost (181 queries instead of 1385 on a test log). These inputs now reassemble the message per process, as a plain file does, and give the same report.
 - **rsyslog's `#011` in query texts**: rsyslog, the default syslog daemon of Debian and Red Hat, writes the tab that indents a multi-line query as `#011`. It stayed in the query text, so `select abalance, #011 bid` was reported apart from the same query read from the stderr or CSV log, under another ID, and a query starting on a new line was filed under no type. The tab is now restored, and real captures from stock Debian and Rocky servers are part of the tests.
 

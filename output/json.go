@@ -2087,7 +2087,7 @@ type sectionStreamer interface {
 // ExportJSONString returns the JSON export as a string instead of printing.
 // This is useful for WASM and other contexts where stdout is not available.
 func ExportJSONString(m analysis.AggregatedMetrics, sections []string) (string, error) {
-	return ExportJSONStringWithMeta(m, nil, sections, false, nil, false)
+	return ExportJSONStringWithMeta(m, nil, nil, false, sections, false, nil, false)
 }
 
 // MetaInfo contains optional metadata about the parsing process.
@@ -2100,16 +2100,23 @@ type MetaInfo struct {
 }
 
 // ExportJSONStringWithMeta returns the JSON export with optional metadata,
-// and the "pgbackrest" key when pbr is non-empty.
+// the "pgbackrest" key when pbr is non-empty and the "pgbouncer" key when
+// pgb is. pgbOnly marks a pure pgBouncer run, as in ExportHTMLCombined.
 // Uses streaming encoder to avoid triple buffering (map + []byte + string).
 // When compact is true, outputs JSON without indentation (smaller, lower memory).
-func ExportJSONStringWithMeta(m analysis.AggregatedMetrics, pbr []analysis.PgBackRestMetrics, sections []string, full bool, meta *MetaInfo, compact bool) (string, error) {
+func ExportJSONStringWithMeta(m analysis.AggregatedMetrics, pbr []analysis.PgBackRestMetrics, pgb []analysis.PgBouncerMetrics, pgbOnly bool, sections []string, full bool, meta *MetaInfo, compact bool) (string, error) {
 	data := buildJSONData(m, sections, full)
 	if meta != nil {
 		data["meta"] = meta
 	}
 	if len(pbr) > 0 {
 		data["pgbackrest"] = pgBackRestJSONList(pbr)
+	}
+	if len(pgb) > 0 {
+		data["pgbouncer"] = pgbouncerJSON(pgb)
+	}
+	if pgbOnly {
+		data["pgbouncer_only"] = true
 	}
 
 	// Section-by-section streaming into a buffer (same path as ExportJSONCombined).

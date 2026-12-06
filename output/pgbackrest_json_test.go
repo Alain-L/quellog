@@ -14,7 +14,7 @@ import (
 // "pgbackrest" key when it is empty, as for the CLI.
 func TestExportJSONStringWithMeta_PgBackRest(t *testing.T) {
 	meta := &MetaInfo{Format: "stderr", Entries: 3}
-	got, err := ExportJSONStringWithMeta(analysis.AggregatedMetrics{}, []analysis.PgBackRestMetrics{{Stanza: "demo", LinesRead: 5}}, []string{"all"}, true, meta, true)
+	got, err := ExportJSONStringWithMeta(analysis.AggregatedMetrics{}, []analysis.PgBackRestMetrics{{Stanza: "demo", LinesRead: 5}}, nil, false, []string{"all"}, true, meta, true)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -29,7 +29,7 @@ func TestExportJSONStringWithMeta_PgBackRest(t *testing.T) {
 		t.Errorf("meta = %v, pgbackrest = %v; want format stderr and the demo stanza", doc.Meta, doc.PgBackRest)
 	}
 
-	got, err = ExportJSONStringWithMeta(analysis.AggregatedMetrics{}, nil, []string{"all"}, true, meta, true)
+	got, err = ExportJSONStringWithMeta(analysis.AggregatedMetrics{}, nil, nil, false, []string{"all"}, true, meta, true)
 	if err != nil || strings.Contains(got, `"pgbackrest"`) || !strings.Contains(got, `"meta"`) {
 		t.Errorf("empty pbr: err %v, got %s; want meta and no pgbackrest key", err, got)
 	}

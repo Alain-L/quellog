@@ -169,46 +169,28 @@ func main() {
 	}
 	fmt.Printf("  app.bundle.js: %d bytes (pre-bundled)\n", len(appJS))
 
-	// Optional bundled demo log (zstd-compressed, base64-embedded) powering the
-	// standalone "See example report" button and the ?demo URL param. Absent →
-	// the button stays hidden in the generated page.
-	demoB64 := ""
-	demoName := "demo.json"
-	if demoZst, err := readBinary("demo-sample.json.zst"); err == nil {
-		demoB64 = base64.StdEncoding.EncodeToString(demoZst)
-		fmt.Printf("  demo-sample.json.zst: %d (zstd) → %d (b64)\n", len(demoZst), len(demoB64))
-	} else {
-		fmt.Println("  demo-sample.json.zst: not found — demo button disabled")
+	// The bundled example: the samples/ cluster, every file the README's
+	// "everything" command gives the CLI, zstd-compressed and base64-embedded.
+	// It powers the "See example report" link and the ?demo URL param. No
+	// file → the link stays hidden in the generated page.
+	var demo []map[string]string
+	var demoPaths []string
+	for _, pattern := range []string{"postgresql*.log", "pitr-postgresql.log", "pgbouncer.log", "pgbackrest-*.log", "patroni-*.log"} {
+		paths, _ := filepath.Glob(filepath.Join(webDir, "..", "samples", pattern))
+		demoPaths = append(demoPaths, paths...)
 	}
-	// A second example for the pgBackRest section: a lab run made for it
-	// (web/demo-pgbackrest-lab.sh), PostgreSQL's logs and pgBackRest's own
-	// concatenated. Each pgBackRest line is written once (archive-push to the
-	// console only, archive-get to its file): a line written in both would
-	// count twice once concatenated.
-	pgbrB64 := ""
-	if pgbrZst, err := readBinary("demo-pgbackrest.log.zst"); err == nil {
-		pgbrB64 = base64.StdEncoding.EncodeToString(pgbrZst)
-		fmt.Printf("  demo-pgbackrest.log.zst: %d (zstd) → %d (b64)\n", len(pgbrZst), len(pgbrB64))
-	} else {
-		fmt.Println("  demo-pgbackrest.log.zst: not found — pgBackRest example disabled")
-	}
-	// A third example for the Patroni section: a lab run of three members,
-	// each one's Patroni log and PostgreSQL log as its own file, as given
-	// to the CLI.
-	var patroniDemo []map[string]string
-	paths, _ := filepath.Glob(filepath.Join(webDir, "demo-patroni", "*.zst"))
-	for _, p := range paths {
-		zst, err := os.ReadFile(p)
+	demoSize := 0
+	for _, p := range demoPaths {
+		b64, _, err := zstdBase64File(p)
 		if err != nil {
-			continue
+			fmt.Fprintf(os.Stderr, "ERROR: %v\n", err)
+			os.Exit(1)
 		}
-		patroniDemo = append(patroniDemo, map[string]string{
-			"name": strings.TrimSuffix(filepath.Base(p), ".zst"),
-			"b64":  base64.StdEncoding.EncodeToString(zst),
-		})
+		demo = append(demo, map[string]string{"name": filepath.Base(p), "b64": b64})
+		demoSize += len(b64)
 	}
-	patroniJSON, _ := json.Marshal(patroniDemo)
-	fmt.Printf("  demo-patroni: %d files → %d (json)\n", len(patroniDemo), len(patroniJSON))
+	demoJSON, _ := json.Marshal(demo)
+	fmt.Printf("  samples: %d files → %d (b64)\n", len(demo), demoSize)
 
 	// 3. Read HTML template
 	fmt.Println("\n[3/5] Reading HTML template...")
@@ -231,12 +213,8 @@ func main() {
 const WASM_ZST_B64="%s";
 const FZSTD_GZ_B64="%s";
 
-// Bundled example log (empty when none was committed → demo button stays hidden)
-window.DEMO_LOG_ZST_B64="%s";
-window.DEMO_LOG_NAME="%s";
-window.DEMO_PGBR_ZST_B64="%s";
-window.DEMO_PGBR_NAME="pgbackrest-demo.log";
-window.DEMO_PATRONI=%s;
+// Bundled example: the samples/ cluster, one entry per file (empty → the link stays hidden)
+window.DEMO_FILES=%s;
 
 // Decompress and eval fzstd
 (function(){
@@ -284,7 +262,7 @@ window.reinitWasm=async function(){
         alert('WASM initialization failed: '+e.message);
     }
 })();
-`, uplotJS, wasmB64, fzstdB64, demoB64, demoName, pgbrB64, patroniJSON, wasmExecMin)
+`, uplotJS, wasmB64, fzstdB64, demoJSON, wasmExecMin)
 
 	// Extract body content from template, delimited by the explicit QL:BODY
 	// markers (kept in sync with output/html.go).

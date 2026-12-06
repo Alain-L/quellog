@@ -7,7 +7,7 @@ import (
 )
 
 // ParseFromReader parses log content from an io.Reader using the specified format.
-// Supported formats: "csv", "json", "stderr", "patroni"
+// Supported formats: "csv", "json", "stderr", "patroni", "pgbouncer"
 // Returns error if format is unknown.
 func ParseFromReader(r io.Reader, format string, out chan<- []LogEntry) error {
 	switch format {
@@ -20,6 +20,8 @@ func ParseFromReader(r io.Reader, format string, out chan<- []LogEntry) error {
 	case "stderr", "log":
 		p := &StderrParser{}
 		return p.parseStream(r, out)
+	case "pgbouncer":
+		return (&PgBouncerParser{}).parseReader(r, out)
 	case "patroni":
 		skipped, err := (&PatroniParser{}).parseReader(r, out)
 		warnSkippedPatroni("", skipped)
