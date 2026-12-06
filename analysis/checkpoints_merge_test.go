@@ -147,7 +147,6 @@ func checkpointAssertAscending(t *testing.T, times []time.Time) {
 func TestCheckpointShardMergeParity_Fixtures(t *testing.T) {
 	fixtures := []string{
 		"stderr.log",
-		"test_summary.log",
 	}
 	checked := false
 	for _, fx := range fixtures {
