@@ -34,8 +34,6 @@ reports/
 
 # Test data
 !test/testdata/**
-# Test fixture generation (local only, fixtures are committed)
-test/generate/
 retroengineering/
 out.html
 *.prof
