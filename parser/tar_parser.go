@@ -388,7 +388,7 @@ func routeStderrStream(full io.Reader, prefixLen int, out chan<- []LogEntry) err
 	if workers := parallelWorkers(); workers >= 2 && prefixLen == 0 {
 		return parser.parseStreamParallel(full, workers, out)
 	}
-	return parser.parseReader(full, out)
+	return parser.parseStream(full, out)
 }
 
 // parseLogArchiveEntry parses a text-log archive member (a ".log" or rotated

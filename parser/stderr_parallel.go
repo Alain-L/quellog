@@ -370,13 +370,10 @@ var streamChunkPool = sync.Pool{
 func (p *StderrParser) parseStreamParallel(r io.Reader, workers int, out chan<- []LogEntry) error {
 	// The stream can't seek: sample the head for format detection, then
 	// replay the sample ahead of the remainder.
-	sample := make([]byte, 64<<10)
-	n, err := io.ReadFull(r, sample)
-	if err != nil && err != io.ErrUnexpectedEOF && err != io.EOF {
+	sample, full, err := sampleStream(r)
+	if err != nil {
 		return err
 	}
-	sample = sample[:n]
-	full := io.MultiReader(bytes.NewReader(sample), r)
 	if f := detectSyslogFormat(sample); f != SyslogNone {
 		return parseSyslogReader(full, f, out)
 	}

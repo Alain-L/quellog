@@ -378,7 +378,7 @@ func wrapCompressedParser(parser LogParser, codec compressionCodec) (LogParser, 
 				reachesStreamParallelSize(true, size) {
 				return p.parseStreamParallel(r, workers, out)
 			}
-			return p.parseReader(r, out)
+			return p.parseStream(r, out)
 		}), nil
 	default:
 		slog.Error("unsupported parser type for compressed files", "codec", codec.name, "parser_type", fmt.Sprintf("%T", parser))

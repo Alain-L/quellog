@@ -181,6 +181,33 @@ func (p *StderrParser) Parse(filename string, out chan<- []LogEntry) error {
 	return p.parseReader(WithProgress(file), out)
 }
 
+// parseStream parses a non-seekable stderr stream sequentially. Like Parse
+// does for a file, it routes a syslog stream to parseSyslogReader, which
+// reassembles the [N-k] continuation lines per PID: parseReader alone leaves
+// each of them as an entry of its own.
+func (p *StderrParser) parseStream(r io.Reader, out chan<- []LogEntry) error {
+	sample, full, err := sampleStream(r)
+	if err != nil {
+		return err
+	}
+	if f := detectSyslogFormat(sample); f != SyslogNone {
+		return parseSyslogReader(full, f, out)
+	}
+	return p.parseReader(full, out)
+}
+
+// sampleStream reads the 64 KB head of a stream for format detection and
+// returns it with a reader that replays it ahead of the remainder.
+func sampleStream(r io.Reader) ([]byte, io.Reader, error) {
+	sample := make([]byte, 64<<10)
+	n, err := io.ReadFull(r, sample)
+	if err != nil && err != io.ErrUnexpectedEOF && err != io.EOF {
+		return nil, nil, err
+	}
+	sample = sample[:n]
+	return sample, io.MultiReader(bytes.NewReader(sample), r), nil
+}
+
 // detectSyslogFormatFromFile reads a 64 KB sample from the file (without
 // consuming it for the caller — caller must seek back to 0 afterwards) and
 // runs the same detection used by the mmap path. Returns SyslogNone if
@@ -260,6 +287,11 @@ func parseSyslogReader(r io.Reader, format SyslogFormat, out chan<- []LogEntry) 
 		lineBytes := scanner.Bytes()
 		if len(lineBytes) == 0 {
 			continue
+		}
+		// rsyslog escapes a tab as #011: restore it, as syslog-ng writes
+		// it, or the marker stays in the query text and its normalization.
+		if bytes.Contains(lineBytes, []byte(syslogTabMarker)) {
+			lineBytes = bytes.ReplaceAll(lineBytes, []byte(syslogTabMarker), []byte{'\t'})
 		}
 		lineStr := string(lineBytes)
 		_, message, ok := parseLine(lineStr)
