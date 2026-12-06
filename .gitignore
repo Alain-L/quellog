@@ -34,11 +34,6 @@ reports/
 
 # Test data
 !test/testdata/**
-test/testdata/cloud/
-test/testdata/cnpg/
-test/testdata/error_classes/
-# Test fixture generation (local only, fixtures are committed)
-test/generate/
 retroengineering/
 out.html
 *.prof

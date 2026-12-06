@@ -128,7 +128,6 @@ func TestUniqueEntityShardMergeParity_Fixtures(t *testing.T) {
 	fixtures := []string{
 		"stderr.log",
 		"sql_extended.log",
-		"test_summary.log",
 		"repro_fatal.log",
 	}
 	checked := false

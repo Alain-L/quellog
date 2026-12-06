@@ -3,10 +3,12 @@ package quellog_test
 import (
 	"bytes"
 	"encoding/json"
+	"fmt"
 	"io"
 	"os"
 	"os/exec"
 	"path/filepath"
+	"sort"
 	"strings"
 	"testing"
 )
@@ -156,5 +158,127 @@ func TestRegression_SyslogWhateverThePackaging(t *testing.T) {
 				}
 			}
 		})
+	}
+}
+
+// syslogQueries maps each query ID of doc's SQL report to its count.
+func syslogQueries(doc map[string]any) map[string]float64 {
+	counts := map[string]float64{}
+	sp, _ := doc["sql_performance"].(map[string]any)
+	queries, _ := sp["queries"].([]any)
+	for _, q := range queries {
+		m := q.(map[string]any)
+		counts[m["id"].(string)] = m["count"].(float64)
+	}
+	return counts
+}
+
+// TestRegression_SyslogRealCaptures runs the real syslog captures of
+// testdata/syslog_real/ (stock Debian and Rocky servers, rsyslog and
+// syslog-ng). Each gives the same report plain, compressed and on stdin,
+// and the queries of the stderr log written during the same run, with
+// their IDs: rsyslog's #011 tab escape must not reach the query text. In
+// debian-rsyslog journald dropped a few messages on their way to rsyslog,
+// so its syslog queries need only be found in the stderr log.
+func TestRegression_SyslogRealCaptures(t *testing.T) {
+	captures := []struct {
+		name     string
+		complete bool
+	}{
+		{"debian-rsyslog", false},
+		{"debian-syslogng", true},
+		{"rocky-rsyslog", true},
+	}
+	for _, c := range captures {
+		t.Run(c.name, func(t *testing.T) {
+			dir := filepath.Join("testdata/syslog_real", c.name)
+			plain := filepath.Join(dir, "syslog.log")
+			data := mustRead(t, plain)
+			doc := runJSON(t, plain)
+			want := jsonOf(doc)
+
+			tmp := t.TempDir()
+			gz := filepath.Join(tmp, "syslog.log.gz")
+			zst := filepath.Join(tmp, "syslog.log.zst")
+			if err := os.WriteFile(gz, gzipBytes(t, data), 0o644); err != nil {
+				t.Fatal(err)
+			}
+			if err := os.WriteFile(zst, zstdBytes(t, data), 0o644); err != nil {
+				t.Fatal(err)
+			}
+			variants := map[string]map[string]any{
+				"gzip":  runJSON(t, gz),
+				"zstd":  runJSON(t, zst),
+				"stdin": runJSONWithStdin(t, data),
+			}
+			for variant, vdoc := range variants {
+				if got := jsonOf(vdoc); got != want {
+					t.Errorf("%s report differs from the plain file's", variant)
+				}
+			}
+
+			got := syslogQueries(doc)
+			ref := syslogQueries(runJSON(t, filepath.Join(dir, "stderr.log")))
+			for id, n := range got {
+				if ref[id] != n {
+					t.Errorf("query %s: %v in syslog, %v in stderr", id, n, ref[id])
+				}
+			}
+			if c.complete && len(got) != len(ref) {
+				t.Errorf("%d queries in syslog, %d in stderr", len(got), len(ref))
+			}
+		})
+	}
+}
+
+// TestRegression_CNPGKubectlLogs pins the report of a real CloudNativePG
+// pod log (kubectl logs, JSON records mixed with instance-manager lines).
+func TestRegression_CNPGKubectlLogs(t *testing.T) {
+	doc := runJSON(t, "testdata/cnpg/cnpg-audit-lab.jsonl")
+	if got := numberAt(doc, "summary", "total_logs"); got != 1337 {
+		t.Errorf("total_logs = %v, want 1337", got)
+	}
+	if got := numberAt(doc, "sql_performance", "total_queries_parsed"); got != 1289 {
+		t.Errorf("queries = %v, want 1289", got)
+	}
+	if got := eventCounts(doc)["ERROR"]; got != 2 {
+		t.Errorf("errors = %v, want 2", got)
+	}
+}
+
+// errorPatterns lists the ID, SQLSTATE class and count of each error
+// pattern of an --errors report, and counts the patterns per class.
+func errorPatterns(doc map[string]any) (patterns string, perClass map[string]int) {
+	var list []string
+	perClass = map[string]int{}
+	top, _ := doc["top_events"].([]any)
+	for _, e := range top {
+		m := e.(map[string]any)
+		class, _ := m["sql_state_class"].(string)
+		list = append(list, fmt.Sprintf("%v/%s/%v", m["id"], class, m["count"]))
+		perClass[class]++
+	}
+	sort.Strings(list)
+	return strings.Join(list, " "), perClass
+}
+
+// TestRegression_ErrorClassesWhateverTheFormat runs the same nine errors
+// logged by a real PostgreSQL as CSV, JSON, stderr with %e in the prefix
+// and stderr with log_error_verbosity = verbose: each gives the same
+// SQLSTATE classes. The verbose log keeps the SQLSTATE ahead of the
+// message, so its patterns get other IDs: only the classes are compared.
+func TestRegression_ErrorClassesWhateverTheFormat(t *testing.T) {
+	ref, refClasses := errorPatterns(mustJSON(t, runHarness(t, false, "testdata/error_classes/error_classes.csv", "--errors", "--json")))
+	if len(refClasses) == 0 {
+		t.Fatal("no error pattern read from error_classes.csv")
+	}
+	for _, f := range []string{"error_classes.json", "error_classes_loglineprefix.log", "error_classes_verbose.log"} {
+		got, classes := errorPatterns(mustJSON(t, runHarness(t, false, filepath.Join("testdata/error_classes", f), "--errors", "--json")))
+		if jsonOf(classes) != jsonOf(refClasses) {
+			t.Errorf("%s: classes %v, want %v as in the CSV log", f, classes, refClasses)
+		}
+		if f != "error_classes_verbose.log" && got != ref {
+			t.Errorf("%s: patterns %s, want %s as in the CSV log", f, got, ref)
+		}
 	}
 }

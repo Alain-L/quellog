@@ -1,0 +1,10 @@
+FROM docker.io/library/rockylinux:9
+RUN dnf -y module enable postgresql:16 \
+    && dnf -y install systemd postgresql-server postgresql-contrib rsyslog && dnf clean all \
+    && su postgres -c "initdb -D /var/lib/pgsql/data" \
+    && echo "include_dir = 'conf.d'" >> /var/lib/pgsql/data/postgresql.conf \
+    && mkdir /var/lib/pgsql/data/conf.d \
+    && systemctl enable postgresql rsyslog
+COPY logging.conf /var/lib/pgsql/data/conf.d/zz-logging.conf
+COPY workload.sh /usr/local/bin/
+CMD ["/sbin/init"]
