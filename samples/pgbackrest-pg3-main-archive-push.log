@@ -1,0 +1,749 @@
+-------------------PROCESS START-------------------
+2026-12-06 19:44:55.480 P00   INFO: archive-push command begin 2.60.1: [pg_wal/00000003.history] --exec-id=310-c94de3be --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:44:55.488 P00   INFO: pushed WAL file '00000003.history' to the archive
+2026-12-06 19:44:55.488 P00   INFO: archive-push command end: completed successfully (10ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:44:55.494 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000200000000000000A7.partial] --exec-id=312-8b75eff8 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:44:55.582 P00   INFO: pushed WAL file '0000000200000000000000A7.partial' to the archive
+2026-12-06 19:44:55.582 P00   INFO: archive-push command end: completed successfully (90ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:52.266 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000300000000000000A7] --exec-id=344-de40cc37 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:52.374 P00   INFO: pushed WAL file '0000000300000000000000A7' to the archive
+2026-12-06 19:45:52.374 P00   INFO: archive-push command end: completed successfully (110ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:45.195 P00   INFO: archive-push command begin 2.60.1: [pg_wal/00000004.history] --exec-id=434-59ebe2d5 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:45.204 P00   INFO: pushed WAL file '00000004.history' to the archive
+2026-12-06 19:46:45.204 P00   INFO: archive-push command end: completed successfully (10ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:45.211 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000300000000000000A8.partial] --exec-id=436-6bfda888 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:45.570 P00   INFO: pushed WAL file '0000000300000000000000A8.partial' to the archive
+2026-12-06 19:46:45.570 P00   INFO: archive-push command end: completed successfully (361ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:47.159 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000A8] --exec-id=445-df1db88e --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:47.165 P00  ERROR: [103]: unable to find a valid repository:
+                                    repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:46:47.165 P00   INFO: archive-push command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:48.173 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000A8] --exec-id=447-c6811f1f --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:48.179 P00  ERROR: [103]: unable to find a valid repository:
+                                    repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:46:48.179 P00   INFO: archive-push command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:49.186 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000A8] --exec-id=450-6be5aafa --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:49.192 P00  ERROR: [103]: unable to find a valid repository:
+                                    repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:46:49.192 P00   INFO: archive-push command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:49.199 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000A8] --exec-id=452-92c033a9 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:49.205 P00  ERROR: [103]: unable to find a valid repository:
+                                    repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:46:49.205 P00   INFO: archive-push command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:50.212 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000A8] --exec-id=455-0398fc12 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:50.218 P00  ERROR: [103]: unable to find a valid repository:
+                                    repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:46:50.218 P00   INFO: archive-push command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:51.226 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000A8] --exec-id=458-ae492ef1 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:51.233 P00  ERROR: [103]: unable to find a valid repository:
+                                    repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:46:51.233 P00   INFO: archive-push command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:51.240 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000A8] --exec-id=460-24aa8135 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:51.246 P00  ERROR: [103]: unable to find a valid repository:
+                                    repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:46:51.246 P00   INFO: archive-push command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:52.253 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000A8] --exec-id=462-db504293 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:52.258 P00  ERROR: [103]: unable to find a valid repository:
+                                    repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:46:52.259 P00   INFO: archive-push command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:53.266 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000A8] --exec-id=464-945ea87c --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:53.272 P00  ERROR: [103]: unable to find a valid repository:
+                                    repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:46:53.272 P00   INFO: archive-push command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:53.278 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000A8] --exec-id=466-67c0a932 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:53.283 P00  ERROR: [103]: unable to find a valid repository:
+                                    repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:46:53.283 P00   INFO: archive-push command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:54.291 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000A8] --exec-id=468-29bcc4a3 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:54.297 P00  ERROR: [103]: unable to find a valid repository:
+                                    repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:46:54.297 P00   INFO: archive-push command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:55.304 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000A8] --exec-id=471-10db4541 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:55.310 P00  ERROR: [103]: unable to find a valid repository:
+                                    repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:46:55.310 P00   INFO: archive-push command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:42.834 P00   INFO: archive-push command begin 2.60.1: [/home/postgres/data/pg_wal/0000000400000000000000A8] --exec-id=31-67b0afb2 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:43.185 P00   INFO: pushed WAL file '0000000400000000000000A8' to the archive
+2026-12-06 19:47:43.185 P00   INFO: archive-push command end: completed successfully (353ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:43.193 P00   INFO: archive-push command begin 2.60.1: [/home/postgres/data/pg_wal/0000000400000000000000A9] --exec-id=33-f208a2a2 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:43.528 P00   INFO: pushed WAL file '0000000400000000000000A9' to the archive
+2026-12-06 19:47:43.529 P00   INFO: archive-push command end: completed successfully (338ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:43.537 P00   INFO: archive-push command begin 2.60.1: [/home/postgres/data/pg_wal/0000000400000000000000AA] --exec-id=35-de73de4e --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:43.878 P00   INFO: pushed WAL file '0000000400000000000000AA' to the archive
+2026-12-06 19:47:43.878 P00   INFO: archive-push command end: completed successfully (343ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:43.885 P00   INFO: archive-push command begin 2.60.1: [/home/postgres/data/pg_wal/0000000400000000000000AB] --exec-id=37-c774b306 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:44.220 P00   INFO: pushed WAL file '0000000400000000000000AB' to the archive
+2026-12-06 19:47:44.220 P00   INFO: archive-push command end: completed successfully (336ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:44.228 P00   INFO: archive-push command begin 2.60.1: [/home/postgres/data/pg_wal/0000000400000000000000AC] --exec-id=39-d1f0b726 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:44.563 P00   INFO: pushed WAL file '0000000400000000000000AC' to the archive
+2026-12-06 19:47:44.563 P00   INFO: archive-push command end: completed successfully (337ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:44.571 P00   INFO: archive-push command begin 2.60.1: [/home/postgres/data/pg_wal/0000000400000000000000AD] --exec-id=41-c6f2a51c --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:44.922 P00   INFO: pushed WAL file '0000000400000000000000AD' to the archive
+2026-12-06 19:47:44.922 P00   INFO: archive-push command end: completed successfully (353ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:44.930 P00   INFO: archive-push command begin 2.60.1: [/home/postgres/data/pg_wal/0000000400000000000000AE] --exec-id=43-3ee762c4 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:45.284 P00   INFO: pushed WAL file '0000000400000000000000AE' to the archive
+2026-12-06 19:47:45.284 P00   INFO: archive-push command end: completed successfully (356ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:45.291 P00   INFO: archive-push command begin 2.60.1: [/home/postgres/data/pg_wal/0000000400000000000000AF] --exec-id=46-2f273fd5 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:45.594 P00   INFO: pushed WAL file '0000000400000000000000AF' to the archive
+2026-12-06 19:47:45.594 P00   INFO: archive-push command end: completed successfully (304ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:45.602 P00   INFO: archive-push command begin 2.60.1: [/home/postgres/data/pg_wal/0000000400000000000000B0] --exec-id=48-be98c945 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:45.807 P00   INFO: pushed WAL file '0000000400000000000000B0' to the archive
+2026-12-06 19:47:45.808 P00   INFO: archive-push command end: completed successfully (208ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:45.815 P00   INFO: archive-push command begin 2.60.1: [/home/postgres/data/pg_wal/0000000400000000000000B1] --exec-id=50-4d762537 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:45.981 P00   INFO: pushed WAL file '0000000400000000000000B1' to the archive
+2026-12-06 19:47:45.981 P00   INFO: archive-push command end: completed successfully (167ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:45.989 P00   INFO: archive-push command begin 2.60.1: [/home/postgres/data/pg_wal/0000000400000000000000B2] --exec-id=52-bd109998 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:46.154 P00   INFO: pushed WAL file '0000000400000000000000B2' to the archive
+2026-12-06 19:47:46.154 P00   INFO: archive-push command end: completed successfully (167ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:46.161 P00   INFO: archive-push command begin 2.60.1: [/home/postgres/data/pg_wal/0000000400000000000000B3] --exec-id=54-685d33e9 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:46.326 P00   INFO: pushed WAL file '0000000400000000000000B3' to the archive
+2026-12-06 19:47:46.326 P00   INFO: archive-push command end: completed successfully (166ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:46.333 P00   INFO: archive-push command begin 2.60.1: [/home/postgres/data/pg_wal/0000000400000000000000B4] --exec-id=56-f505260a --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:46.498 P00   INFO: pushed WAL file '0000000400000000000000B4' to the archive
+2026-12-06 19:47:46.498 P00   INFO: archive-push command end: completed successfully (166ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:46.505 P00   INFO: archive-push command begin 2.60.1: [/home/postgres/data/pg_wal/0000000400000000000000B5] --exec-id=58-a6d89022 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:46.689 P00   INFO: pushed WAL file '0000000400000000000000B5' to the archive
+2026-12-06 19:47:46.689 P00   INFO: archive-push command end: completed successfully (185ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:46.697 P00   INFO: archive-push command begin 2.60.1: [/home/postgres/data/pg_wal/0000000400000000000000B6] --exec-id=60-0d71b8bf --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:46.862 P00   INFO: pushed WAL file '0000000400000000000000B6' to the archive
+2026-12-06 19:47:46.862 P00   INFO: archive-push command end: completed successfully (167ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:46.869 P00   INFO: archive-push command begin 2.60.1: [/home/postgres/data/pg_wal/0000000400000000000000B7] --exec-id=62-0ede1eb4 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:47.089 P00   INFO: pushed WAL file '0000000400000000000000B7' to the archive
+2026-12-06 19:47:47.089 P00   INFO: archive-push command end: completed successfully (222ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:47.097 P00   INFO: archive-push command begin 2.60.1: [/home/postgres/data/pg_wal/0000000400000000000000B8] --exec-id=64-bc5694db --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:47.413 P00   INFO: pushed WAL file '0000000400000000000000B8' to the archive
+2026-12-06 19:47:47.413 P00   INFO: archive-push command end: completed successfully (318ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:47.421 P00   INFO: archive-push command begin 2.60.1: [/home/postgres/data/pg_wal/0000000400000000000000B9] --exec-id=66-5676c0f3 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:47.774 P00   INFO: pushed WAL file '0000000400000000000000B9' to the archive
+2026-12-06 19:47:47.774 P00   INFO: archive-push command end: completed successfully (355ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:47.782 P00   INFO: archive-push command begin 2.60.1: [/home/postgres/data/pg_wal/0000000400000000000000BA] --exec-id=68-efc32267 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:48.119 P00   INFO: pushed WAL file '0000000400000000000000BA' to the archive
+2026-12-06 19:47:48.119 P00   INFO: archive-push command end: completed successfully (339ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:48.126 P00   INFO: archive-push command begin 2.60.1: [/home/postgres/data/pg_wal/0000000400000000000000BB] --exec-id=71-8266e6e6 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:48.466 P00   INFO: pushed WAL file '0000000400000000000000BB' to the archive
+2026-12-06 19:47:48.466 P00   INFO: archive-push command end: completed successfully (342ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:48.474 P00   INFO: archive-push command begin 2.60.1: [/home/postgres/data/pg_wal/0000000400000000000000BC] --exec-id=73-d4514822 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:48.813 P00   INFO: pushed WAL file '0000000400000000000000BC' to the archive
+2026-12-06 19:47:48.813 P00   INFO: archive-push command end: completed successfully (341ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:48.821 P00   INFO: archive-push command begin 2.60.1: [/home/postgres/data/pg_wal/0000000400000000000000BD] --exec-id=75-d25cb4a0 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:49.156 P00   INFO: pushed WAL file '0000000400000000000000BD' to the archive
+2026-12-06 19:47:49.156 P00   INFO: archive-push command end: completed successfully (337ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.331 P00   INFO: archive-push command begin 2.60.1: [pg_wal/00000005.history] --exec-id=129-32e460b8 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.340 P00   INFO: pushed WAL file '00000005.history' to the archive
+2026-12-06 19:47:53.340 P00   INFO: archive-push command end: completed successfully (11ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.347 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000100000000000000A4] --exec-id=131-0d95e136 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.362 P00   WARN: WAL file '0000000100000000000000A4' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.362 P00   INFO: pushed WAL file '0000000100000000000000A4' to the archive
+2026-12-06 19:47:53.362 P00   INFO: archive-push command end: completed successfully (17ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.369 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000100000000000000A5] --exec-id=133-ae8bbbcb --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.454 P00   INFO: pushed WAL file '0000000100000000000000A5' to the archive
+2026-12-06 19:47:53.454 P00   INFO: archive-push command end: completed successfully (87ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.461 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000200000000000000A5] --exec-id=135-b66bbf37 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.475 P00   WARN: WAL file '0000000200000000000000A5' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.475 P00   INFO: pushed WAL file '0000000200000000000000A5' to the archive
+2026-12-06 19:47:53.475 P00   INFO: archive-push command end: completed successfully (16ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.482 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000200000000000000A6] --exec-id=137-eadabdb3 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.496 P00   WARN: WAL file '0000000200000000000000A6' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.496 P00   INFO: pushed WAL file '0000000200000000000000A6' to the archive
+2026-12-06 19:47:53.496 P00   INFO: archive-push command end: completed successfully (15ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.502 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000200000000000000A7.partial] --exec-id=139-ec5cecd8 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.516 P00   WARN: WAL file '0000000200000000000000A7.partial' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.516 P00   INFO: pushed WAL file '0000000200000000000000A7.partial' to the archive
+2026-12-06 19:47:53.516 P00   INFO: archive-push command end: completed successfully (15ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.523 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000300000000000000A7] --exec-id=141-a53311ef --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.537 P00   WARN: WAL file '0000000300000000000000A7' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.537 P00   INFO: pushed WAL file '0000000300000000000000A7' to the archive
+2026-12-06 19:47:53.537 P00   INFO: archive-push command end: completed successfully (16ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.544 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000300000000000000A8.partial] --exec-id=143-6ec43d0d --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.558 P00   WARN: WAL file '0000000300000000000000A8.partial' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.558 P00   INFO: pushed WAL file '0000000300000000000000A8.partial' to the archive
+2026-12-06 19:47:53.558 P00   INFO: archive-push command end: completed successfully (15ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.566 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000A8] --exec-id=145-42c989d6 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.580 P00   WARN: WAL file '0000000400000000000000A8' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.580 P00   INFO: pushed WAL file '0000000400000000000000A8' to the archive
+2026-12-06 19:47:53.580 P00   INFO: archive-push command end: completed successfully (16ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.587 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000A9] --exec-id=147-ba399f04 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.601 P00   WARN: WAL file '0000000400000000000000A9' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.601 P00   INFO: pushed WAL file '0000000400000000000000A9' to the archive
+2026-12-06 19:47:53.601 P00   INFO: archive-push command end: completed successfully (16ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.608 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000AA] --exec-id=149-d8ece9d1 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.622 P00   WARN: WAL file '0000000400000000000000AA' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.622 P00   INFO: pushed WAL file '0000000400000000000000AA' to the archive
+2026-12-06 19:47:53.622 P00   INFO: archive-push command end: completed successfully (16ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.629 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000AB] --exec-id=151-37ac1d81 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.642 P00   WARN: WAL file '0000000400000000000000AB' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.642 P00   INFO: pushed WAL file '0000000400000000000000AB' to the archive
+2026-12-06 19:47:53.642 P00   INFO: archive-push command end: completed successfully (14ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.649 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000AC] --exec-id=153-d7f057be --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.664 P00   WARN: WAL file '0000000400000000000000AC' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.664 P00   INFO: pushed WAL file '0000000400000000000000AC' to the archive
+2026-12-06 19:47:53.664 P00   INFO: archive-push command end: completed successfully (16ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.671 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000AD] --exec-id=155-190fdbb4 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.684 P00   WARN: WAL file '0000000400000000000000AD' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.684 P00   INFO: pushed WAL file '0000000400000000000000AD' to the archive
+2026-12-06 19:47:53.684 P00   INFO: archive-push command end: completed successfully (15ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.691 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000AE] --exec-id=157-5b270d87 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.704 P00   WARN: WAL file '0000000400000000000000AE' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.704 P00   INFO: pushed WAL file '0000000400000000000000AE' to the archive
+2026-12-06 19:47:53.704 P00   INFO: archive-push command end: completed successfully (15ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.711 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000AF] --exec-id=159-dcbbcb98 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.725 P00   WARN: WAL file '0000000400000000000000AF' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.725 P00   INFO: pushed WAL file '0000000400000000000000AF' to the archive
+2026-12-06 19:47:53.725 P00   INFO: archive-push command end: completed successfully (15ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.732 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000B0] --exec-id=161-649377e0 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.745 P00   WARN: WAL file '0000000400000000000000B0' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.745 P00   INFO: pushed WAL file '0000000400000000000000B0' to the archive
+2026-12-06 19:47:53.745 P00   INFO: archive-push command end: completed successfully (15ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.752 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000B1] --exec-id=163-70a5e6b5 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.765 P00   WARN: WAL file '0000000400000000000000B1' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.765 P00   INFO: pushed WAL file '0000000400000000000000B1' to the archive
+2026-12-06 19:47:53.765 P00   INFO: archive-push command end: completed successfully (15ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.772 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000B2] --exec-id=165-f1ece1a3 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.785 P00   WARN: WAL file '0000000400000000000000B2' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.785 P00   INFO: pushed WAL file '0000000400000000000000B2' to the archive
+2026-12-06 19:47:53.785 P00   INFO: archive-push command end: completed successfully (15ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.792 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000B3] --exec-id=167-7f02e76f --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.805 P00   WARN: WAL file '0000000400000000000000B3' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.805 P00   INFO: pushed WAL file '0000000400000000000000B3' to the archive
+2026-12-06 19:47:53.805 P00   INFO: archive-push command end: completed successfully (15ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.812 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000B4] --exec-id=169-240a480d --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.825 P00   WARN: WAL file '0000000400000000000000B4' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.825 P00   INFO: pushed WAL file '0000000400000000000000B4' to the archive
+2026-12-06 19:47:53.825 P00   INFO: archive-push command end: completed successfully (15ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.832 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000B5] --exec-id=171-d56607c0 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.845 P00   WARN: WAL file '0000000400000000000000B5' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.845 P00   INFO: pushed WAL file '0000000400000000000000B5' to the archive
+2026-12-06 19:47:53.845 P00   INFO: archive-push command end: completed successfully (15ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.851 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000B6] --exec-id=173-79b7b58d --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.865 P00   WARN: WAL file '0000000400000000000000B6' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.865 P00   INFO: pushed WAL file '0000000400000000000000B6' to the archive
+2026-12-06 19:47:53.865 P00   INFO: archive-push command end: completed successfully (15ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.871 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000B7] --exec-id=175-e3522cda --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.884 P00   WARN: WAL file '0000000400000000000000B7' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.884 P00   INFO: pushed WAL file '0000000400000000000000B7' to the archive
+2026-12-06 19:47:53.884 P00   INFO: archive-push command end: completed successfully (14ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.891 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000B8] --exec-id=177-b8170674 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.904 P00   WARN: WAL file '0000000400000000000000B8' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.904 P00   INFO: pushed WAL file '0000000400000000000000B8' to the archive
+2026-12-06 19:47:53.904 P00   INFO: archive-push command end: completed successfully (14ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.911 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000B9] --exec-id=179-a6385ee0 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.924 P00   WARN: WAL file '0000000400000000000000B9' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.924 P00   INFO: pushed WAL file '0000000400000000000000B9' to the archive
+2026-12-06 19:47:53.924 P00   INFO: archive-push command end: completed successfully (15ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.930 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000BA] --exec-id=181-540c19fd --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.943 P00   WARN: WAL file '0000000400000000000000BA' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:53.943 P00   INFO: pushed WAL file '0000000400000000000000BA' to the archive
+2026-12-06 19:47:53.943 P00   INFO: archive-push command end: completed successfully (14ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.950 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000BE] --exec-id=183-2733c99f --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:54.218 P00   INFO: pushed WAL file '0000000400000000000000BE' to the archive
+2026-12-06 19:47:54.218 P00   INFO: archive-push command end: completed successfully (270ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:54.226 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000BF.partial] --exec-id=186-fb224e12 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:54.310 P00   INFO: pushed WAL file '0000000400000000000000BF.partial' to the archive
+2026-12-06 19:47:54.310 P00   INFO: archive-push command end: completed successfully (86ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:56.498 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000BF] --exec-id=194-4088c812 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:56.592 P00   INFO: pushed WAL file '0000000500000000000000BF' to the archive
+2026-12-06 19:47:56.592 P00   INFO: archive-push command end: completed successfully (96ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:56.658 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000BB] --exec-id=196-98bb0a2c --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:56.672 P00   WARN: WAL file '0000000400000000000000BB' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:47:56.672 P00   INFO: pushed WAL file '0000000400000000000000BB' to the archive
+2026-12-06 19:47:56.672 P00   INFO: archive-push command end: completed successfully (16ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:07.412 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000C0] --exec-id=210-34b6eb2c --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:07.502 P00   INFO: pushed WAL file '0000000500000000000000C0' to the archive
+2026-12-06 19:48:07.502 P00   INFO: archive-push command end: completed successfully (92ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:07.510 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000C0.00000028.backup] --exec-id=212-ea629095 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:07.519 P00   INFO: pushed WAL file '0000000500000000000000C0.00000028.backup' to the archive
+2026-12-06 19:48:07.519 P00   INFO: archive-push command end: completed successfully (11ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:08.003 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000C1] --exec-id=215-c26c706b --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:08.169 P00   INFO: pushed WAL file '0000000500000000000000C1' to the archive
+2026-12-06 19:48:08.169 P00   INFO: archive-push command end: completed successfully (168ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:08.181 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000C2] --exec-id=217-7b25b4e7 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:08.452 P00   INFO: pushed WAL file '0000000500000000000000C2' to the archive
+2026-12-06 19:48:08.453 P00   INFO: archive-push command end: completed successfully (273ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:08.461 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000C3] --exec-id=220-028f3ed3 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:08.737 P00   INFO: pushed WAL file '0000000500000000000000C3' to the archive
+2026-12-06 19:48:08.737 P00   INFO: archive-push command end: completed successfully (278ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:08.746 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000C4] --exec-id=222-190041be --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:08.977 P00   INFO: pushed WAL file '0000000500000000000000C4' to the archive
+2026-12-06 19:48:08.977 P00   INFO: archive-push command end: completed successfully (234ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:08.987 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000C5] --exec-id=224-e2977b88 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:09.451 P00   INFO: pushed WAL file '0000000500000000000000C5' to the archive
+2026-12-06 19:48:09.451 P00   INFO: archive-push command end: completed successfully (467ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:09.463 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000BC] --exec-id=226-5259b65f --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:09.476 P00   WARN: WAL file '0000000400000000000000BC' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:48:09.487 P00   INFO: pushed WAL file '0000000400000000000000BC' to the archive
+2026-12-06 19:48:09.487 P00   INFO: archive-push command end: completed successfully (29ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:09.495 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000400000000000000BD] --exec-id=228-12ec1cbb --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:09.509 P00   WARN: WAL file '0000000400000000000000BD' already exists in the repo1 archive with the same checksum
+                                    HINT: this is valid in some recovery scenarios but may also indicate a problem.
+2026-12-06 19:48:09.509 P00   INFO: pushed WAL file '0000000400000000000000BD' to the archive
+2026-12-06 19:48:09.509 P00   INFO: archive-push command end: completed successfully (16ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:09.516 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000C6] --exec-id=230-e70493a4 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:09.983 P00   INFO: pushed WAL file '0000000500000000000000C6' to the archive
+2026-12-06 19:48:09.983 P00   INFO: archive-push command end: completed successfully (469ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:09.995 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000C7] --exec-id=232-6d5ebd5e --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:10.325 P00   INFO: pushed WAL file '0000000500000000000000C7' to the archive
+2026-12-06 19:48:10.325 P00   INFO: archive-push command end: completed successfully (333ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:10.334 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000C8] --exec-id=234-a73a32f2 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:10.831 P00   INFO: pushed WAL file '0000000500000000000000C8' to the archive
+2026-12-06 19:48:10.831 P00   INFO: archive-push command end: completed successfully (499ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:10.838 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000C9] --exec-id=236-bd4a4951 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:11.171 P00   INFO: pushed WAL file '0000000500000000000000C9' to the archive
+2026-12-06 19:48:11.171 P00   INFO: archive-push command end: completed successfully (335ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:11.180 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000CA] --exec-id=240-a0269a12 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:11.467 P00   INFO: pushed WAL file '0000000500000000000000CA' to the archive
+2026-12-06 19:48:11.467 P00   INFO: archive-push command end: completed successfully (289ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:11.475 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000CB] --exec-id=242-859834f1 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:11.693 P00   INFO: pushed WAL file '0000000500000000000000CB' to the archive
+2026-12-06 19:48:11.706 P00   INFO: archive-push command end: completed successfully (232ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:11.714 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000CC] --exec-id=245-b80b7234 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:11.936 P00   INFO: pushed WAL file '0000000500000000000000CC' to the archive
+2026-12-06 19:48:11.936 P00   INFO: archive-push command end: completed successfully (224ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:11.947 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000CD] --exec-id=247-a42e005a --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:12.196 P00   INFO: pushed WAL file '0000000500000000000000CD' to the archive
+2026-12-06 19:48:12.196 P00   INFO: archive-push command end: completed successfully (251ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:12.210 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000CE] --exec-id=249-a1e9cb1c --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:12.413 P00   INFO: pushed WAL file '0000000500000000000000CE' to the archive
+2026-12-06 19:48:12.413 P00   INFO: archive-push command end: completed successfully (207ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:12.422 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000CF] --exec-id=251-b116b176 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:12.619 P00   INFO: pushed WAL file '0000000500000000000000CF' to the archive
+2026-12-06 19:48:12.620 P00   INFO: archive-push command end: completed successfully (200ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:12.630 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000D0] --exec-id=253-79518fef --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:12.745 P00   INFO: pushed WAL file '0000000500000000000000D0' to the archive
+2026-12-06 19:48:12.745 P00   INFO: archive-push command end: completed successfully (117ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:12.753 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000D1] --exec-id=255-e8dd8686 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:12.974 P00   INFO: pushed WAL file '0000000500000000000000D1' to the archive
+2026-12-06 19:48:12.974 P00   INFO: archive-push command end: completed successfully (223ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:12.982 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000D2] --exec-id=257-0c7bdf49 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:13.294 P00   INFO: pushed WAL file '0000000500000000000000D2' to the archive
+2026-12-06 19:48:13.298 P00   INFO: archive-push command end: completed successfully (318ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:13.306 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000D3] --exec-id=259-847f2268 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:13.573 P00   INFO: pushed WAL file '0000000500000000000000D3' to the archive
+2026-12-06 19:48:13.573 P00   INFO: archive-push command end: completed successfully (268ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:13.581 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000D4] --exec-id=261-b76bdbe8 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:13.766 P00   INFO: pushed WAL file '0000000500000000000000D4' to the archive
+2026-12-06 19:48:13.766 P00   INFO: archive-push command end: completed successfully (187ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:13.773 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000D5] --exec-id=263-e288b2ec --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:14.067 P00   INFO: pushed WAL file '0000000500000000000000D5' to the archive
+2026-12-06 19:48:14.067 P00   INFO: archive-push command end: completed successfully (295ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:14.075 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000D6] --exec-id=265-0db45bd1 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:14.662 P00   INFO: pushed WAL file '0000000500000000000000D6' to the archive
+2026-12-06 19:48:14.662 P00   INFO: archive-push command end: completed successfully (589ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:14.671 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000D7] --exec-id=268-8ec521ea --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:15.156 P00   INFO: pushed WAL file '0000000500000000000000D7' to the archive
+2026-12-06 19:48:15.156 P00   INFO: archive-push command end: completed successfully (487ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:15.163 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000D8] --exec-id=271-548ade4b --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:15.412 P00   INFO: pushed WAL file '0000000500000000000000D8' to the archive
+2026-12-06 19:48:15.412 P00   INFO: archive-push command end: completed successfully (250ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:15.420 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000D9] --exec-id=273-9ab132a9 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:15.612 P00   INFO: pushed WAL file '0000000500000000000000D9' to the archive
+2026-12-06 19:48:15.612 P00   INFO: archive-push command end: completed successfully (194ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:15.620 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000DA] --exec-id=275-8df1d546 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:15.832 P00   INFO: pushed WAL file '0000000500000000000000DA' to the archive
+2026-12-06 19:48:15.832 P00   INFO: archive-push command end: completed successfully (214ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:15.839 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000DB] --exec-id=277-66c19599 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:16.061 P00   INFO: pushed WAL file '0000000500000000000000DB' to the archive
+2026-12-06 19:48:16.061 P00   INFO: archive-push command end: completed successfully (224ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:16.068 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000DC] --exec-id=279-e18bd766 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:16.341 P00   INFO: pushed WAL file '0000000500000000000000DC' to the archive
+2026-12-06 19:48:16.341 P00   INFO: archive-push command end: completed successfully (275ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:16.349 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000DD] --exec-id=281-1ca12b39 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:16.580 P00   INFO: pushed WAL file '0000000500000000000000DD' to the archive
+2026-12-06 19:48:16.580 P00   INFO: archive-push command end: completed successfully (233ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:16.588 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000DE] --exec-id=283-b2adaab0 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:16.807 P00   INFO: pushed WAL file '0000000500000000000000DE' to the archive
+2026-12-06 19:48:16.807 P00   INFO: archive-push command end: completed successfully (221ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:16.814 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000DF] --exec-id=287-8291ea0c --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:17.030 P00   INFO: pushed WAL file '0000000500000000000000DF' to the archive
+2026-12-06 19:48:17.030 P00   INFO: archive-push command end: completed successfully (218ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:17.037 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000E0] --exec-id=289-9161e2d6 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:17.256 P00   INFO: pushed WAL file '0000000500000000000000E0' to the archive
+2026-12-06 19:48:17.256 P00   INFO: archive-push command end: completed successfully (220ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:18.948 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000E1] --exec-id=292-95ec5268 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:19.108 P00   INFO: pushed WAL file '0000000500000000000000E1' to the archive
+2026-12-06 19:48:19.109 P00   INFO: archive-push command end: completed successfully (163ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:19.700 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000E2] --exec-id=294-619e53fa --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:19.872 P00   INFO: pushed WAL file '0000000500000000000000E2' to the archive
+2026-12-06 19:48:19.872 P00   INFO: archive-push command end: completed successfully (174ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:20.219 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000E3] --exec-id=296-a0d4ec17 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:20.417 P00   INFO: pushed WAL file '0000000500000000000000E3' to the archive
+2026-12-06 19:48:20.417 P00   INFO: archive-push command end: completed successfully (199ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:21.247 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000E4] --exec-id=299-f59a9a16 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:21.404 P00   INFO: pushed WAL file '0000000500000000000000E4' to the archive
+2026-12-06 19:48:21.404 P00   INFO: archive-push command end: completed successfully (158ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:21.984 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000E5] --exec-id=302-f7ab9ca7 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:22.172 P00   INFO: pushed WAL file '0000000500000000000000E5' to the archive
+2026-12-06 19:48:22.172 P00   INFO: archive-push command end: completed successfully (190ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:22.587 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000E6] --exec-id=304-e1207f4a --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:22.786 P00   INFO: pushed WAL file '0000000500000000000000E6' to the archive
+2026-12-06 19:48:22.786 P00   INFO: archive-push command end: completed successfully (202ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:23.178 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000E7] --exec-id=306-50f1bd54 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:23.409 P00   INFO: pushed WAL file '0000000500000000000000E7' to the archive
+2026-12-06 19:48:23.409 P00   INFO: archive-push command end: completed successfully (233ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:23.923 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000E8] --exec-id=308-11139250 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:24.122 P00   INFO: pushed WAL file '0000000500000000000000E8' to the archive
+2026-12-06 19:48:24.122 P00   INFO: archive-push command end: completed successfully (201ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:24.479 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000E9] --exec-id=315-91fdc7a6 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:24.693 P00   INFO: pushed WAL file '0000000500000000000000E9' to the archive
+2026-12-06 19:48:24.693 P00   INFO: archive-push command end: completed successfully (216ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:24.961 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000EA] --exec-id=318-d58c7adb --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:25.168 P00   INFO: pushed WAL file '0000000500000000000000EA' to the archive
+2026-12-06 19:48:25.168 P00   INFO: archive-push command end: completed successfully (210ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:25.560 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000EB] --exec-id=321-4918247a --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:26.128 P00   INFO: pushed WAL file '0000000500000000000000EB' to the archive
+2026-12-06 19:48:26.128 P00   INFO: archive-push command end: completed successfully (569ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:26.476 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000EC] --exec-id=323-76e00f9f --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:26.740 P00   INFO: pushed WAL file '0000000500000000000000EC' to the archive
+2026-12-06 19:48:26.740 P00   INFO: archive-push command end: completed successfully (265ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:28.187 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000ED] --exec-id=325-452ee687 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:28.903 P00   INFO: pushed WAL file '0000000500000000000000ED' to the archive
+2026-12-06 19:48:28.903 P00   INFO: archive-push command end: completed successfully (719ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:30.059 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000EE] --exec-id=328-6cec7dc4 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:30.298 P00   INFO: pushed WAL file '0000000500000000000000EE' to the archive
+2026-12-06 19:48:30.298 P00   INFO: archive-push command end: completed successfully (241ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:31.276 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000EF] --exec-id=330-8dc56866 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:31.420 P00   INFO: pushed WAL file '0000000500000000000000EF' to the archive
+2026-12-06 19:48:31.421 P00   INFO: archive-push command end: completed successfully (147ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:50:26.003 P00   INFO: archive-push command begin 2.60.1: [pg_wal/0000000500000000000000F0] --exec-id=370-de79cef2 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:50:26.148 P00   INFO: pushed WAL file '0000000500000000000000F0' to the archive
+2026-12-06 19:50:26.148 P00   INFO: archive-push command end: completed successfully (147ms)

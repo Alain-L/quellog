@@ -1,0 +1,4 @@
+-------------------PROCESS START-------------------
+2026-12-06 19:35:00.940 P00   INFO: stanza-create command begin 2.60.1: --exec-id=68-0c3ce134 --log-level-file=detail --pg1-path=/home/postgres/data --pg1-socket-path=/tmp --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:35:00.947 P00   INFO: stanza-create for stanza 'main' on repo1
+2026-12-06 19:35:00.972 P00   INFO: stanza-create command end: completed successfully (34ms)

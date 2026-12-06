@@ -1,0 +1,88 @@
+2025-11-23 11:04:24 UTC:[local]:[unknown]@[unknown]:[17597]:LOG:  connection received: host=[local]
+2025-11-23 11:04:24 UTC:[local]:rdsadmin@rdsadmin:[17597]:LOG:  connection authenticated: identity="rdsmon" method=peer (/rdsdbdata/config/pg_hba.conf:2)
+2025-11-23 11:04:24 UTC:[local]:rdsadmin@rdsadmin:[17597]:LOG:  connection authorized: user=rdsadmin database=rdsadmin
+2025-11-23 11:04:39 UTC::@:[1337]:LOG:  checkpoint starting: time
+2025-11-23 11:04:39 UTC::@:[1337]:LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 1 recycled; write=0.203 s, sync=0.002 s, total=0.212 s; sync files=3, longest=0.002 s, average=0.001 s; distance=65536 kB, estimate=65768 kB
+2025-11-23 11:09:39 UTC::@:[1337]:LOG:  checkpoint starting: time
+2025-11-23 11:09:39 UTC::@:[1337]:LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 1 recycled; write=0.203 s, sync=0.002 s, total=0.210 s; sync files=3, longest=0.002 s, average=0.001 s; distance=65536 kB, estimate=65744 kB
+2025-11-23 11:14:24 UTC:[local]:[unknown]@[unknown]:[18106]:LOG:  connection received: host=[local]
+2025-11-23 11:14:24 UTC:[local]:rdsadmin@rdsadmin:[18106]:LOG:  connection authenticated: identity="rdsmon" method=peer (/rdsdbdata/config/pg_hba.conf:2)
+2025-11-23 11:14:24 UTC:[local]:rdsadmin@rdsadmin:[18106]:LOG:  connection authorized: user=rdsadmin database=rdsadmin
+2025-11-23 11:14:39 UTC::@:[1337]:LOG:  checkpoint starting: time
+2025-11-23 11:14:40 UTC::@:[1337]:LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 1 recycled; write=0.206 s, sync=0.003 s, total=0.215 s; sync files=3, longest=0.002 s, average=0.001 s; distance=65536 kB, estimate=65724 kB
+2025-11-23 11:19:39 UTC::@:[1337]:LOG:  checkpoint starting: time
+2025-11-23 11:19:39 UTC::@:[1337]:LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 1 recycled; write=0.203 s, sync=0.002 s, total=0.211 s; sync files=3, longest=0.002 s, average=0.001 s; distance=65536 kB, estimate=65705 kB
+2025-11-23 11:22:29 UTC::@:[1335]:LOG:  received SIGHUP, reloading configuration files
+2025-11-23 11:22:29 UTC::@:[1335]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+2025-11-23 11:22:29 UTC::@:[1335]:LOG:  parameter "unix_socket_permissions" cannot be changed without restarting the server
+2025-11-23 11:22:29.465 UTC,,,1335,,692170ca.537,6,,2025-11-22 08:14:02 UTC,,0,LOG,00000,"parameter ""log_destination"" changed to ""stderr,csvlog""",,,,,,,,,"","postmaster",,0
+2025-11-23 11:22:29 UTC::@:[1335]:LOG:  parameter "log_destination" changed to "stderr,csvlog"
+2025-11-23 11:22:29.465 UTC,,,1335,,692170ca.537,7,,2025-11-22 08:14:02 UTC,,0,LOG,F0000,"configuration file ""/rdsdbdata/config/postgresql.conf"" contains errors; unaffected changes were applied",,,,,,,,,"","postmaster",,0
+2025-11-23 11:22:29 UTC::@:[1335]:LOG:  configuration file "/rdsdbdata/config/postgresql.conf" contains errors; unaffected changes were applied
+2025-11-23 11:22:29 UTC::@:[1340]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+2025-11-23 11:22:29 UTC::@:[1342]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+2025-11-23 11:22:29 UTC::@:[1343]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+2025-11-23 11:22:29 UTC::@:[1341]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+2025-11-23 11:22:29 UTC::@:[1336]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+2025-11-23 11:22:29 UTC::@:[1338]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+2025-11-23 11:22:29 UTC::@:[1337]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+2025-11-23 11:24:24 UTC:[local]:[unknown]@[unknown]:[18613]:LOG:  connection received: host=[local]
+2025-11-23 11:24:24 UTC:[local]:rdsadmin@rdsadmin:[18613]:LOG:  connection authenticated: identity="rdsmon" method=peer (/rdsdbdata/config/pg_hba.conf:2)
+2025-11-23 11:24:24 UTC:[local]:rdsadmin@rdsadmin:[18613]:LOG:  connection authorized: user=rdsadmin database=rdsadmin
+2025-11-23 11:24:39 UTC::@:[1337]:LOG:  checkpoint starting: time
+2025-11-23 11:24:39 UTC::@:[1337]:LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 1 recycled; write=0.203 s, sync=0.002 s, total=0.211 s; sync files=3, longest=0.002 s, average=0.001 s; distance=65536 kB, estimate=65688 kB
+2025-11-23 11:29:39 UTC::@:[1337]:LOG:  checkpoint starting: time
+2025-11-23 11:29:39 UTC::@:[1337]:LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 1 recycled; write=0.203 s, sync=0.002 s, total=0.211 s; sync files=3, longest=0.002 s, average=0.001 s; distance=65536 kB, estimate=65673 kB
+2025-11-23 11:34:07 UTC::@:[1335]:LOG:  received SIGHUP, reloading configuration files
+2025-11-23 11:34:07 UTC::@:[1335]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+2025-11-23 11:34:07 UTC::@:[1335]:LOG:  parameter "unix_socket_permissions" cannot be changed without restarting the server
+{"timestamp":"2025-11-23 11:34:07.122 UTC","pid":1335,"session_id":"692170ca.537","line_num":6,"session_start":"2025-11-22 08:14:02 UTC","txid":0,"error_severity":"LOG","message":"parameter \"log_destination\" changed to \"stderr,jsonlog\"","backend_type":"postmaster","query_id":0}
+2025-11-23 11:34:07 UTC::@:[1335]:LOG:  parameter "log_destination" changed to "stderr,jsonlog"
+{"timestamp":"2025-11-23 11:34:07.122 UTC","pid":1335,"session_id":"692170ca.537","line_num":7,"session_start":"2025-11-22 08:14:02 UTC","txid":0,"error_severity":"LOG","state_code":"F0000","message":"configuration file \"/rdsdbdata/config/postgresql.conf\" contains errors; unaffected changes were applied","backend_type":"postmaster","query_id":0}
+2025-11-23 11:34:07 UTC::@:[1335]:LOG:  configuration file "/rdsdbdata/config/postgresql.conf" contains errors; unaffected changes were applied
+2025-11-23 11:34:07 UTC::@:[1342]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+2025-11-23 11:34:07 UTC::@:[1337]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+2025-11-23 11:34:07 UTC::@:[1338]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+2025-11-23 11:34:07 UTC::@:[1340]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+2025-11-23 11:34:07 UTC::@:[1341]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+2025-11-23 11:34:07 UTC::@:[1336]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+2025-11-23 11:34:07.124 UTC,,,1343,,692170ca.53f,2,,2025-11-22 08:14:02 UTC,2/0,0,LOG,00000,"skipping missing configuration file ""/rdsdbdata/config/recovery.conf""",,,,,,,,,"","logical replication launcher",,0
+2025-11-23 11:34:07 UTC::@:[1343]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+2025-11-23 11:34:24 UTC:[local]:[unknown]@[unknown]:[19119]:LOG:  connection received: host=[local]
+2025-11-23 11:34:24 UTC:[local]:rdsadmin@rdsadmin:[19119]:LOG:  connection authenticated: identity="rdsmon" method=peer (/rdsdbdata/config/pg_hba.conf:2)
+2025-11-23 11:34:24 UTC:[local]:rdsadmin@rdsadmin:[19119]:LOG:  connection authorized: user=rdsadmin database=rdsadmin
+2025-11-23 11:34:39 UTC::@:[1337]:LOG:  checkpoint starting: time
+2025-11-23 11:34:39 UTC::@:[1337]:LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 1 recycled; write=0.203 s, sync=0.002 s, total=0.211 s; sync files=3, longest=0.002 s, average=0.001 s; distance=65536 kB, estimate=65659 kB
+2025-11-23 11:39:39 UTC::@:[1337]:LOG:  checkpoint starting: time
+2025-11-23 11:39:39 UTC::@:[1337]:LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 1 recycled; write=0.203 s, sync=0.002 s, total=0.212 s; sync files=3, longest=0.002 s, average=0.001 s; distance=65536 kB, estimate=65647 kB
+2025-11-23 11:44:24 UTC:[local]:[unknown]@[unknown]:[19619]:LOG:  connection received: host=[local]
+2025-11-23 11:44:24 UTC:[local]:rdsadmin@rdsadmin:[19619]:LOG:  connection authenticated: identity="rdsmon" method=peer (/rdsdbdata/config/pg_hba.conf:2)
+2025-11-23 11:44:24 UTC:[local]:rdsadmin@rdsadmin:[19619]:LOG:  connection authorized: user=rdsadmin database=rdsadmin
+2025-11-23 11:44:39 UTC::@:[1337]:LOG:  checkpoint starting: time
+2025-11-23 11:44:39 UTC::@:[1337]:LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 1 recycled; write=0.203 s, sync=0.002 s, total=0.211 s; sync files=3, longest=0.002 s, average=0.001 s; distance=65536 kB, estimate=65635 kB
+2025-11-23 11:46:14 UTC::@:[1335]:LOG:  received SIGHUP, reloading configuration files
+2025-11-23 11:46:14 UTC::@:[1335]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+2025-11-23 11:46:14 UTC::@:[1335]:LOG:  parameter "unix_socket_permissions" cannot be changed without restarting the server
+2025-11-23 11:46:14 UTC::@:[1335]:LOG:  parameter "log_destination" changed to "stderr"
+2025-11-23 11:46:14 UTC::@:[1335]:LOG:  configuration file "/rdsdbdata/config/postgresql.conf" contains errors; unaffected changes were applied
+2025-11-23 11:46:14 UTC::@:[1336]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+{"timestamp":"2025-11-23 11:46:14.709 UTC","pid":1342,"session_id":"692170ca.53e","line_num":2,"session_start":"2025-11-22 08:14:02 UTC","txid":0,"error_severity":"LOG","message":"skipping missing configuration file \"/rdsdbdata/config/recovery.conf\"","backend_type":"archiver","query_id":0}
+2025-11-23 11:46:14 UTC::@:[1342]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+{"timestamp":"2025-11-23 11:46:14.710 UTC","pid":1343,"session_id":"692170ca.53f","line_num":2,"session_start":"2025-11-22 08:14:02 UTC","vxid":"2/0","txid":0,"error_severity":"LOG","message":"skipping missing configuration file \"/rdsdbdata/config/recovery.conf\"","backend_type":"logical replication launcher","query_id":0}
+2025-11-23 11:46:14 UTC::@:[1343]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+{"timestamp":"2025-11-23 11:46:14.710 UTC","pid":1338,"session_id":"692170ca.53a","line_num":2,"session_start":"2025-11-22 08:14:02 UTC","txid":0,"error_severity":"LOG","message":"skipping missing configuration file \"/rdsdbdata/config/recovery.conf\"","backend_type":"background writer","query_id":0}
+2025-11-23 11:46:14 UTC::@:[1338]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+{"timestamp":"2025-11-23 11:46:14.710 UTC","pid":1337,"session_id":"692170ca.539","line_num":12,"session_start":"2025-11-22 08:14:02 UTC","txid":0,"error_severity":"LOG","message":"skipping missing configuration file \"/rdsdbdata/config/recovery.conf\"","backend_type":"checkpointer","query_id":0}
+2025-11-23 11:46:14 UTC::@:[1337]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+{"timestamp":"2025-11-23 11:46:14.710 UTC","pid":1340,"session_id":"692170ca.53c","line_num":2,"session_start":"2025-11-22 08:14:02 UTC","txid":0,"error_severity":"LOG","message":"skipping missing configuration file \"/rdsdbdata/config/recovery.conf\"","backend_type":"walwriter","query_id":0}
+2025-11-23 11:46:14 UTC::@:[1340]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+{"timestamp":"2025-11-23 11:46:14.711 UTC","pid":1341,"session_id":"692170ca.53d","line_num":2,"session_start":"2025-11-22 08:14:02 UTC","vxid":"1/0","txid":0,"error_severity":"LOG","message":"skipping missing configuration file \"/rdsdbdata/config/recovery.conf\"","backend_type":"autovacuum launcher","query_id":0}
+2025-11-23 11:46:14 UTC::@:[1341]:LOG:  skipping missing configuration file "/rdsdbdata/config/recovery.conf"
+2025-11-23 11:49:39 UTC::@:[1337]:LOG:  checkpoint starting: time
+2025-11-23 11:49:40 UTC::@:[1337]:LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 1 recycled; write=0.204 s, sync=0.002 s, total=0.213 s; sync files=3, longest=0.002 s, average=0.001 s; distance=65536 kB, estimate=65625 kB
+2025-11-23 11:54:24 UTC:[local]:[unknown]@[unknown]:[20133]:LOG:  connection received: host=[local]
+2025-11-23 11:54:24 UTC:[local]:rdsadmin@rdsadmin:[20133]:LOG:  connection authenticated: identity="rdsmon" method=peer (/rdsdbdata/config/pg_hba.conf:2)
+2025-11-23 11:54:24 UTC:[local]:rdsadmin@rdsadmin:[20133]:LOG:  connection authorized: user=rdsadmin database=rdsadmin
+2025-11-23 11:54:39 UTC::@:[1337]:LOG:  checkpoint starting: time
+2025-11-23 11:54:39 UTC::@:[1337]:LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 1 recycled; write=0.203 s, sync=0.002 s, total=0.211 s; sync files=3, longest=0.002 s, average=0.001 s; distance=65536 kB, estimate=65616 kB
+

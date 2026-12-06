@@ -1,0 +1,35 @@
+-------------------PROCESS START-------------------
+2026-12-06 19:35:06.353 P00   INFO: expire command begin 2.60.1: --exec-id=74-cdc234b9 --log-level-file=detail --repo1-path=/var/lib/pgbackrest --repo1-retention-full=2 --stanza=main
+2026-12-06 19:35:06.354 P00   INFO: expire command end: completed successfully (1ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:37:56.981 P00   INFO: expire command begin 2.60.1: --exec-id=522-d577d030 --log-level-file=detail --repo1-path=/var/lib/pgbackrest --repo1-retention-full=2 --stanza=main
+2026-12-06 19:37:56.982 P00   INFO: expire command end: completed successfully (1ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:37:58.410 P00   INFO: expire command begin 2.60.1: --exec-id=533-83c7862b --log-level-file=detail --repo1-path=/var/lib/pgbackrest --repo1-retention-full=2 --stanza=main
+2026-12-06 19:37:58.411 P00   INFO: expire command end: completed successfully (1ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:38:08.611 P00   INFO: expire command begin 2.60.1: --exec-id=545-3d940270 --log-level-file=detail --repo1-path=/var/lib/pgbackrest --repo1-retention-full=2 --stanza=main
+2026-12-06 19:38:08.611 P00 DETAIL: repo1: 17-1 archive retention on backup 20261206-193501F, start = 000000010000000000000002
+2026-12-06 19:38:08.612 P00   INFO: repo1: 17-1 remove archive, start = 000000010000000000000001, stop = 000000010000000000000001
+2026-12-06 19:38:08.612 P00   INFO: expire command end: completed successfully (1ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:38:37.386 P00   INFO: expire command begin 2.60.1: --exec-id=577-c1b934cd --log-level-file=detail --repo1-path=/var/lib/pgbackrest --repo1-retention-full=2 --stanza=main
+2026-12-06 19:38:37.386 P00   INFO: repo1: expire full backup set 20261206-193501F, 20261206-193501F_20261206-193749D, 20261206-193501F_20261206-193757I
+2026-12-06 19:38:37.403 P00   INFO: repo1: remove expired backup 20261206-193501F_20261206-193757I
+2026-12-06 19:38:37.404 P00   INFO: repo1: remove expired backup 20261206-193501F_20261206-193749D
+2026-12-06 19:38:37.414 P00   INFO: repo1: remove expired backup 20261206-193501F
+2026-12-06 19:38:37.432 P00 DETAIL: repo1: 17-1 archive retention on backup 20261206-193758F, start = 000000010000000000000075
+2026-12-06 19:38:37.455 P00   INFO: repo1: 17-1 remove archive, start = 000000010000000000000002, stop = 000000010000000000000074
+2026-12-06 19:38:37.455 P00   INFO: expire command end: completed successfully (69ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:42:48.037 P00   INFO: expire command begin 2.60.1: --exec-id=806-16bca583 --log-level-file=detail --repo1-path=/var/lib/pgbackrest --repo1-retention-full=2 --stanza=main
+2026-12-06 19:42:48.037 P00   INFO: repo1: expire full backup 20261206-193758F
+2026-12-06 19:42:48.056 P00   INFO: repo1: remove expired backup 20261206-193758F
+2026-12-06 19:42:48.085 P00 DETAIL: repo1: 17-1 archive retention on backup 20261206-193821F, start = 000000010000000000000079
+2026-12-06 19:42:48.085 P00   INFO: repo1: 17-1 remove archive, start = 000000010000000000000075, stop = 000000010000000000000078
+2026-12-06 19:42:48.085 P00   INFO: expire command end: completed successfully (48ms)

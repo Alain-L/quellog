@@ -1,0 +1,5 @@
+-------------------PROCESS START-------------------
+2026-12-06 19:43:41.933 P00   INFO: expire command begin 2.60.1: --exec-id=161-44456f79 --log-level-file=detail --repo1-path=/var/lib/pgbackrest --repo1-retention-full=2 --stanza=main
+2026-12-06 19:43:41.934 P00 DETAIL: repo1: 17-1 archive retention on backup 20261206-193821F, start = 000000010000000000000079
+2026-12-06 19:43:41.934 P00   INFO: repo1: 17-1 no archive to remove
+2026-12-06 19:43:41.934 P00   INFO: expire command end: completed successfully (1ms)

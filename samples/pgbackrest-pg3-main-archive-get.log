@@ -1,0 +1,634 @@
+-------------------PROCESS START-------------------
+2026-12-06 19:35:14.079 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=37-6fe69255 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:35:14.079 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:35:14.079 P00   INFO: archive-get command end: completed successfully (1ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:35:14.086 P00   INFO: archive-get command begin 2.60.1: [000000010000000000000002, pg_wal/RECOVERYXLOG] --exec-id=39-a930784e --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:35:14.122 P00   INFO: found 000000010000000000000002 in the repo1: 17-1 archive
+2026-12-06 19:35:14.122 P00   INFO: archive-get command end: completed successfully (38ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:35:14.167 P00   INFO: archive-get command begin 2.60.1: [000000010000000000000003, pg_wal/RECOVERYXLOG] --exec-id=41-f62040ec --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:35:14.202 P00   INFO: found 000000010000000000000003 in the repo1: 17-1 archive
+2026-12-06 19:35:14.202 P00   INFO: archive-get command end: completed successfully (37ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:35:14.242 P00   INFO: archive-get command begin 2.60.1: [000000010000000000000004, pg_wal/RECOVERYXLOG] --exec-id=43-bdf02728 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:35:14.242 P00   INFO: unable to find 000000010000000000000004 in the archive
+2026-12-06 19:35:14.242 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:35:14.252 P00   INFO: archive-get command begin 2.60.1: [000000010000000000000004, pg_wal/RECOVERYXLOG] --exec-id=45-b6dc6599 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:35:14.252 P00   INFO: unable to find 000000010000000000000004 in the archive
+2026-12-06 19:35:14.252 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:35:34.274 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=59-ed58d5b4 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:35:34.274 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:35:34.274 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:35:34.280 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000000C, pg_wal/RECOVERYXLOG] --exec-id=61-e3eb7b6b --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:35:34.280 P00   INFO: unable to find 00000001000000000000000C in the archive
+2026-12-06 19:35:34.280 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:35:34.297 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=64-f6e27a64 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:35:34.297 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:35:34.297 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:35:39.283 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000000C, pg_wal/RECOVERYXLOG] --exec-id=67-41fe5fbf --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:35:39.284 P00   INFO: unable to find 00000001000000000000000C in the archive
+2026-12-06 19:35:39.284 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:35:40.595 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=83-7bd1f1de --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:35:40.596 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:35:40.596 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:35:40.602 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000000C, pg_wal/RECOVERYXLOG] --exec-id=86-ca647af1 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:35:40.602 P00   INFO: unable to find 00000001000000000000000C in the archive
+2026-12-06 19:35:40.602 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:13.295 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=98-f6d18f80 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:13.298 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:40:13.298 P00   INFO: archive-get command end: completed successfully (5ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:13.304 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000007A, pg_wal/RECOVERYXLOG] --exec-id=100-ce860bdd --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:13.327 P00   INFO: found 00000001000000000000007A in the repo1: 17-1 archive
+2026-12-06 19:40:13.327 P00   INFO: archive-get command end: completed successfully (25ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:13.427 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000007B, pg_wal/RECOVERYXLOG] --exec-id=102-e6113163 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:13.449 P00   INFO: found 00000001000000000000007B in the repo1: 17-1 archive
+2026-12-06 19:40:13.449 P00   INFO: archive-get command end: completed successfully (23ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:13.519 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000007C, pg_wal/RECOVERYXLOG] --exec-id=104-de08a348 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:13.542 P00   INFO: found 00000001000000000000007C in the repo1: 17-1 archive
+2026-12-06 19:40:13.542 P00   INFO: archive-get command end: completed successfully (25ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:13.607 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000007D, pg_wal/RECOVERYXLOG] --exec-id=106-0eb6beb0 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:13.630 P00   INFO: found 00000001000000000000007D in the repo1: 17-1 archive
+2026-12-06 19:40:13.630 P00   INFO: archive-get command end: completed successfully (25ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:13.696 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000007E, pg_wal/RECOVERYXLOG] --exec-id=108-af3c51a2 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:13.719 P00   INFO: found 00000001000000000000007E in the repo1: 17-1 archive
+2026-12-06 19:40:13.719 P00   INFO: archive-get command end: completed successfully (25ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:13.795 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000007F, pg_wal/RECOVERYXLOG] --exec-id=110-ede988c6 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:13.819 P00   INFO: found 00000001000000000000007F in the repo1: 17-1 archive
+2026-12-06 19:40:13.819 P00   INFO: archive-get command end: completed successfully (26ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:13.887 P00   INFO: archive-get command begin 2.60.1: [000000010000000000000080, pg_wal/RECOVERYXLOG] --exec-id=112-73138280 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:13.910 P00   INFO: found 000000010000000000000080 in the repo1: 17-1 archive
+2026-12-06 19:40:13.910 P00   INFO: archive-get command end: completed successfully (25ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:13.978 P00   INFO: archive-get command begin 2.60.1: [000000010000000000000081, pg_wal/RECOVERYXLOG] --exec-id=114-09d83ab6 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:14.000 P00   INFO: found 000000010000000000000081 in the repo1: 17-1 archive
+2026-12-06 19:40:14.000 P00   INFO: archive-get command end: completed successfully (24ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:14.066 P00   INFO: archive-get command begin 2.60.1: [000000010000000000000082, pg_wal/RECOVERYXLOG] --exec-id=116-431d64e1 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:14.088 P00   INFO: found 000000010000000000000082 in the repo1: 17-1 archive
+2026-12-06 19:40:14.088 P00   INFO: archive-get command end: completed successfully (24ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:14.153 P00   INFO: archive-get command begin 2.60.1: [000000010000000000000083, pg_wal/RECOVERYXLOG] --exec-id=118-f38ce4f3 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:14.176 P00   INFO: found 000000010000000000000083 in the repo1: 17-1 archive
+2026-12-06 19:40:14.176 P00   INFO: archive-get command end: completed successfully (26ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:14.285 P00   INFO: archive-get command begin 2.60.1: [000000010000000000000084, pg_wal/RECOVERYXLOG] --exec-id=120-83d5d6a6 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:14.308 P00   INFO: found 000000010000000000000084 in the repo1: 17-1 archive
+2026-12-06 19:40:14.308 P00   INFO: archive-get command end: completed successfully (24ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:14.378 P00   INFO: archive-get command begin 2.60.1: [000000010000000000000085, pg_wal/RECOVERYXLOG] --exec-id=122-485c374c --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:14.400 P00   INFO: found 000000010000000000000085 in the repo1: 17-1 archive
+2026-12-06 19:40:14.400 P00   INFO: archive-get command end: completed successfully (23ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:14.482 P00   INFO: archive-get command begin 2.60.1: [000000010000000000000086, pg_wal/RECOVERYXLOG] --exec-id=124-5b55df79 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:14.507 P00   INFO: found 000000010000000000000086 in the repo1: 17-1 archive
+2026-12-06 19:40:14.507 P00   INFO: archive-get command end: completed successfully (27ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:14.581 P00   INFO: archive-get command begin 2.60.1: [000000010000000000000087, pg_wal/RECOVERYXLOG] --exec-id=126-f252f45f --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:14.600 P00   INFO: found 000000010000000000000087 in the repo1: 17-1 archive
+2026-12-06 19:40:14.600 P00   INFO: archive-get command end: completed successfully (21ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:14.661 P00   INFO: archive-get command begin 2.60.1: [000000010000000000000088, pg_wal/RECOVERYXLOG] --exec-id=128-32b534e6 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:14.661 P00   INFO: unable to find 000000010000000000000088 in the archive
+2026-12-06 19:40:14.661 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:14.668 P00   INFO: archive-get command begin 2.60.1: [000000010000000000000087, pg_wal/RECOVERYXLOG] --exec-id=130-a132f019 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:14.686 P00   INFO: found 000000010000000000000087 in the repo1: 17-1 archive
+2026-12-06 19:40:14.686 P00   INFO: archive-get command end: completed successfully (19ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:14.730 P00   INFO: archive-get command begin 2.60.1: [000000010000000000000088, pg_wal/RECOVERYXLOG] --exec-id=132-f65b345e --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:14.730 P00   INFO: unable to find 000000010000000000000088 in the archive
+2026-12-06 19:40:14.730 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:34.158 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=136-0b882ccc --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:34.159 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:40:34.159 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:34.166 P00   INFO: archive-get command begin 2.60.1: [000000010000000000000088, pg_wal/RECOVERYXLOG] --exec-id=138-3e8eff2d --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:34.194 P00   INFO: found 000000010000000000000088 in the repo1: 17-1 archive
+2026-12-06 19:40:34.194 P00   INFO: archive-get command end: completed successfully (29ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:34.426 P00   INFO: archive-get command begin 2.60.1: [000000010000000000000089, pg_wal/RECOVERYXLOG] --exec-id=140-cbe19e67 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:34.453 P00   INFO: found 000000010000000000000089 in the repo1: 17-1 archive
+2026-12-06 19:40:34.453 P00   INFO: archive-get command end: completed successfully (29ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:34.763 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000008A, pg_wal/RECOVERYXLOG] --exec-id=142-5d23ff75 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:34.801 P00   INFO: found 00000001000000000000008A in the repo1: 17-1 archive
+2026-12-06 19:40:34.801 P00   INFO: archive-get command end: completed successfully (40ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:35.091 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000008B, pg_wal/RECOVERYXLOG] --exec-id=144-0ad543ff --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:35.120 P00   INFO: found 00000001000000000000008B in the repo1: 17-1 archive
+2026-12-06 19:40:35.121 P00   INFO: archive-get command end: completed successfully (31ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:35.265 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000008C, pg_wal/RECOVERYXLOG] --exec-id=146-f720395f --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:35.292 P00   INFO: found 00000001000000000000008C in the repo1: 17-1 archive
+2026-12-06 19:40:35.292 P00   INFO: archive-get command end: completed successfully (28ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:35.444 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000008D, pg_wal/RECOVERYXLOG] --exec-id=148-3e137410 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:35.471 P00   INFO: found 00000001000000000000008D in the repo1: 17-1 archive
+2026-12-06 19:40:35.471 P00   INFO: archive-get command end: completed successfully (28ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:35.611 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000008E, pg_wal/RECOVERYXLOG] --exec-id=150-d642d1b2 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:35.612 P00   INFO: unable to find 00000001000000000000008E in the archive
+2026-12-06 19:40:35.612 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:35.618 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000008E, pg_wal/RECOVERYXLOG] --exec-id=152-ffd632a5 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:35.618 P00   INFO: unable to find 00000001000000000000008E in the archive
+2026-12-06 19:40:35.618 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:35.632 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=155-31042d71 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:35.632 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:40:35.632 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:39.167 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000008E, pg_wal/RECOVERYXLOG] --exec-id=157-87a4915f --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:39.168 P00   INFO: unable to find 00000001000000000000008E in the archive
+2026-12-06 19:40:39.168 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:39.183 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=160-07377305 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:39.183 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:40:39.183 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:44.171 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000008E, pg_wal/RECOVERYXLOG] --exec-id=162-aa4edda3 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:44.172 P00   INFO: unable to find 00000001000000000000008E in the archive
+2026-12-06 19:40:44.172 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:44.185 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=165-83c23cd8 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:44.186 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:40:44.186 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:49.175 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000008E, pg_wal/RECOVERYXLOG] --exec-id=167-bb9b522a --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:49.204 P00   INFO: found 00000001000000000000008E in the repo1: 17-1 archive
+2026-12-06 19:40:49.204 P00   INFO: archive-get command end: completed successfully (31ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:49.532 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000008F, pg_wal/RECOVERYXLOG] --exec-id=169-703aafac --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:49.533 P00   INFO: unable to find 00000001000000000000008F in the archive
+2026-12-06 19:40:49.533 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:49.540 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000008E, pg_wal/RECOVERYXLOG] --exec-id=171-c033bc94 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:49.569 P00   INFO: found 00000001000000000000008E in the repo1: 17-1 archive
+2026-12-06 19:40:49.569 P00   INFO: archive-get command end: completed successfully (31ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:49.632 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000008F, pg_wal/RECOVERYXLOG] --exec-id=173-67812f61 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:49.632 P00   INFO: unable to find 00000001000000000000008F in the archive
+2026-12-06 19:40:49.632 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:49.648 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=176-b6eb3b89 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:49.648 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:40:49.648 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:54.176 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000008F, pg_wal/RECOVERYXLOG] --exec-id=178-c0e3358a --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:54.176 P00   INFO: unable to find 00000001000000000000008F in the archive
+2026-12-06 19:40:54.176 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:54.191 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=181-e10649fe --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:54.192 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:40:54.192 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:59.179 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000008F, pg_wal/RECOVERYXLOG] --exec-id=183-9ea95eea --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:59.180 P00   INFO: unable to find 00000001000000000000008F in the archive
+2026-12-06 19:40:59.180 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:40:59.193 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=186-213a172f --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:40:59.193 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:40:59.193 P00   INFO: archive-get command end: completed successfully (1ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:41:04.180 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000008F, pg_wal/RECOVERYXLOG] --exec-id=188-43fffbdd --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:41:04.180 P00   INFO: unable to find 00000001000000000000008F in the archive
+2026-12-06 19:41:04.180 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:42:50.475 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=191-8de749a0 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:42:50.476 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:42:50.476 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:42:50.486 P00   INFO: archive-get command begin 2.60.1: [0000000100000000000000A4, pg_wal/RECOVERYXLOG] --exec-id=193-6ed17cbc --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:42:50.486 P00   INFO: unable to find 0000000100000000000000A4 in the archive
+2026-12-06 19:42:50.486 P00   INFO: archive-get command end: completed successfully (4ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:42:50.513 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=196-701a9558 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:42:50.513 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:42:50.513 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:42:55.487 P00   INFO: archive-get command begin 2.60.1: [0000000100000000000000A4, pg_wal/RECOVERYXLOG] --exec-id=198-c930e280 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:42:55.488 P00   INFO: unable to find 0000000100000000000000A4 in the archive
+2026-12-06 19:42:55.488 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:07.843 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=201-2476ccb7 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:07.843 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:43:07.843 P00   INFO: archive-get command end: completed successfully (5ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:07.852 P00   INFO: archive-get command begin 2.60.1: [0000000100000000000000A4, pg_wal/RECOVERYXLOG] --exec-id=203-7dce0e19 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:07.852 P00   INFO: unable to find 0000000100000000000000A4 in the archive
+2026-12-06 19:43:07.852 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:07.871 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=206-f00ac564 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:07.872 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:43:07.872 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:12.852 P00   INFO: archive-get command begin 2.60.1: [0000000100000000000000A4, pg_wal/RECOVERYXLOG] --exec-id=208-0b27f87a --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:12.852 P00   INFO: unable to find 0000000100000000000000A4 in the archive
+2026-12-06 19:43:12.852 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:23.923 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=211-dabf9cc9 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:23.923 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:43:23.923 P00   INFO: archive-get command end: completed successfully (4ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:23.929 P00   INFO: archive-get command begin 2.60.1: [0000000100000000000000A5, pg_wal/RECOVERYXLOG] --exec-id=213-d530dd13 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:23.930 P00   INFO: unable to find 0000000100000000000000A5 in the archive
+2026-12-06 19:43:23.930 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:23.938 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=216-e28cc353 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:23.938 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:43:23.938 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:26.870 P00   INFO: archive-get command begin 2.60.1: [0000000100000000000000A5, pg_wal/RECOVERYXLOG] --exec-id=224-3b1980db --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:26.871 P00   INFO: unable to find 0000000100000000000000A5 in the archive
+2026-12-06 19:43:26.871 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:26.898 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=229-4d30cd31 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:26.898 P00   INFO: found 00000002.history in the repo1: 17-1 archive
+2026-12-06 19:43:26.898 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:26.904 P00   INFO: archive-get command begin 2.60.1: [00000003.history, pg_wal/RECOVERYHISTORY] --exec-id=231-85075fd7 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:26.905 P00   INFO: unable to find 00000003.history in the archive
+2026-12-06 19:43:26.905 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:26.911 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=233-2caf0bb1 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:26.911 P00   INFO: found 00000002.history in the repo1: 17-1 archive
+2026-12-06 19:43:26.911 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:26.932 P00   INFO: archive-get command begin 2.60.1: [0000000200000000000000A5, pg_wal/RECOVERYXLOG] --exec-id=236-f52c350f --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:26.933 P00   INFO: unable to find 0000000200000000000000A5 in the archive
+2026-12-06 19:43:26.933 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:26.939 P00   INFO: archive-get command begin 2.60.1: [0000000100000000000000A5, pg_wal/RECOVERYXLOG] --exec-id=238-70d297e6 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:26.940 P00   INFO: unable to find 0000000100000000000000A5 in the archive
+2026-12-06 19:43:26.940 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:44:25.986 P00   INFO: archive-get command begin 2.60.1: [00000003.history, pg_wal/RECOVERYHISTORY] --exec-id=247-23ae2d2f --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:44:25.986 P00   INFO: unable to find 00000003.history in the archive
+2026-12-06 19:44:25.986 P00   INFO: archive-get command end: completed successfully (4ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:44:25.992 P00   INFO: archive-get command begin 2.60.1: [0000000200000000000000A7, pg_wal/RECOVERYXLOG] --exec-id=249-51709d08 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:44:25.993 P00   INFO: unable to find 0000000200000000000000A7 in the archive
+2026-12-06 19:44:25.993 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:44:26.005 P00   INFO: archive-get command begin 2.60.1: [00000003.history, pg_wal/RECOVERYHISTORY] --exec-id=252-3eada68a --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:44:26.005 P00   INFO: unable to find 00000003.history in the archive
+2026-12-06 19:44:26.005 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:44:30.994 P00   INFO: archive-get command begin 2.60.1: [0000000200000000000000A7, pg_wal/RECOVERYXLOG] --exec-id=258-6bb4eef1 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:44:30.994 P00   INFO: unable to find 0000000200000000000000A7 in the archive
+2026-12-06 19:44:30.994 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:44:31.005 P00   INFO: archive-get command begin 2.60.1: [00000003.history, pg_wal/RECOVERYHISTORY] --exec-id=261-7ec3e762 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:44:31.005 P00   INFO: unable to find 00000003.history in the archive
+2026-12-06 19:44:31.005 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:44:35.995 P00   INFO: archive-get command begin 2.60.1: [0000000200000000000000A7, pg_wal/RECOVERYXLOG] --exec-id=265-1e80e678 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:44:35.996 P00   INFO: unable to find 0000000200000000000000A7 in the archive
+2026-12-06 19:44:35.996 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:44:36.007 P00   INFO: archive-get command begin 2.60.1: [00000003.history, pg_wal/RECOVERYHISTORY] --exec-id=268-cf84ba6e --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:44:36.008 P00   INFO: unable to find 00000003.history in the archive
+2026-12-06 19:44:36.008 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:44:40.995 P00   INFO: archive-get command begin 2.60.1: [0000000200000000000000A7, pg_wal/RECOVERYXLOG] --exec-id=272-501b3cf2 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:44:40.996 P00   INFO: unable to find 0000000200000000000000A7 in the archive
+2026-12-06 19:44:40.996 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:44:41.007 P00   INFO: archive-get command begin 2.60.1: [00000003.history, pg_wal/RECOVERYHISTORY] --exec-id=275-712d09d5 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:44:41.007 P00   INFO: unable to find 00000003.history in the archive
+2026-12-06 19:44:41.007 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:44:45.999 P00   INFO: archive-get command begin 2.60.1: [0000000200000000000000A7, pg_wal/RECOVERYXLOG] --exec-id=279-bcd37c13 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:44:46.000 P00   INFO: unable to find 0000000200000000000000A7 in the archive
+2026-12-06 19:44:46.000 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:44:46.014 P00   INFO: archive-get command begin 2.60.1: [00000003.history, pg_wal/RECOVERYHISTORY] --exec-id=282-c4d96a1e --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:44:46.015 P00   INFO: unable to find 00000003.history in the archive
+2026-12-06 19:44:46.015 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:44:51.000 P00   INFO: archive-get command begin 2.60.1: [0000000200000000000000A7, pg_wal/RECOVERYXLOG] --exec-id=286-fda4bf78 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:44:51.000 P00   INFO: unable to find 0000000200000000000000A7 in the archive
+2026-12-06 19:44:51.000 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:44:51.010 P00   INFO: archive-get command begin 2.60.1: [00000003.history, pg_wal/RECOVERYHISTORY] --exec-id=289-4af36c2e --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:44:51.010 P00   INFO: unable to find 00000003.history in the archive
+2026-12-06 19:44:51.010 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:44:55.342 P00   INFO: archive-get command begin 2.60.1: [0000000200000000000000A7, pg_wal/RECOVERYXLOG] --exec-id=298-da0a83ab --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:44:55.343 P00   INFO: unable to find 0000000200000000000000A7 in the archive
+2026-12-06 19:44:55.343 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:44:55.349 P00   INFO: archive-get command begin 2.60.1: [0000000200000000000000A7, pg_wal/RECOVERYXLOG] --exec-id=300-3bcfada5 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:44:55.349 P00   INFO: unable to find 0000000200000000000000A7 in the archive
+2026-12-06 19:44:55.349 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:44:55.367 P00   INFO: archive-get command begin 2.60.1: [00000003.history, pg_wal/RECOVERYHISTORY] --exec-id=302-cb3340f1 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:44:55.367 P00   INFO: unable to find 00000003.history in the archive
+2026-12-06 19:44:55.367 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:44:55.441 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=304-571ec8ed --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:44:55.441 P00   INFO: found 00000002.history in the repo1: 17-1 archive
+2026-12-06 19:44:55.441 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:53.491 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=360-680bb274 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:53.492 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:45:53.492 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:53.498 P00   INFO: archive-get command begin 2.60.1: [00000003.history, pg_wal/RECOVERYHISTORY] --exec-id=363-65b84fc4 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:53.498 P00   INFO: found 00000003.history in the repo1: 17-1 archive
+2026-12-06 19:45:53.498 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:53.511 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=365-ef2372e3 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:53.512 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:45:53.512 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:53.531 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=367-6dfc17e8 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:53.531 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:45:53.531 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:53.537 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=369-7ae8b36f --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:53.538 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:45:53.538 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:53.544 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=371-4c3890fb --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:53.544 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:45:53.544 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:58.543 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=377-13cd141c --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:58.544 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:45:58.544 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:58.551 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=379-68bcc6d1 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:58.551 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:45:58.551 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:03.544 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=381-0a45372d --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:03.545 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:46:03.545 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:03.551 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=383-58dbec1b --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:03.551 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:46:03.551 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:08.548 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=387-9100336c --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:08.548 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:46:08.548 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:08.554 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=389-f9341438 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:08.554 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:46:08.555 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:13.547 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=391-3b8739d8 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:13.547 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:46:13.547 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:13.554 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=393-ca87017c --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:13.554 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:46:13.554 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:18.551 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=395-d778444e --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:18.551 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:46:18.551 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:18.558 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=397-1eaca2e2 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:18.558 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:46:18.558 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:23.551 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=399-bb45b5e2 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:23.552 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:46:23.552 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:23.558 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=401-cb47d989 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:23.558 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:46:23.558 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:28.554 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=403-78ff2f55 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:28.555 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:46:28.555 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:28.560 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=405-c22368fa --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:28.561 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:46:28.561 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:33.555 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=407-c529ad4d --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:33.555 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:46:33.555 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:33.561 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=409-d13ae15b --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:33.562 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:46:33.562 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:38.560 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=411-267cf57e --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:38.561 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:46:38.561 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:38.567 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=413-0bff3970 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:38.567 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:46:38.567 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:43.560 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=415-ae17fae9 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:43.560 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:46:43.560 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:43.566 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=417-3eed6966 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:43.567 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:46:43.567 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:45.058 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=422-979e0a66 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:45.058 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:46:45.058 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:45.065 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=424-c1fac853 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:45.065 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:46:45.065 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:45.086 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=426-d4d081ad --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:45.086 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:46:45.086 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:45.153 P00   INFO: archive-get command begin 2.60.1: [00000003.history, pg_wal/RECOVERYHISTORY] --exec-id=428-3de1ba30 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:45.153 P00   INFO: found 00000003.history in the repo1: 17-1 archive
+2026-12-06 19:46:45.153 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:51.910 P00   INFO: archive-get command begin 2.60.1: [00000005.history, pg_wal/RECOVERYHISTORY] --exec-id=93-bd8ba126 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:51.911 P00   INFO: unable to find 00000005.history in the archive
+2026-12-06 19:47:51.911 P00   INFO: archive-get command end: completed successfully (5ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:51.917 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=97-bd072379 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:51.918 P00   INFO: found 00000004.history in the repo1: 17-1 archive
+2026-12-06 19:47:51.918 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:51.931 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000BF, pg_wal/RECOVERYXLOG] --exec-id=99-6392f7fd --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:51.931 P00   INFO: unable to find 0000000400000000000000BF in the archive
+2026-12-06 19:47:51.931 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:51.948 P00   INFO: archive-get command begin 2.60.1: [00000005.history, pg_wal/RECOVERYHISTORY] --exec-id=101-3224d8a7 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:51.948 P00   INFO: unable to find 00000005.history in the archive
+2026-12-06 19:47:51.948 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:51.954 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000BF, pg_wal/RECOVERYXLOG] --exec-id=103-dd7787ea --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:51.955 P00   INFO: unable to find 0000000400000000000000BF in the archive
+2026-12-06 19:47:51.955 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:51.961 P00   INFO: archive-get command begin 2.60.1: [00000005.history, pg_wal/RECOVERYHISTORY] --exec-id=105-8e56d112 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:51.961 P00   INFO: unable to find 00000005.history in the archive
+2026-12-06 19:47:51.961 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.223 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000BF, pg_wal/RECOVERYXLOG] --exec-id=117-84c8ea18 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.224 P00   INFO: unable to find 0000000400000000000000BF in the archive
+2026-12-06 19:47:53.224 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.230 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000BF, pg_wal/RECOVERYXLOG] --exec-id=119-cee0458d --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.230 P00   INFO: unable to find 0000000400000000000000BF in the archive
+2026-12-06 19:47:53.230 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.246 P00   INFO: archive-get command begin 2.60.1: [00000005.history, pg_wal/RECOVERYHISTORY] --exec-id=121-2861c86f --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.246 P00   INFO: unable to find 00000005.history in the archive
+2026-12-06 19:47:53.246 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.302 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=123-ed60dc31 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.302 P00   INFO: found 00000004.history in the repo1: 17-1 archive
+2026-12-06 19:47:53.302 P00   INFO: archive-get command end: completed successfully (2ms)

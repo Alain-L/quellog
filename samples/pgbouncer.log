@@ -1,0 +1,474 @@
+2026-12-06 19:35:16.012 UTC [1] LOG kernel file descriptor limit: 524288 (hard: 524288); max_client_conn: 300, max expected fd use: 372
+2026-12-06 19:35:16.013 UTC [1] LOG listening on 0.0.0.0:6432
+2026-12-06 19:35:16.013 UTC [1] LOG listening on unix:/tmp/.s.PGSQL.6432
+2026-12-06 19:35:16.013 UTC [1] LOG process up: PgBouncer 1.26.1, libevent 2.1.13-stable (epoll), adns: c-ares 1.34.5, tls: OpenSSL 3.5.9 29 Sep 2026
+2026-12-06 19:35:26.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:35:36.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:35:42.426 UTC [1] LOG C-0x558bd807b5b0: bench/app@10.89.2.9:57750 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:35:42.434 UTC [1] LOG S-0x558bd8090f20: bench/app@10.89.2.5:5432 new connection to server (from 10.89.2.8:34652)
+2026-12-06 19:35:42.444 UTC [1] LOG C-0x558bd807b5b0: bench/app@10.89.2.9:57750 closing because: client close request (age=0s)
+2026-12-06 19:35:42.445 UTC [1] LOG C-0x558bd807b5b0: bench/app@10.89.2.9:57760 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:35:42.445 UTC [1] LOG C-0x558bd807bc98: bench/app@10.89.2.9:57762 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:35:42.447 UTC [1] LOG C-0x558bd807c380: bench/app@10.89.2.9:57764 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:35:42.449 UTC [1] LOG C-0x558bd807ca68: bench/app@10.89.2.9:57770 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:35:42.449 UTC [1] LOG C-0x558bd807d150: bench/app@10.89.2.9:57768 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:35:42.451 UTC [1] LOG C-0x558bd807d838: bench/app@10.89.2.9:57784 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:35:42.513 UTC [1] LOG C-0x558bd807df20: bench/app@10.89.2.9:57798 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:35:42.517 UTC [1] LOG C-0x558bd807df20: bench/app@10.89.2.9:57798 closing because: client close request (age=0s)
+2026-12-06 19:35:42.517 UTC [1] LOG C-0x558bd807df20: bench/app@10.89.2.9:57814 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:35:42.520 UTC [1] LOG C-0x558bd807e608: bench/app@10.89.2.9:57830 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:35:42.523 UTC [1] LOG C-0x558bd807ecf0: bench/app@10.89.2.9:57842 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:35:42.604 UTC [1] LOG C-0x558bd807f3d8: bench/app@10.89.2.9:57846 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:35:42.609 UTC [1] LOG C-0x558bd807f3d8: bench/app@10.89.2.9:57846 closing because: client close request (age=0s)
+2026-12-06 19:35:42.610 UTC [1] LOG C-0x558bd807f3d8: bench/app@10.89.2.9:57856 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:35:42.615 UTC [1] LOG C-0x558bd807fac0: bench/app@10.89.2.9:57858 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:35:42.697 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:57874 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:35:42.702 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:57874 closing because: client close request (age=0s)
+2026-12-06 19:35:42.789 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:57884 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:35:42.903 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:57884 closing because: client close request (age=0s)
+2026-12-06 19:35:43.339 UTC [1] LOG S-0x558bd8091608: bench/app@10.89.2.5:5432 new connection to server (from 10.89.2.8:34660)
+2026-12-06 19:35:46.013 UTC [1] LOG stats: 4 xacts/s, 10 queries/s, 0 client parses/s, 0 server parses/s, 1 binds/s, 1 client logins/s, in 1330 B/s, out 465 B/s, xact 4025 us, query 1671 us, wait 169 us
+2026-12-06 19:35:47.725 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:40474 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:35:47.729 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:40474 closing because: client close request (age=0s)
+2026-12-06 19:35:49.132 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.5:5432 new connection to server (from 10.89.2.8:35960)
+2026-12-06 19:35:50.657 UTC [1] LOG S-0x558bd80923d8: bench/app@10.89.2.5:5432 new connection to server (from 10.89.2.8:35972)
+2026-12-06 19:35:52.753 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:40476 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:35:52.759 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:40476 closing because: client close request (age=0s)
+2026-12-06 19:35:56.014 UTC [1] LOG stats: 8 xacts/s, 23 queries/s, 0 client parses/s, 0 server parses/s, 2 binds/s, 0 client logins/s, in 1515 B/s, out 897 B/s, xact 100909 us, query 34446 us, wait 158 us
+2026-12-06 19:35:57.782 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:60456 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:35:57.786 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:60456 closing because: client close request (age=0s)
+2026-12-06 19:36:02.809 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:60462 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:02.813 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:60462 closing because: client close request (age=0s)
+2026-12-06 19:36:02.926 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:60466 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:03.027 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:60466 closing because: client close request (age=0s)
+2026-12-06 19:36:06.013 UTC [1] LOG stats: 8 xacts/s, 26 queries/s, 0 client parses/s, 0 server parses/s, 2 binds/s, 0 client logins/s, in 1736 B/s, out 1032 B/s, xact 3735 us, query 1112 us, wait 0 us
+2026-12-06 19:36:07.838 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:38628 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:07.849 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:38628 closing because: client close request (age=0s)
+2026-12-06 19:36:07.982 UTC [1] LOG S-0x558bd8092ac0: bench/app@10.89.2.5:5432 new connection to server (from 10.89.2.8:45214)
+2026-12-06 19:36:09.127 UTC [1] LOG S-0x558bd80931a8: bench/app@10.89.2.5:5432 new connection to server (from 10.89.2.8:45228)
+2026-12-06 19:36:10.751 UTC [1] LOG S-0x558bd8093890: bench/app@10.89.2.5:5432 new connection to server (from 10.89.2.8:45242)
+2026-12-06 19:36:12.876 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:38634 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:12.881 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:38634 closing because: client close request (age=0s)
+2026-12-06 19:36:16.013 UTC [1] LOG stats: 8 xacts/s, 25 queries/s, 0 client parses/s, 0 server parses/s, 3 binds/s, 0 client logins/s, in 1569 B/s, out 943 B/s, xact 303935 us, query 102009 us, wait 324 us
+2026-12-06 19:36:17.909 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:36828 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:17.917 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:36828 closing because: client close request (age=0s)
+2026-12-06 19:36:22.123 UTC [1] LOG S-0x558bd8093f78: bench/app@10.89.2.5:5432 new connection to server (from 10.89.2.8:35918)
+2026-12-06 19:36:22.943 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:36844 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:22.947 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:36844 closing because: client close request (age=0s)
+2026-12-06 19:36:23.341 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:36850 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:26.013 UTC [1] LOG stats: 10 xacts/s, 27 queries/s, 0 client parses/s, 0 server parses/s, 4 binds/s, 0 client logins/s, in 1790 B/s, out 1084 B/s, xact 318146 us, query 115013 us, wait 67 us
+2026-12-06 19:36:26.359 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:36850 closing because: client close request (age=3s)
+2026-12-06 19:36:27.973 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:42794 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:27.979 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:42794 closing because: client close request (age=0s)
+2026-12-06 19:36:33.004 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:42798 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:33.009 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:42798 closing because: client close request (age=0s)
+2026-12-06 19:36:34.504 UTC [1] LOG C-0x558bd80801a8: pgbouncer/postgres@10.89.2.9:42810 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-06 19:36:34.511 UTC [1] LOG RELOAD command issued
+2026-12-06 19:36:34.512 UTC [1] LOG C-0x558bd80801a8: pgbouncer/postgres@10.89.2.9:42810 closing because: client close request (age=0s)
+2026-12-06 19:36:34.637 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:42818 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.680 UTC [1] LOG S-0x558bd8091608: bench/app@10.89.2.5:5432 closing because: too many servers in the pool (age=51s)
+2026-12-06 19:36:34.681 UTC [1] LOG S-0x558bd8092ac0: bench/app@10.89.2.5:5432 closing because: too many servers in the pool (age=26s)
+2026-12-06 19:36:34.727 UTC [1] LOG C-0x558bd8080890: bench/app@10.89.2.9:47762 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.731 UTC [1] LOG C-0x558bd8080890: bench/app@10.89.2.9:47762 closing because: client close request (age=0s)
+2026-12-06 19:36:34.732 UTC [1] LOG C-0x558bd8080890: bench/app@10.89.2.9:47766 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.735 UTC [1] LOG C-0x558bd8080f78: bench/app@10.89.2.9:47770 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.738 UTC [1] LOG C-0x558bd8081660: bench/app@10.89.2.9:47772 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.741 UTC [1] LOG C-0x558bd8081d48: bench/app@10.89.2.9:47786 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.743 UTC [1] LOG C-0x558bd8082430: bench/app@10.89.2.9:47788 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.746 UTC [1] LOG C-0x558bd8082b18: bench/app@10.89.2.9:47790 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.749 UTC [1] LOG C-0x558bd8083200: bench/app@10.89.2.9:47798 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.753 UTC [1] LOG C-0x558bd80838e8: bench/app@10.89.2.9:47808 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.755 UTC [1] LOG C-0x558bd8083fd0: bench/app@10.89.2.9:47812 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.758 UTC [1] LOG C-0x558bd80846b8: bench/app@10.89.2.9:47816 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.761 UTC [1] LOG C-0x558bd8084da0: bench/app@10.89.2.9:47824 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.764 UTC [1] LOG C-0x558bd8085488: bench/app@10.89.2.9:47836 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.767 UTC [1] LOG C-0x558bd8085b70: bench/app@10.89.2.9:47842 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.770 UTC [1] LOG C-0x558bd8086258: bench/app@10.89.2.9:47858 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.773 UTC [1] LOG C-0x558bd8086940: bench/app@10.89.2.9:47864 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.776 UTC [1] LOG C-0x558bd8087028: bench/app@10.89.2.9:47874 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.779 UTC [1] LOG C-0x558bd8087710: bench/app@10.89.2.9:47888 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.782 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:47896 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.785 UTC [1] LOG C-0x558bd80884e0: bench/app@10.89.2.9:47900 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.788 UTC [1] LOG C-0x558bd8088bc8: bench/app@10.89.2.9:47914 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.791 UTC [1] LOG C-0x558bd80892b0: bench/app@10.89.2.9:47918 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.794 UTC [1] LOG C-0x558bd8089998: bench/app@10.89.2.9:47920 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.797 UTC [1] LOG C-0x558bd808a080: bench/app@10.89.2.9:47936 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.800 UTC [1] LOG C-0x558bd808a768: bench/app@10.89.2.9:47950 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.803 UTC [1] LOG C-0x558bd808ae50: bench/app@10.89.2.9:47966 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.806 UTC [1] LOG C-0x558bd808b538: bench/app@10.89.2.9:47968 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.809 UTC [1] LOG C-0x558bd808bc20: bench/app@10.89.2.9:47978 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.814 UTC [1] LOG C-0x558bd808c308: bench/app@10.89.2.9:47990 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.817 UTC [1] LOG C-0x558bd808c9f0: bench/app@10.89.2.9:47998 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.820 UTC [1] LOG C-0x558bd808d0d8: bench/app@10.89.2.9:48008 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.823 UTC [1] LOG C-0x558bd808d7c0: bench/app@10.89.2.9:48010 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.826 UTC [1] LOG C-0x558bd808dea8: bench/app@10.89.2.9:48016 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.830 UTC [1] LOG C-0x558bd808e590: bench/app@10.89.2.9:48022 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.832 UTC [1] LOG C-0x558bd808ec78: bench/app@10.89.2.9:48038 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.835 UTC [1] LOG C-0x558bd808f360: bench/app@10.89.2.9:48040 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.838 UTC [1] LOG C-0x558bd808fa48: bench/app@10.89.2.9:48052 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.857 UTC [1] LOG C-0x558bd8090130: bench/app@10.89.2.9:48056 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.860 UTC [1] LOG C-0x558bd8090818: bench/app@10.89.2.9:48068 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.863 UTC [1] LOG C-0x558bd80b92d0: bench/app@10.89.2.9:48082 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:34.866 UTC [1] LOG C-0x558bd80b99b8: bench/app@10.89.2.9:48088 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:36.013 UTC [1] LOG stats: 13 xacts/s, 29 queries/s, 0 client parses/s, 0 server parses/s, 2 binds/s, 4 client logins/s, in 1560 B/s, out 990 B/s, xact 68900 us, query 31037 us, wait 66791 us
+2026-12-06 19:36:38.032 UTC [1] LOG C-0x558bd80ba0a0: bench/app@10.89.2.9:48094 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:40.014 UTC [1] LOG C-0x558bd8090130: bench/app@10.89.2.9:48056 closing because: query_wait_timeout (age=5s)
+2026-12-06 19:36:40.014 UTC [1] WARNING C-0x558bd8090130: bench/app@10.89.2.9:48056 pooler error: query_wait_timeout
+2026-12-06 19:36:40.014 UTC [1] LOG C-0x558bd8090818: bench/app@10.89.2.9:48068 closing because: query_wait_timeout (age=5s)
+2026-12-06 19:36:40.014 UTC [1] WARNING C-0x558bd8090818: bench/app@10.89.2.9:48068 pooler error: query_wait_timeout
+2026-12-06 19:36:40.014 UTC [1] LOG C-0x558bd80b92d0: bench/app@10.89.2.9:48082 closing because: query_wait_timeout (age=5s)
+2026-12-06 19:36:40.014 UTC [1] WARNING C-0x558bd80b92d0: bench/app@10.89.2.9:48082 pooler error: query_wait_timeout
+2026-12-06 19:36:40.014 UTC [1] LOG C-0x558bd80b99b8: bench/app@10.89.2.9:48088 closing because: query_wait_timeout (age=5s)
+2026-12-06 19:36:40.014 UTC [1] WARNING C-0x558bd80b99b8: bench/app@10.89.2.9:48088 pooler error: query_wait_timeout
+2026-12-06 19:36:40.014 UTC [1] LOG C-0x558bd807b5b0: bench/app@10.89.2.9:57760 closing because: query_wait_timeout (age=57s)
+2026-12-06 19:36:40.014 UTC [1] WARNING C-0x558bd807b5b0: bench/app@10.89.2.9:57760 pooler error: query_wait_timeout
+2026-12-06 19:36:40.014 UTC [1] LOG C-0x558bd807c380: bench/app@10.89.2.9:57764 closing because: query_wait_timeout (age=57s)
+2026-12-06 19:36:40.014 UTC [1] WARNING C-0x558bd807c380: bench/app@10.89.2.9:57764 pooler error: query_wait_timeout
+2026-12-06 19:36:40.347 UTC [1] LOG C-0x558bd807f3d8: bench/app@10.89.2.9:57856 closing because: query_wait_timeout (age=57s)
+2026-12-06 19:36:40.347 UTC [1] WARNING C-0x558bd807f3d8: bench/app@10.89.2.9:57856 pooler error: query_wait_timeout
+2026-12-06 19:36:40.678 UTC [1] LOG C-0x558bd807ca68: bench/app@10.89.2.9:57770 closing because: query_wait_timeout (age=58s)
+2026-12-06 19:36:40.678 UTC [1] WARNING C-0x558bd807ca68: bench/app@10.89.2.9:57770 pooler error: query_wait_timeout
+2026-12-06 19:36:40.678 UTC [1] LOG C-0x558bd807bc98: bench/app@10.89.2.9:57762 closing because: query_wait_timeout (age=58s)
+2026-12-06 19:36:40.678 UTC [1] WARNING C-0x558bd807bc98: bench/app@10.89.2.9:57762 pooler error: query_wait_timeout
+2026-12-06 19:36:40.678 UTC [1] LOG C-0x558bd807fac0: bench/app@10.89.2.9:57858 closing because: query_wait_timeout (age=58s)
+2026-12-06 19:36:40.678 UTC [1] WARNING C-0x558bd807fac0: bench/app@10.89.2.9:57858 pooler error: query_wait_timeout
+2026-12-06 19:36:40.678 UTC [1] LOG C-0x558bd807d838: bench/app@10.89.2.9:57784 closing because: query_wait_timeout (age=58s)
+2026-12-06 19:36:40.678 UTC [1] WARNING C-0x558bd807d838: bench/app@10.89.2.9:57784 pooler error: query_wait_timeout
+2026-12-06 19:36:41.013 UTC [1] LOG C-0x558bd807d150: bench/app@10.89.2.9:57768 closing because: query_wait_timeout (age=58s)
+2026-12-06 19:36:41.013 UTC [1] WARNING C-0x558bd807d150: bench/app@10.89.2.9:57768 pooler error: query_wait_timeout
+2026-12-06 19:36:41.345 UTC [1] LOG C-0x558bd807e608: bench/app@10.89.2.9:57830 closing because: query_wait_timeout (age=58s)
+2026-12-06 19:36:41.346 UTC [1] WARNING C-0x558bd807e608: bench/app@10.89.2.9:57830 pooler error: query_wait_timeout
+2026-12-06 19:36:43.014 UTC [1] LOG C-0x558bd807df20: bench/app@10.89.2.9:57814 closing because: query_wait_timeout (age=60s)
+2026-12-06 19:36:43.014 UTC [1] WARNING C-0x558bd807df20: bench/app@10.89.2.9:57814 pooler error: query_wait_timeout
+2026-12-06 19:36:43.346 UTC [1] LOG C-0x558bd80ba0a0: bench/app@10.89.2.9:48094 closing because: query_wait_timeout (age=5s)
+2026-12-06 19:36:43.346 UTC [1] WARNING C-0x558bd80ba0a0: bench/app@10.89.2.9:48094 pooler error: query_wait_timeout
+2026-12-06 19:36:46.013 UTC [1] LOG stats: 6 xacts/s, 6 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 155 B/s, out 399 B/s, xact 4700258 us, query 4700258 us, wait 4417277 us
+2026-12-06 19:36:46.382 UTC [1] LOG C-0x558bd80ba0a0: bench/app@10.89.2.9:49478 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:48.013 UTC [1] LOG C-0x558bd807ecf0: bench/app@10.89.2.9:57842 closing because: query_wait_timeout (age=65s)
+2026-12-06 19:36:48.013 UTC [1] WARNING C-0x558bd807ecf0: bench/app@10.89.2.9:57842 pooler error: query_wait_timeout
+2026-12-06 19:36:48.370 UTC [1] LOG C-0x558bd807ecf0: bench/app@10.89.2.9:49492 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:36:51.678 UTC [1] LOG C-0x558bd80ba0a0: bench/app@10.89.2.9:49478 closing because: query_wait_timeout (age=5s)
+2026-12-06 19:36:51.678 UTC [1] WARNING C-0x558bd80ba0a0: bench/app@10.89.2.9:49478 pooler error: query_wait_timeout
+2026-12-06 19:36:53.678 UTC [1] LOG C-0x558bd807ecf0: bench/app@10.89.2.9:49492 closing because: query_wait_timeout (age=5s)
+2026-12-06 19:36:53.678 UTC [1] WARNING C-0x558bd807ecf0: bench/app@10.89.2.9:49492 pooler error: query_wait_timeout
+2026-12-06 19:36:56.013 UTC [1] LOG stats: 6 xacts/s, 6 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 150 B/s, out 390 B/s, xact 5816533 us, query 5816533 us, wait 5008553 us
+2026-12-06 19:36:58.701 UTC [1] LOG C-0x558bd807ecf0: bench/app@10.89.2.9:33780 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:37:03.914 UTC [1] LOG C-0x558bd807ecf0: bench/app@10.89.2.9:33780 closing because: client close request (age=5s)
+2026-12-06 19:37:04.677 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:42818 closing because: client_idle_timeout (age=30s)
+2026-12-06 19:37:04.677 UTC [1] WARNING C-0x558bd80801a8: bench/app@10.89.2.9:42818 pooler error: client_idle_timeout
+2026-12-06 19:37:06.013 UTC [1] LOG stats: 6 xacts/s, 6 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 156 B/s, out 405 B/s, xact 5995459 us, query 5995459 us, wait 5010525 us
+2026-12-06 19:37:08.940 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:39940 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:37:11.702 UTC [1] LOG C-0x558bd807ecf0: bench/app@10.89.2.9:39946 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:37:14.013 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:39940 closing because: query_wait_timeout (age=5s)
+2026-12-06 19:37:14.013 UTC [1] WARNING C-0x558bd80801a8: bench/app@10.89.2.9:39940 pooler error: query_wait_timeout
+2026-12-06 19:37:14.931 UTC [1] LOG C-0x558bd8089998: bench/app@10.89.2.9:47920 closing because: client close request (age=40s)
+2026-12-06 19:37:14.931 UTC [1] LOG C-0x558bd808a768: bench/app@10.89.2.9:47950 closing because: client close request (age=40s)
+2026-12-06 19:37:14.932 UTC [1] LOG C-0x558bd8088bc8: bench/app@10.89.2.9:47914 closing because: client close request (age=40s)
+2026-12-06 19:37:14.932 UTC [1] LOG C-0x558bd80884e0: bench/app@10.89.2.9:47900 closing because: client close request (age=40s)
+2026-12-06 19:37:14.932 UTC [1] LOG C-0x558bd80892b0: bench/app@10.89.2.9:47918 closing because: client close request (age=40s)
+2026-12-06 19:37:14.932 UTC [1] LOG C-0x558bd808a080: bench/app@10.89.2.9:47936 closing because: client close request (age=40s)
+2026-12-06 19:37:15.933 UTC [1] LOG C-0x558bd808bc20: bench/app@10.89.2.9:47978 closing because: client close request (age=41s)
+2026-12-06 19:37:15.933 UTC [1] LOG C-0x558bd808b538: bench/app@10.89.2.9:47968 closing because: client close request (age=41s)
+2026-12-06 19:37:15.933 UTC [1] LOG C-0x558bd808c9f0: bench/app@10.89.2.9:47998 closing because: client close request (age=41s)
+2026-12-06 19:37:15.933 UTC [1] LOG C-0x558bd808ae50: bench/app@10.89.2.9:47966 closing because: client close request (age=41s)
+2026-12-06 19:37:15.933 UTC [1] LOG C-0x558bd808c308: bench/app@10.89.2.9:47990 closing because: client close request (age=41s)
+2026-12-06 19:37:15.934 UTC [1] LOG C-0x558bd808d0d8: bench/app@10.89.2.9:48008 closing because: client close request (age=41s)
+2026-12-06 19:37:16.013 UTC [1] LOG stats: 4 xacts/s, 4 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 149 B/s, out 389 B/s, xact 7210438 us, query 7210438 us, wait 5007161 us
+2026-12-06 19:37:16.935 UTC [1] LOG C-0x558bd808fa48: bench/app@10.89.2.9:48052 closing because: client close request (age=42s)
+2026-12-06 19:37:16.935 UTC [1] LOG C-0x558bd808dea8: bench/app@10.89.2.9:48016 closing because: client close request (age=42s)
+2026-12-06 19:37:16.935 UTC [1] LOG C-0x558bd808e590: bench/app@10.89.2.9:48022 closing because: client close request (age=42s)
+2026-12-06 19:37:16.935 UTC [1] LOG C-0x558bd808ec78: bench/app@10.89.2.9:48038 closing because: client close request (age=42s)
+2026-12-06 19:37:16.935 UTC [1] LOG C-0x558bd808f360: bench/app@10.89.2.9:48040 closing because: client close request (age=42s)
+2026-12-06 19:37:16.936 UTC [1] LOG C-0x558bd808d7c0: bench/app@10.89.2.9:48010 closing because: client close request (age=42s)
+2026-12-06 19:37:17.013 UTC [1] LOG C-0x558bd8081660: bench/app@10.89.2.9:47772 closing because: query_wait_timeout (age=42s)
+2026-12-06 19:37:17.014 UTC [1] WARNING C-0x558bd8081660: bench/app@10.89.2.9:47772 pooler error: query_wait_timeout
+2026-12-06 19:37:17.056 UTC [1] LOG C-0x558bd807ecf0: bench/app@10.89.2.9:39946 closing because: client close request (age=5s)
+2026-12-06 19:37:17.936 UTC [1] LOG C-0x558bd8081d48: bench/app@10.89.2.9:47786 closing because: client close request (age=43s)
+2026-12-06 19:37:17.936 UTC [1] LOG C-0x558bd8080f78: bench/app@10.89.2.9:47770 closing because: client close request (age=43s)
+2026-12-06 19:37:17.936 UTC [1] LOG C-0x558bd8080890: bench/app@10.89.2.9:47766 closing because: client close request (age=43s)
+2026-12-06 19:37:17.937 UTC [1] LOG C-0x558bd8082b18: bench/app@10.89.2.9:47790 closing because: client close request (age=43s)
+2026-12-06 19:37:17.937 UTC [1] LOG C-0x558bd8082430: bench/app@10.89.2.9:47788 closing because: client close request (age=43s)
+2026-12-06 19:37:18.057 UTC [1] LOG C-0x558bd8084da0: bench/app@10.89.2.9:47824 closing because: client close request (age=43s)
+2026-12-06 19:37:18.938 UTC [1] LOG C-0x558bd80838e8: bench/app@10.89.2.9:47808 closing because: client close request (age=44s)
+2026-12-06 19:37:18.938 UTC [1] LOG C-0x558bd80846b8: bench/app@10.89.2.9:47816 closing because: client close request (age=44s)
+2026-12-06 19:37:18.938 UTC [1] LOG C-0x558bd8085488: bench/app@10.89.2.9:47836 closing because: client close request (age=44s)
+2026-12-06 19:37:18.938 UTC [1] LOG C-0x558bd8083fd0: bench/app@10.89.2.9:47812 closing because: client close request (age=44s)
+2026-12-06 19:37:18.938 UTC [1] LOG C-0x558bd8083200: bench/app@10.89.2.9:47798 closing because: client close request (age=44s)
+2026-12-06 19:37:19.037 UTC [1] LOG C-0x558bd8083200: bench/app@10.89.2.9:45162 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:37:19.058 UTC [1] LOG C-0x558bd8087028: bench/app@10.89.2.9:47874 closing because: client close request (age=44s)
+2026-12-06 19:37:19.059 UTC [1] LOG C-0x558bd8083200: bench/app@10.89.2.9:45162 closing because: client close request (age=0s)
+2026-12-06 19:37:19.939 UTC [1] LOG C-0x558bd8086258: bench/app@10.89.2.9:47858 closing because: client close request (age=45s)
+2026-12-06 19:37:19.940 UTC [1] LOG C-0x558bd8085b70: bench/app@10.89.2.9:47842 closing because: client close request (age=45s)
+2026-12-06 19:37:19.940 UTC [1] LOG C-0x558bd8086940: bench/app@10.89.2.9:47864 closing because: client close request (age=45s)
+2026-12-06 19:37:19.940 UTC [1] LOG C-0x558bd8087710: bench/app@10.89.2.9:47888 closing because: client close request (age=45s)
+2026-12-06 19:37:19.940 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:47896 closing because: client close request (age=45s)
+2026-12-06 19:37:20.108 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:45172 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-06 19:37:20.116 UTC [1] LOG PAUSE command issued
+2026-12-06 19:37:20.116 UTC [1] LOG S-0x558bd80923d8: bench/app@10.89.2.5:5432 closing because: pause mode (age=89s)
+2026-12-06 19:37:20.116 UTC [1] LOG S-0x558bd8093f78: bench/app@10.89.2.5:5432 closing because: pause mode (age=57s)
+2026-12-06 19:37:20.116 UTC [1] LOG S-0x558bd8090f20: bench/app@10.89.2.5:5432 closing because: pause mode (age=97s)
+2026-12-06 19:37:20.116 UTC [1] LOG S-0x558bd80931a8: bench/app@10.89.2.5:5432 closing because: pause mode (age=70s)
+2026-12-06 19:37:20.116 UTC [1] LOG S-0x558bd8093890: bench/app@10.89.2.5:5432 closing because: pause mode (age=69s)
+2026-12-06 19:37:20.116 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.5:5432 closing because: pause mode (age=90s)
+2026-12-06 19:37:20.117 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:45172 closing because: client close request (age=0s)
+2026-12-06 19:37:24.082 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:45176 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:37:26.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 64 B/s, out 237 B/s, xact 47267668 us, query 47267668 us, wait 4663433 us
+2026-12-06 19:37:26.323 UTC [1] LOG C-0x558bd8087710: pgbouncer/postgres@10.89.2.9:41270 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-06 19:37:26.327 UTC [1] LOG RESUME command issued
+2026-12-06 19:37:26.327 UTC [1] LOG C-0x558bd8087710: pgbouncer/postgres@10.89.2.9:41270 closing because: client close request (age=0s)
+2026-12-06 19:37:26.327 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.5:5432 new connection to server (from 10.89.2.8:55800)
+2026-12-06 19:37:26.335 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:45176 closing because: client close request (age=2s)
+2026-12-06 19:37:26.447 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:41284 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-06 19:37:26.451 UTC [1] LOG DISABLE 'bench' command issued
+2026-12-06 19:37:26.451 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:41284 closing because: client close request (age=0s)
+2026-12-06 19:37:26.567 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41296 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:37:26.571 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41296 closing because: database "bench" is disabled (age=0s)
+2026-12-06 19:37:26.571 UTC [1] WARNING C-0x558bd8087df8: bench/app@10.89.2.9:41296 pooler error: database "bench" is disabled
+2026-12-06 19:37:26.748 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:41310 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-06 19:37:26.752 UTC [1] LOG ENABLE 'bench' command issued
+2026-12-06 19:37:26.752 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:41310 closing because: client close request (age=0s)
+2026-12-06 19:37:26.888 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:41318 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-06 19:37:26.893 UTC [1] LOG KILL 'bench' command issued
+2026-12-06 19:37:26.893 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.5:5432 closing because: database removed (age=0s)
+2026-12-06 19:37:26.893 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:41318 closing because: client close request (age=0s)
+2026-12-06 19:37:29.046 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:41326 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-06 19:37:29.051 UTC [1] LOG RESUME 'bench' command issued
+2026-12-06 19:37:29.051 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:41326 closing because: client close request (age=0s)
+2026-12-06 19:37:29.189 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41332 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:37:29.192 UTC [1] ERROR C-0x558bd8087df8: bench/app@10.89.2.9:41332 password authentication failed
+2026-12-06 19:37:29.192 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41332 closing because: SASL authentication failed (age=0s)
+2026-12-06 19:37:29.192 UTC [1] WARNING C-0x558bd8087df8: bench/app@10.89.2.9:41332 pooler error: SASL authentication failed
+2026-12-06 19:37:29.328 UTC [1] LOG C-0x558bd8087df8: (nodb)/app@10.89.2.9:41344 login attempt: db=nosuchdb user=app tls=no replication=no
+2026-12-06 19:37:29.331 UTC [1] LOG C-0x558bd8087df8: (nodb)/app@10.89.2.9:41344 login failed: db=nosuchdb user=app
+2026-12-06 19:37:29.331 UTC [1] LOG C-0x558bd8087df8: (nodb)/app@10.89.2.9:41344 closing because: no such database: nosuchdb (age=0s)
+2026-12-06 19:37:29.331 UTC [1] WARNING C-0x558bd8087df8: (nodb)/app@10.89.2.9:41344 pooler error: no such database: nosuchdb
+2026-12-06 19:37:29.464 UTC [1] LOG C-0x558bd8087df8: (nodb)/(nouser)@10.89.2.9:41350 no such user: nobody
+2026-12-06 19:37:29.464 UTC [1] LOG C-0x558bd8087df8: (nodb)/nobody@10.89.2.9:41350 login attempt: db=bench user=nobody tls=no replication=no
+2026-12-06 19:37:29.468 UTC [1] ERROR C-0x558bd8087df8: (nodb)/nobody@10.89.2.9:41350 password authentication failed
+2026-12-06 19:37:29.468 UTC [1] LOG C-0x558bd8087df8: (nodb)/nobody@10.89.2.9:41350 closing because: SASL authentication failed (age=0s)
+2026-12-06 19:37:29.468 UTC [1] WARNING C-0x558bd8087df8: (nodb)/nobody@10.89.2.9:41350 pooler error: SASL authentication failed
+2026-12-06 19:37:31.359 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41364 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:37:31.363 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.5:5432 new connection to server (from 10.89.2.8:55810)
+2026-12-06 19:37:31.370 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41364 closing because: client close request (age=0s)
+2026-12-06 19:37:36.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 6 B/s, out 10 B/s, xact 119 us, query 119 us, wait 5793 us
+2026-12-06 19:37:36.393 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:57440 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:37:36.397 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:57440 closing because: client close request (age=0s)
+2026-12-06 19:37:37.080 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:57454 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:37:37.205 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:57454 closing because: client close request (age=0s)
+2026-12-06 19:37:41.420 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:57466 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:37:41.425 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:57466 closing because: client close request (age=0s)
+2026-12-06 19:37:46.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 28 B/s, out 81 B/s, xact 40445 us, query 40445 us, wait 0 us
+2026-12-06 19:37:46.448 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:46472 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:37:46.452 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:46472 closing because: client close request (age=0s)
+2026-12-06 19:37:49.631 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:46476 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-06 19:37:49.635 UTC [1] LOG RELOAD command issued
+2026-12-06 19:37:49.635 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:46476 closing because: client close request (age=0s)
+2026-12-06 19:37:51.475 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:46486 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:37:51.483 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:46486 closing because: client close request (age=0s)
+2026-12-06 19:37:56.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 12 B/s, out 12 B/s, xact 189 us, query 189 us, wait 0 us
+2026-12-06 19:37:56.507 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:39014 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:37:56.511 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:39014 closing because: client close request (age=0s)
+2026-12-06 19:37:57.233 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:39026 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:37:57.362 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:39026 closing because: client close request (age=0s)
+2026-12-06 19:38:01.535 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:39032 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:38:01.539 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:39032 closing because: client close request (age=0s)
+2026-12-06 19:38:06.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 28 B/s, out 81 B/s, xact 40315 us, query 40315 us, wait 0 us
+2026-12-06 19:38:06.564 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:58372 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:38:06.569 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:58372 closing because: client close request (age=0s)
+2026-12-06 19:38:11.592 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:58384 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:38:11.596 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:58384 closing because: client close request (age=0s)
+2026-12-06 19:38:16.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 12 B/s, out 12 B/s, xact 308 us, query 308 us, wait 0 us
+2026-12-06 19:38:16.619 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41488 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:38:16.624 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41488 closing because: client close request (age=0s)
+2026-12-06 19:38:17.385 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41496 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:38:17.504 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41496 closing because: client close request (age=0s)
+2026-12-06 19:38:21.648 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41510 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:38:21.652 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41510 closing because: client close request (age=0s)
+2026-12-06 19:38:26.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 28 B/s, out 81 B/s, xact 38381 us, query 38381 us, wait 0 us
+2026-12-06 19:38:26.675 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:53698 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:38:26.679 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:53698 closing because: client close request (age=0s)
+2026-12-06 19:38:31.703 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:53712 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:38:31.709 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:53712 closing because: client close request (age=0s)
+2026-12-06 19:38:36.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 12 B/s, out 12 B/s, xact 307 us, query 307 us, wait 0 us
+2026-12-06 19:38:36.734 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:38322 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:38:36.738 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:38322 closing because: client close request (age=0s)
+2026-12-06 19:38:37.532 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:38338 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:38:37.669 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:38338 closing because: client close request (age=0s)
+2026-12-06 19:38:41.762 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:38346 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:38:41.766 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:38346 closing because: client close request (age=0s)
+2026-12-06 19:38:46.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 28 B/s, out 81 B/s, xact 44028 us, query 44028 us, wait 0 us
+2026-12-06 19:38:46.788 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:57334 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:38:46.794 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:57334 closing because: client close request (age=0s)
+2026-12-06 19:38:51.817 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:57342 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:38:51.821 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:57342 closing because: client close request (age=0s)
+2026-12-06 19:38:56.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 12 B/s, out 12 B/s, xact 321 us, query 321 us, wait 0 us
+2026-12-06 19:38:56.844 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:54310 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:38:56.848 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:54310 closing because: client close request (age=0s)
+2026-12-06 19:38:57.692 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:54324 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:38:57.812 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:54324 closing because: client close request (age=0s)
+2026-12-06 19:39:01.871 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:54334 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:39:01.876 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:54334 closing because: client close request (age=0s)
+2026-12-06 19:39:06.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 28 B/s, out 81 B/s, xact 38324 us, query 38324 us, wait 0 us
+2026-12-06 19:39:06.899 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:44870 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:39:06.903 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:44870 closing because: client close request (age=0s)
+2026-12-06 19:39:11.925 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:44876 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:39:11.930 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:44876 closing because: client close request (age=0s)
+2026-12-06 19:39:16.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 12 B/s, out 12 B/s, xact 281 us, query 281 us, wait 0 us
+2026-12-06 19:39:16.955 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:55094 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:39:16.959 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:55094 closing because: client close request (age=0s)
+2026-12-06 19:39:17.836 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:55106 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:39:18.168 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:55106 closing because: client close request (age=0s)
+2026-12-06 19:39:21.982 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:55118 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:39:21.987 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:55118 closing because: client close request (age=0s)
+2026-12-06 19:39:26.012 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 28 B/s, out 81 B/s, xact 109017 us, query 109017 us, wait 0 us
+2026-12-06 19:39:36.012 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:39:38.191 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:59634 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:39:38.310 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:59634 closing because: client close request (age=0s)
+2026-12-06 19:39:46.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 15 B/s, out 68 B/s, xact 115066 us, query 115066 us, wait 0 us
+2026-12-06 19:39:56.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:40:06.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:40:16.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:40:26.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:40:36.011 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:40:46.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:40:56.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:41:06.012 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:41:16.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:41:26.011 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:41:36.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:41:46.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:41:56.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:42:06.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:42:16.012 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:42:26.011 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:42:36.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:42:46.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:42:50.465 UTC [1] WARNING S-0x558bd8091cf0: bench/app@10.89.2.5:5432 got packet 'N' from server when not linked
+2026-12-06 19:42:50.466 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.5:5432 closing because: server conn crashed? (age=319s)
+2026-12-06 19:42:56.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 39 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:43:06.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:43:16.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:43:25.987 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:39226 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-06 19:43:25.994 UTC [1] LOG PAUSE command issued
+2026-12-06 19:43:25.994 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:39226 closing because: client close request (age=0s)
+2026-12-06 19:43:26.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:43:26.107 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:39242 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-06 19:43:26.111 UTC [1] LOG RELOAD command issued
+2026-12-06 19:43:26.112 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:39242 closing because: client close request (age=0s)
+2026-12-06 19:43:26.244 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:39256 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-06 19:43:26.252 UTC [1] LOG RESUME command issued
+2026-12-06 19:43:26.252 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:39256 closing because: client close request (age=0s)
+2026-12-06 19:43:36.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:43:46.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:43:56.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:44:06.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:44:16.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:44:25.951 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:58526 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:44:25.959 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.6:5432 new connection to server (from 10.89.2.8:35564)
+2026-12-06 19:44:25.968 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:58526 closing because: client close request (age=0s)
+2026-12-06 19:44:25.968 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:58540 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:44:25.972 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.6:5432 closing because: server conn crashed? (age=0s)
+2026-12-06 19:44:25.973 UTC [1] LOG C-0x558bd8087710: bench/app@10.89.2.9:58554 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:44:25.986 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.6:5432 closing because: connect failed (age=0s)
+2026-12-06 19:44:26.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 53 B/s, out 22 B/s, xact 876 us, query 876 us, wait 3220 us
+2026-12-06 19:44:26.043 UTC [1] LOG C-0x558bd8087710: bench/app@10.89.2.9:58554 closing because: server login has been failing, cached error: connect failed (server_login_retry) (age=0s)
+2026-12-06 19:44:26.043 UTC [1] WARNING C-0x558bd8087710: bench/app@10.89.2.9:58554 pooler error: server login has been failing, cached error: connect failed (server_login_retry)
+2026-12-06 19:44:36.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:44:41.014 UTC [1] WARNING DNS lookup failed: pg2: result=0
+2026-12-06 19:44:41.014 UTC [1] LOG S-0x558bd8091cf0: bench/app@(bad-af):0 closing because: server DNS lookup failed (age=0s)
+2026-12-06 19:44:46.013 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:58540 closing because: query_wait_timeout (age=20s)
+2026-12-06 19:44:46.014 UTC [1] WARNING C-0x558bd8087df8: bench/app@10.89.2.9:58540 pooler error: query_wait_timeout
+2026-12-06 19:44:46.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:44:56.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:44:56.761 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:56652 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-06 19:44:56.765 UTC [1] LOG PAUSE command issued
+2026-12-06 19:44:56.765 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:56652 closing because: client close request (age=0s)
+2026-12-06 19:44:56.888 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:56666 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-06 19:44:56.892 UTC [1] LOG RELOAD command issued
+2026-12-06 19:44:56.892 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:56666 closing because: client close request (age=0s)
+2026-12-06 19:44:57.005 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:56678 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-06 19:44:57.012 UTC [1] LOG RESUME command issued
+2026-12-06 19:44:57.012 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:56678 closing because: client close request (age=0s)
+2026-12-06 19:45:06.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:45:16.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:45:26.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:45:31.662 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:53288 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:45:31.670 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.7:5432 new connection to server (from 10.89.2.8:57924)
+2026-12-06 19:45:31.700 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:53288 closing because: client close request (age=0s)
+2026-12-06 19:45:31.702 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:53300 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:45:31.705 UTC [1] LOG C-0x558bd8087710: bench/app@10.89.2.9:53304 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:45:32.610 UTC [1] LOG S-0x558bd8093890: bench/app@10.89.2.7:5432 new connection to server (from 10.89.2.8:57926)
+2026-12-06 19:45:36.013 UTC [1] LOG stats: 5 xacts/s, 35 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 2193 B/s, out 958 B/s, xact 4130 us, query 566 us, wait 285 us
+2026-12-06 19:45:46.014 UTC [1] LOG stats: 9 xacts/s, 69 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 4279 B/s, out 1863 B/s, xact 10480 us, query 1442 us, wait 0 us
+2026-12-06 19:45:52.206 UTC [1] WARNING S-0x558bd8093890: bench/app@10.89.2.7:5432 got packet 'E' from server when not linked
+2026-12-06 19:45:52.206 UTC [1] WARNING S-0x558bd8091cf0: bench/app@10.89.2.7:5432 got packet 'E' from server when not linked
+2026-12-06 19:45:52.206 UTC [1] LOG S-0x558bd8093890: bench/app@10.89.2.7:5432 closing because: server conn crashed? (age=19s)
+2026-12-06 19:45:52.206 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.7:5432 closing because: server conn crashed? (age=20s)
+2026-12-06 19:45:52.264 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.7:5432 new connection to server (from 10.89.2.8:44984)
+2026-12-06 19:45:52.265 UTC [1] WARNING server login failed: FATAL the database system is shutting down
+2026-12-06 19:45:52.265 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.7:5432 closing because: the database system is shutting down (age=0s)
+2026-12-06 19:45:52.303 UTC [1] LOG C-0x558bd8087710: bench/app@10.89.2.9:53304 closing because: server login has been failing, cached error: the database system is shutting down (server_login_retry) (age=20s)
+2026-12-06 19:45:52.303 UTC [1] WARNING C-0x558bd8087710: bench/app@10.89.2.9:53304 pooler error: server login has been failing, cached error: the database system is shutting down (server_login_retry)
+2026-12-06 19:45:56.013 UTC [1] LOG stats: 5 xacts/s, 38 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 2308 B/s, out 1028 B/s, xact 4346 us, query 592 us, wait 0 us
+2026-12-06 19:46:06.009 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:46:07.342 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.7:5432 new connection to server (from 10.89.2.8:48750)
+2026-12-06 19:46:07.352 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:53300 closing because: client close request (age=35s)
+2026-12-06 19:46:07.352 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.7:5432 closing because: client disconnect while server was not ready (age=0s)
+2026-12-06 19:46:16.009 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 9 B/s, out 18 B/s, xact 0 us, query 15088331 us, wait 15086869 us
+2026-12-06 19:46:26.009 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:46:36.009 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:46:45.547 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:49372 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-06 19:46:45.551 UTC [1] LOG PAUSE command issued
+2026-12-06 19:46:45.551 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:49372 closing because: client close request (age=0s)
+2026-12-06 19:46:45.711 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:49386 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-06 19:46:45.715 UTC [1] LOG RELOAD command issued
+2026-12-06 19:46:45.716 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:49386 closing because: client close request (age=0s)
+2026-12-06 19:46:45.856 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:49402 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-06 19:46:45.863 UTC [1] LOG RESUME command issued
+2026-12-06 19:46:45.863 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:49402 closing because: client close request (age=0s)
+2026-12-06 19:46:46.009 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:46:56.011 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:47:06.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:47:16.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:47:26.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:47:36.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:47:46.011 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:47:55.511 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:35052 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-06 19:47:55.515 UTC [1] LOG PAUSE command issued
+2026-12-06 19:47:55.515 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:35052 closing because: client close request (age=0s)
+2026-12-06 19:47:55.640 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:35060 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-06 19:47:55.644 UTC [1] LOG RELOAD command issued
+2026-12-06 19:47:55.645 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:35060 closing because: client close request (age=0s)
+2026-12-06 19:47:55.791 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:35066 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-06 19:47:55.798 UTC [1] LOG RESUME command issued
+2026-12-06 19:47:55.798 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:35066 closing because: client close request (age=0s)
+2026-12-06 19:47:56.011 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:48:06.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:48:16.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:48:26.009 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:48:36.011 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:48:46.011 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:48:56.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:49:06.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:49:16.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:49:26.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:49:36.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:49:46.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-06 19:49:53.935 UTC [1] LOG got SIGINT, shutting down, waiting for all servers connections to be released
+2026-12-06 19:49:54.009 UTC [1] LOG server connections dropped, exiting
+2026-12-06 19:49:59.079 UTC [1] LOG kernel file descriptor limit: 524288 (hard: 524288); max_client_conn: 300, max expected fd use: 372
+2026-12-06 19:49:59.080 UTC [1] LOG listening on 0.0.0.0:6432
+2026-12-06 19:49:59.080 UTC [1] LOG listening on unix:/tmp/.s.PGSQL.6432
+2026-12-06 19:49:59.080 UTC [1] LOG process up: PgBouncer 1.26.1, libevent 2.1.13-stable (epoll), adns: c-ares 1.34.5, tls: OpenSSL 3.5.9 29 Sep 2026
+2026-12-06 19:50:02.191 UTC [1] LOG C-0x562afae1d500: bench/app@10.89.2.9:48918 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:50:02.199 UTC [1] LOG S-0x562afae32e70: bench/app@10.89.2.14:5432 new connection to server (from 10.89.2.15:59594)
+2026-12-06 19:50:02.208 UTC [1] LOG C-0x562afae1d500: bench/app@10.89.2.9:48918 closing because: client close request (age=0s)
+2026-12-06 19:50:02.208 UTC [1] LOG C-0x562afae1d500: bench/app@10.89.2.9:48926 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:50:02.212 UTC [1] LOG C-0x562afae1dbe8: bench/app@10.89.2.9:48930 login attempt: db=bench user=app tls=no replication=no
+2026-12-06 19:50:02.956 UTC [1] LOG S-0x562afae33558: bench/app@10.89.2.14:5432 new connection to server (from 10.89.2.15:59610)
+2026-12-06 19:50:09.082 UTC [1] LOG stats: 5 xacts/s, 34 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 2149 B/s, out 940 B/s, xact 4309 us, query 586 us, wait 243 us
+2026-12-06 19:50:19.081 UTC [1] LOG stats: 8 xacts/s, 56 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 3465 B/s, out 1508 B/s, xact 21320 us, query 2995 us, wait 0 us
+2026-12-06 19:50:22.182 UTC [1] LOG C-0x562afae1d500: bench/app@10.89.2.9:48926 closing because: client close request (age=19s)
+2026-12-06 19:50:22.206 UTC [1] LOG C-0x562afae1dbe8: bench/app@10.89.2.9:48930 closing because: client close request (age=19s)
+2026-12-06 19:50:22.319 UTC [1] LOG C-0x562afae1dbe8: pgbouncer/postgres@10.89.2.9:47132 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-06 19:50:22.326 UTC [1] LOG SHUTDOWN command issued

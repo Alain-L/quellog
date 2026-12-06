@@ -1,0 +1,1311 @@
+-------------------PROCESS START-------------------
+2026-12-06 19:47:56.459 P00   INFO: backup command begin 2.60.1: --exec-id=191-266ee608 --log-level-file=detail --pg1-path=/home/postgres/data --pg1-socket-path=/tmp --repo1-path=/var/lib/pgbackrest --repo1-retention-full=2 --stanza=main --start-fast --type=full
+2026-12-06 19:47:56.468 P00   INFO: execute backup start: backup begins after the requested immediate checkpoint completes
+2026-12-06 19:47:56.721 P00   INFO: backup start archive = 0000000500000000000000C0, lsn = 0/C0000028
+2026-12-06 19:47:56.721 P00   INFO: check archive for prior segment 0000000500000000000000BF
+2026-12-06 19:47:59.722 P01 DETAIL: backup file /home/postgres/data/base/16391/16404 (384.3MB, 78.87%) checksum cd6121e6a2c547a579c18285305fa68a308ea550
+2026-12-06 19:48:00.729 P01 DETAIL: backup file /home/postgres/data/base/16391/16412 (64.3MB, 92.06%) checksum aa7649e87dbd8196014337bc7c56f2ad9c692b31
+2026-12-06 19:48:00.777 P01 DETAIL: backup file /home/postgres/data/base/16391/16434 (3.5MB, 92.77%) checksum 315be892d13ad868ca34d06a4d8f9021b0f71b99
+2026-12-06 19:48:00.842 P01 DETAIL: backup file /home/postgres/data/base/16391/16437 (3.5MB, 93.48%) checksum 7b88170979c1fdcd5c640c3bf8a767425cfc164d
+2026-12-06 19:48:00.862 P01 DETAIL: backup file /home/postgres/data/base/16391/16440 (1.4MB, 93.77%) checksum 0960c8487cec6b96fbcf1e0387f18c3c6bdb3206
+2026-12-06 19:48:00.881 P01 DETAIL: backup file /home/postgres/data/base/1/1255 (792KB, 93.93%) checksum 6320f3a1941d3e0064598609c09f26b1b9ca24e1
+2026-12-06 19:48:00.898 P01 DETAIL: backup file /home/postgres/data/base/16391/1255 (792KB, 94.08%) checksum 294c914bc4e73aa34036e086a69cc335b5e73bc3
+2026-12-06 19:48:00.917 P01 DETAIL: backup file /home/postgres/data/base/4/1255 (792KB, 94.24%) checksum 6320f3a1941d3e0064598609c09f26b1b9ca24e1
+2026-12-06 19:48:00.934 P01 DETAIL: backup file /home/postgres/data/base/5/1255 (792KB, 94.40%) checksum 6320f3a1941d3e0064598609c09f26b1b9ca24e1
+2026-12-06 19:48:00.944 P01 DETAIL: backup file /home/postgres/data/base/16391/1249 (520KB, 94.51%) checksum fbc6e67a53717cd2e7710759a0c1a26f058eb5b5
+2026-12-06 19:48:00.954 P01 DETAIL: backup file /home/postgres/data/base/1/1249 (512KB, 94.61%) checksum a21d0ca0509c42055339a5c72f8300ed8051fd21
+2026-12-06 19:48:00.964 P01 DETAIL: backup file /home/postgres/data/base/4/1249 (512KB, 94.71%) checksum a21d0ca0509c42055339a5c72f8300ed8051fd21
+2026-12-06 19:48:00.974 P01 DETAIL: backup file /home/postgres/data/base/5/1249 (512KB, 94.81%) checksum a21d0ca0509c42055339a5c72f8300ed8051fd21
+2026-12-06 19:48:00.989 P01 DETAIL: backup file /home/postgres/data/base/1/2838 (504KB, 94.91%) checksum 91004114717aae5a2c3d3652f3d7166503035739
+2026-12-06 19:48:01.004 P01 DETAIL: backup file /home/postgres/data/base/16391/2838 (504KB, 95.02%) checksum 8563a98a3bfd8d534d6cd784f95624fc1fbd6a83
+2026-12-06 19:48:01.020 P01 DETAIL: backup file /home/postgres/data/base/4/2838 (504KB, 95.12%) checksum 91004114717aae5a2c3d3652f3d7166503035739
+2026-12-06 19:48:01.034 P01 DETAIL: backup file /home/postgres/data/base/5/2838 (504KB, 95.22%) checksum 91004114717aae5a2c3d3652f3d7166503035739
+2026-12-06 19:48:01.047 P01 DETAIL: backup file /home/postgres/data/base/1/2609 (360KB, 95.29%) checksum 1d4e8b3e96fb75d5d81e8e94b72b3ffb9e691152
+2026-12-06 19:48:01.060 P01 DETAIL: backup file /home/postgres/data/base/16391/2609 (360KB, 95.36%) checksum 08b45ed4a0f49a9dfa8f30ed9f2575c2caee64cf
+2026-12-06 19:48:01.073 P01 DETAIL: backup file /home/postgres/data/base/4/2609 (360KB, 95.43%) checksum 1d4e8b3e96fb75d5d81e8e94b72b3ffb9e691152
+2026-12-06 19:48:01.085 P01 DETAIL: backup file /home/postgres/data/base/5/2609 (360KB, 95.51%) checksum 1d4e8b3e96fb75d5d81e8e94b72b3ffb9e691152
+2026-12-06 19:48:01.096 P01 DETAIL: backup file /home/postgres/data/base/1/2691 (256KB, 95.56%) checksum afb27c738f40c79e097ac97d00a054ec84b2b375
+2026-12-06 19:48:01.105 P01 DETAIL: backup file /home/postgres/data/base/16391/2691 (256KB, 95.61%) checksum 4b558f2ca45dcaabb5cf4111a740da28537fa66e
+2026-12-06 19:48:01.116 P01 DETAIL: backup file /home/postgres/data/base/4/2691 (256KB, 95.66%) checksum afb27c738f40c79e097ac97d00a054ec84b2b375
+2026-12-06 19:48:01.127 P01 DETAIL: backup file /home/postgres/data/base/5/2691 (256KB, 95.71%) checksum afb27c738f40c79e097ac97d00a054ec84b2b375
+2026-12-06 19:48:01.137 P01 DETAIL: backup file /home/postgres/data/base/16391/2619 (224KB, 95.76%) checksum 1decb00ab6e6c2165d2dac05adc6f695aa604e45
+2026-12-06 19:48:01.146 P01 DETAIL: backup file /home/postgres/data/base/1/2675 (216KB, 95.80%) checksum 940da767c1e189e040b712c57a801113b87f0db5
+2026-12-06 19:48:01.155 P01 DETAIL: backup file /home/postgres/data/base/16391/2675 (216KB, 95.84%) checksum 72d07e2492616c9ec1bf3775ec48f7da956903f9
+2026-12-06 19:48:01.163 P01 DETAIL: backup file /home/postgres/data/base/4/2675 (216KB, 95.89%) checksum 940da767c1e189e040b712c57a801113b87f0db5
+2026-12-06 19:48:01.174 P01 DETAIL: backup file /home/postgres/data/base/5/2675 (216KB, 95.93%) checksum 940da767c1e189e040b712c57a801113b87f0db5
+2026-12-06 19:48:01.185 P01 DETAIL: backup file /home/postgres/data/base/1/2619 (208KB, 95.97%) checksum 5f1f849c61935a2b733c9abb7431ff1be77d5a0f
+2026-12-06 19:48:01.195 P01 DETAIL: backup file /home/postgres/data/base/4/2619 (152KB, 96.00%) checksum c8b8fbd8fff6bb31cd251f482a60258101e2373d
+2026-12-06 19:48:01.203 P01 DETAIL: backup file /home/postgres/data/base/5/2619 (152KB, 96.03%) checksum c8b8fbd8fff6bb31cd251f482a60258101e2373d
+2026-12-06 19:48:01.210 P01 DETAIL: backup file /home/postgres/data/base/1/3456 (128KB, 96.06%) checksum a4f49db7c7d10b11b897fe33b5075cb04a567ee4
+2026-12-06 19:48:01.218 P01 DETAIL: backup file /home/postgres/data/base/16391/2658 (128KB, 96.08%) checksum e3cce415b032e0b148755b6b73b5b144b2486570
+2026-12-06 19:48:01.225 P01 DETAIL: backup file /home/postgres/data/base/16391/3456 (128KB, 96.11%) checksum 479e0a4496c24f275a1ce830aae0198ec589aec5
+2026-12-06 19:48:01.231 P01 DETAIL: backup file /home/postgres/data/base/4/3456 (128KB, 96.13%) checksum a4f49db7c7d10b11b897fe33b5075cb04a567ee4
+2026-12-06 19:48:01.237 P01 DETAIL: backup file /home/postgres/data/base/5/3456 (128KB, 96.16%) checksum a4f49db7c7d10b11b897fe33b5075cb04a567ee4
+2026-12-06 19:48:01.243 P01 DETAIL: backup file /home/postgres/data/base/1/1247 (120KB, 96.18%) checksum 6dc454e24da7bdf4ea3bca551c9e913773dce9d7
+2026-12-06 19:48:01.251 P01 DETAIL: backup file /home/postgres/data/base/1/2658 (120KB, 96.21%) checksum 0b3b9dddac89d7a65562d3684b7cc792facb4940
+2026-12-06 19:48:01.257 P01 DETAIL: backup file /home/postgres/data/base/16391/1247 (120KB, 96.23%) checksum 47864d1f30b38375976d1132927388eb9d790007
+2026-12-06 19:48:01.261 P01 DETAIL: backup file /home/postgres/data/base/16391/16404_fsm (120KB, 96.26%) checksum ad4b4ae4a1ec74a0feddfdc5be36fb3d1c691ed1
+2026-12-06 19:48:01.269 P01 DETAIL: backup file /home/postgres/data/base/4/1247 (120KB, 96.28%) checksum 6dc454e24da7bdf4ea3bca551c9e913773dce9d7
+2026-12-06 19:48:01.276 P01 DETAIL: backup file /home/postgres/data/base/4/2658 (120KB, 96.30%) checksum 0b3b9dddac89d7a65562d3684b7cc792facb4940
+2026-12-06 19:48:01.282 P01 DETAIL: backup file /home/postgres/data/base/5/1247 (120KB, 96.33%) checksum 6dc454e24da7bdf4ea3bca551c9e913773dce9d7
+2026-12-06 19:48:01.290 P01 DETAIL: backup file /home/postgres/data/base/5/2658 (120KB, 96.35%) checksum 0b3b9dddac89d7a65562d3684b7cc792facb4940
+2026-12-06 19:48:01.295 P01 DETAIL: backup file /home/postgres/data/base/1/1259 (112KB, 96.38%) checksum 74298dcf72e6e6c8b18edc9541a7e93ffcbafe42
+2026-12-06 19:48:01.301 P01 DETAIL: backup file /home/postgres/data/base/1/2617 (112KB, 96.40%) checksum f02cbd726aefa829611247139c6089bb0bdc56cb
+2026-12-06 19:48:01.308 P01 DETAIL: backup file /home/postgres/data/base/1/2618 (112KB, 96.42%) checksum 6ab90e81714dd8a78a85d762aa3f1d8b37d72c3a
+2026-12-06 19:48:01.313 P01 DETAIL: backup file /home/postgres/data/base/16391/1259 (112KB, 96.44%) checksum 843d20efe27c988760f6e37150d125f3e5782226
+2026-12-06 19:48:01.319 P01 DETAIL: backup file /home/postgres/data/base/16391/2617 (112KB, 96.46%) checksum 18b84ab03f4ca3981615f532895dc93ec5e0e8cb
+2026-12-06 19:48:01.326 P01 DETAIL: backup file /home/postgres/data/base/16391/2618 (112KB, 96.49%) checksum 4f570e1958d823d8e777715447f3753eaba3f26d
+2026-12-06 19:48:01.332 P01 DETAIL: backup file /home/postgres/data/base/4/1259 (112KB, 96.51%) checksum 9e27a69c3ecd6ae86c76d3c8c892ec5b013938d5
+2026-12-06 19:48:01.339 P01 DETAIL: backup file /home/postgres/data/base/4/2617 (112KB, 96.53%) checksum f02cbd726aefa829611247139c6089bb0bdc56cb
+2026-12-06 19:48:01.345 P01 DETAIL: backup file /home/postgres/data/base/4/2618 (112KB, 96.55%) checksum 6ab90e81714dd8a78a85d762aa3f1d8b37d72c3a
+2026-12-06 19:48:01.351 P01 DETAIL: backup file /home/postgres/data/base/5/1259 (112KB, 96.58%) checksum e76de0c5ef523c61bb0700a663464475b08e9bea
+2026-12-06 19:48:01.357 P01 DETAIL: backup file /home/postgres/data/base/5/2617 (112KB, 96.60%) checksum f02cbd726aefa829611247139c6089bb0bdc56cb
+2026-12-06 19:48:01.364 P01 DETAIL: backup file /home/postgres/data/base/5/2618 (112KB, 96.62%) checksum 6ab90e81714dd8a78a85d762aa3f1d8b37d72c3a
+2026-12-06 19:48:01.370 P01 DETAIL: backup file /home/postgres/data/base/1/2608 (104KB, 96.64%) checksum b1cd68e5b60340e7e3e13cb52416d1536be089f4
+2026-12-06 19:48:01.376 P01 DETAIL: backup file /home/postgres/data/base/16391/2608 (104KB, 96.66%) checksum 475e2411fc9f5d748be3961a91198c72efe114c0
+2026-12-06 19:48:01.382 P01 DETAIL: backup file /home/postgres/data/base/4/2608 (104KB, 96.68%) checksum b1cd68e5b60340e7e3e13cb52416d1536be089f4
+2026-12-06 19:48:01.388 P01 DETAIL: backup file /home/postgres/data/base/5/2608 (104KB, 96.71%) checksum b1cd68e5b60340e7e3e13cb52416d1536be089f4
+2026-12-06 19:48:01.395 P01 DETAIL: backup file /home/postgres/data/base/1/2690 (96KB, 96.72%) checksum 19c58cb963ad17a20101013d9841a1033501d4a2
+2026-12-06 19:48:01.400 P01 DETAIL: backup file /home/postgres/data/base/16391/2690 (96KB, 96.74%) checksum da5d7abe0855d3afc8ca15820f6a95aaab706ce0
+2026-12-06 19:48:01.406 P01 DETAIL: backup file /home/postgres/data/base/4/2690 (96KB, 96.76%) checksum 19c58cb963ad17a20101013d9841a1033501d4a2
+2026-12-06 19:48:01.412 P01 DETAIL: backup file /home/postgres/data/base/5/2690 (96KB, 96.78%) checksum 19c58cb963ad17a20101013d9841a1033501d4a2
+2026-12-06 19:48:01.420 P01 DETAIL: backup file /home/postgres/data/base/1/2659 (88KB, 96.80%) checksum c7c1164b3a40f6a152ac8816475e45f5be2bbd8e
+2026-12-06 19:48:01.426 P01 DETAIL: backup file /home/postgres/data/base/16391/2659 (88KB, 96.82%) checksum ff98cad7fada6ab28caea40b9ad63c621d9775ac
+2026-12-06 19:48:01.434 P01 DETAIL: backup file /home/postgres/data/base/4/2659 (88KB, 96.84%) checksum c7c1164b3a40f6a152ac8816475e45f5be2bbd8e
+2026-12-06 19:48:01.440 P01 DETAIL: backup file /home/postgres/data/base/5/2659 (88KB, 96.85%) checksum c7c1164b3a40f6a152ac8816475e45f5be2bbd8e
+2026-12-06 19:48:01.446 P01 DETAIL: backup file /home/postgres/data/base/1/2673 (80KB, 96.87%) checksum bff579175f221503747c45d24729d77b8069148b
+2026-12-06 19:48:01.452 P01 DETAIL: backup file /home/postgres/data/base/16391/2673 (80KB, 96.89%) checksum 34da0222f576893e605bb4726f79f91212096b95
+2026-12-06 19:48:01.457 P01 DETAIL: backup file /home/postgres/data/base/4/2673 (80KB, 96.90%) checksum bff579175f221503747c45d24729d77b8069148b
+2026-12-06 19:48:01.462 P01 DETAIL: backup file /home/postgres/data/base/5/2673 (80KB, 96.92%) checksum bff579175f221503747c45d24729d77b8069148b
+2026-12-06 19:48:01.468 P01 DETAIL: backup file /home/postgres/data/base/1/13466 (64KB, 96.93%) checksum dfacce7c5a2bfdb2a7b36a15adb9111afa66ef0b
+2026-12-06 19:48:01.473 P01 DETAIL: backup file /home/postgres/data/base/1/2674 (64KB, 96.94%) checksum a9f0ace6565e0a3d1735fb287e6cc85ec5d5f48a
+2026-12-06 19:48:01.478 P01 DETAIL: backup file /home/postgres/data/base/16391/13466 (64KB, 96.96%) checksum aa5a7b3224b1d1a7ef4987133aeacdd79be74232
+2026-12-06 19:48:01.483 P01 DETAIL: backup file /home/postgres/data/base/16391/2674 (64KB, 96.97%) checksum 99fe888932355cff65ccce807235526d511c1f15
+2026-12-06 19:48:01.489 P01 DETAIL: backup file /home/postgres/data/base/4/13466 (64KB, 96.98%) checksum dfacce7c5a2bfdb2a7b36a15adb9111afa66ef0b
+2026-12-06 19:48:01.494 P01 DETAIL: backup file /home/postgres/data/base/4/2674 (64KB, 96.99%) checksum a9f0ace6565e0a3d1735fb287e6cc85ec5d5f48a
+2026-12-06 19:48:01.499 P01 DETAIL: backup file /home/postgres/data/base/5/13466 (64KB, 97.01%) checksum dfacce7c5a2bfdb2a7b36a15adb9111afa66ef0b
+2026-12-06 19:48:01.504 P01 DETAIL: backup file /home/postgres/data/base/5/2674 (64KB, 97.02%) checksum a9f0ace6565e0a3d1735fb287e6cc85ec5d5f48a
+2026-12-06 19:48:01.509 P01 DETAIL: backup file /home/postgres/data/base/1/2602 (56KB, 97.03%) checksum 14fad89f15d2d54a2260784ae5e9071cd4e5935b
+2026-12-06 19:48:01.513 P01 DETAIL: backup file /home/postgres/data/base/1/3164 (56KB, 97.04%) checksum 8b17bd1c138be37c66fd82769e7617133b5d4b92
+2026-12-06 19:48:01.519 P01 DETAIL: backup file /home/postgres/data/base/16391/2602 (56KB, 97.05%) checksum 1d17e8be4ce3793eec4aa38a82a29323c869540d
+2026-12-06 19:48:01.524 P01 DETAIL: backup file /home/postgres/data/base/16391/3164 (56KB, 97.06%) checksum 07a6c9b53c8b2c00a3b1bd6580af81370436bbe5
+2026-12-06 19:48:01.528 P01 DETAIL: backup file /home/postgres/data/base/4/2602 (56KB, 97.08%) checksum 14fad89f15d2d54a2260784ae5e9071cd4e5935b
+2026-12-06 19:48:01.532 P01 DETAIL: backup file /home/postgres/data/base/4/3164 (56KB, 97.09%) checksum 8b17bd1c138be37c66fd82769e7617133b5d4b92
+2026-12-06 19:48:01.537 P01 DETAIL: backup file /home/postgres/data/base/5/2602 (56KB, 97.10%) checksum 14fad89f15d2d54a2260784ae5e9071cd4e5935b
+2026-12-06 19:48:01.541 P01 DETAIL: backup file /home/postgres/data/base/5/3164 (56KB, 97.11%) checksum 8b17bd1c138be37c66fd82769e7617133b5d4b92
+2026-12-06 19:48:01.546 P01 DETAIL: backup file /home/postgres/data/base/1/2653 (48KB, 97.12%) checksum 4a8b408bcc563a2a1ad58eb84002fca14ea7a400
+2026-12-06 19:48:01.553 P01 DETAIL: backup file /home/postgres/data/base/1/2654 (48KB, 97.13%) checksum 1336629b391ab9935f11ba0192a9c6d3b6ee522c
+2026-12-06 19:48:01.558 P01 DETAIL: backup file /home/postgres/data/base/1/2689 (48KB, 97.14%) checksum 620e7e0c56a4fc58e6910be22e4c03cb38107bba
+2026-12-06 19:48:01.563 P01 DETAIL: backup file /home/postgres/data/base/16391/2653 (48KB, 97.15%) checksum 61b16d7ff01b37b9360759f6e44a26c6605e4285
+2026-12-06 19:48:01.567 P01 DETAIL: backup file /home/postgres/data/base/16391/2654 (48KB, 97.16%) checksum af8632ee38e1327d15fd76442e1773890bb4d0bd
+2026-12-06 19:48:01.571 P01 DETAIL: backup file /home/postgres/data/base/16391/2689 (48KB, 97.17%) checksum b430622453678b72434ed9edf530c5570d6130de
+2026-12-06 19:48:01.576 P01 DETAIL: backup file /home/postgres/data/base/16391/2704 (48KB, 97.18%) checksum 3328260fbc60474e5dd096cf4efea35652afd00d
+2026-12-06 19:48:01.580 P01 DETAIL: backup file /home/postgres/data/base/4/2653 (48KB, 97.19%) checksum 4a8b408bcc563a2a1ad58eb84002fca14ea7a400
+2026-12-06 19:48:01.584 P01 DETAIL: backup file /home/postgres/data/base/4/2654 (48KB, 97.20%) checksum 1336629b391ab9935f11ba0192a9c6d3b6ee522c
+2026-12-06 19:48:01.590 P01 DETAIL: backup file /home/postgres/data/base/4/2689 (48KB, 97.21%) checksum 620e7e0c56a4fc58e6910be22e4c03cb38107bba
+2026-12-06 19:48:01.595 P01 DETAIL: backup file /home/postgres/data/base/5/2653 (48KB, 97.22%) checksum 4a8b408bcc563a2a1ad58eb84002fca14ea7a400
+2026-12-06 19:48:01.599 P01 DETAIL: backup file /home/postgres/data/base/5/2654 (48KB, 97.22%) checksum 1336629b391ab9935f11ba0192a9c6d3b6ee522c
+2026-12-06 19:48:01.603 P01 DETAIL: backup file /home/postgres/data/base/5/2689 (48KB, 97.23%) checksum 620e7e0c56a4fc58e6910be22e4c03cb38107bba
+2026-12-06 19:48:01.607 P01 DETAIL: backup file /home/postgres/data/base/1/2603 (40KB, 97.24%) checksum 48b149f7bcb0759ca4624d7c39cd5d1662a89c89
+2026-12-06 19:48:01.612 P01 DETAIL: backup file /home/postgres/data/base/1/2655 (40KB, 97.25%) checksum 875b6077bc6227c5a4c37e959e5346f7f3881b56
+2026-12-06 19:48:01.616 P01 DETAIL: backup file /home/postgres/data/base/1/2663 (40KB, 97.26%) checksum e4ce2193b0314e62dd5811328205c7b1d6d98cb0
+2026-12-06 19:48:01.620 P01 DETAIL: backup file /home/postgres/data/base/1/2688 (40KB, 97.27%) checksum 18f6944c47733a28399f93da7f44cdc6650cc14a
+2026-12-06 19:48:01.625 P01 DETAIL: backup file /home/postgres/data/base/1/2696 (40KB, 97.27%) checksum 3a0b4634c2cefe18a6fed54d125db69c668e3d25
+2026-12-06 19:48:01.629 P01 DETAIL: backup file /home/postgres/data/base/1/2704 (40KB, 97.28%) checksum 11299f9d005cea62f64a8eed9a7ad97306e29ee9
+2026-12-06 19:48:01.633 P01 DETAIL: backup file /home/postgres/data/base/1/2756 (40KB, 97.29%) checksum 454eae9d1d39dbc9f020862e3ab307667a6913cb
+2026-12-06 19:48:01.638 P01 DETAIL: backup file /home/postgres/data/base/1/2840 (40KB, 97.30%) checksum 9b036455ec96a084b3c1042c302158736576562e
+2026-12-06 19:48:01.642 P01 DETAIL: backup file /home/postgres/data/base/1/3085 (40KB, 97.31%) checksum 1c3d1f2610cd311187c807b7c4c52b6ccc8effa7
+2026-12-06 19:48:01.646 P01 DETAIL: backup file /home/postgres/data/base/16391/2603 (40KB, 97.31%) checksum 7bbf9898d26d70f17b7a2da1059932c82a72f645
+2026-12-06 19:48:01.650 P01 DETAIL: backup file /home/postgres/data/base/16391/2655 (40KB, 97.32%) checksum 6f9599acab94b58567f1201df7f0f117de59724e
+2026-12-06 19:48:01.655 P01 DETAIL: backup file /home/postgres/data/base/16391/2663 (40KB, 97.33%) checksum c4f6d11b9a2869b41e2e1854383a6f705e0c4979
+2026-12-06 19:48:01.659 P01 DETAIL: backup file /home/postgres/data/base/16391/2688 (40KB, 97.34%) checksum c77aa006d92149a74bde2a70832f0243b6408cce
+2026-12-06 19:48:01.663 P01 DETAIL: backup file /home/postgres/data/base/16391/2696 (40KB, 97.35%) checksum 2af857c32a6cc5553e3a30bdc41feec180b7365d
+2026-12-06 19:48:01.668 P01 DETAIL: backup file /home/postgres/data/base/16391/2756 (40KB, 97.35%) checksum f16027ee0b7499f94b584e94a8c46dbbffe34462
+2026-12-06 19:48:01.672 P01 DETAIL: backup file /home/postgres/data/base/16391/2840 (40KB, 97.36%) checksum 08bda738aff4596c82abb8d245e53ad7c7fbc874
+2026-12-06 19:48:01.677 P01 DETAIL: backup file /home/postgres/data/base/16391/3085 (40KB, 97.37%) checksum a357a1fc155524fbc9e1a68c194c883a7d7e1360
+2026-12-06 19:48:01.681 P01 DETAIL: backup file /home/postgres/data/base/4/2603 (40KB, 97.38%) checksum 48b149f7bcb0759ca4624d7c39cd5d1662a89c89
+2026-12-06 19:48:01.686 P01 DETAIL: backup file /home/postgres/data/base/4/2655 (40KB, 97.39%) checksum 875b6077bc6227c5a4c37e959e5346f7f3881b56
+2026-12-06 19:48:01.691 P01 DETAIL: backup file /home/postgres/data/base/4/2663 (40KB, 97.39%) checksum e4ce2193b0314e62dd5811328205c7b1d6d98cb0
+2026-12-06 19:48:01.695 P01 DETAIL: backup file /home/postgres/data/base/4/2688 (40KB, 97.40%) checksum 18f6944c47733a28399f93da7f44cdc6650cc14a
+2026-12-06 19:48:01.699 P01 DETAIL: backup file /home/postgres/data/base/4/2704 (40KB, 97.41%) checksum 11299f9d005cea62f64a8eed9a7ad97306e29ee9
+2026-12-06 19:48:01.703 P01 DETAIL: backup file /home/postgres/data/base/4/2756 (40KB, 97.42%) checksum 454eae9d1d39dbc9f020862e3ab307667a6913cb
+2026-12-06 19:48:01.708 P01 DETAIL: backup file /home/postgres/data/base/4/3085 (40KB, 97.43%) checksum 1c3d1f2610cd311187c807b7c4c52b6ccc8effa7
+2026-12-06 19:48:01.713 P01 DETAIL: backup file /home/postgres/data/base/5/2603 (40KB, 97.44%) checksum 48b149f7bcb0759ca4624d7c39cd5d1662a89c89
+2026-12-06 19:48:01.717 P01 DETAIL: backup file /home/postgres/data/base/5/2655 (40KB, 97.44%) checksum 875b6077bc6227c5a4c37e959e5346f7f3881b56
+2026-12-06 19:48:01.721 P01 DETAIL: backup file /home/postgres/data/base/5/2663 (40KB, 97.45%) checksum e4ce2193b0314e62dd5811328205c7b1d6d98cb0
+2026-12-06 19:48:01.726 P01 DETAIL: backup file /home/postgres/data/base/5/2688 (40KB, 97.46%) checksum 18f6944c47733a28399f93da7f44cdc6650cc14a
+2026-12-06 19:48:01.730 P01 DETAIL: backup file /home/postgres/data/base/5/2704 (40KB, 97.47%) checksum 11299f9d005cea62f64a8eed9a7ad97306e29ee9
+2026-12-06 19:48:01.734 P01 DETAIL: backup file /home/postgres/data/base/5/2756 (40KB, 97.48%) checksum 454eae9d1d39dbc9f020862e3ab307667a6913cb
+2026-12-06 19:48:01.738 P01 DETAIL: backup file /home/postgres/data/base/5/3085 (40KB, 97.48%) checksum 1c3d1f2610cd311187c807b7c4c52b6ccc8effa7
+2026-12-06 19:48:01.742 P01 DETAIL: backup file /home/postgres/data/base/1/2610 (32KB, 97.49%) checksum 3754e654d3ea8a9cacae55b60d0a01321a2b6321
+2026-12-06 19:48:01.746 P01 DETAIL: backup file /home/postgres/data/base/1/2662 (32KB, 97.50%) checksum 1230304015b8f8f3c10051fae96f49ac3417e7d1
+2026-12-06 19:48:01.750 P01 DETAIL: backup file /home/postgres/data/base/1/2703 (32KB, 97.50%) checksum 155c1187395d5254675fd92b57b1bfc14ad87957
+2026-12-06 19:48:01.754 P01 DETAIL: backup file /home/postgres/data/base/1/2757 (32KB, 97.51%) checksum 2690849328df9e5561a3f90f4f9df74e158e6bf5
+2026-12-06 19:48:01.758 P01 DETAIL: backup file /home/postgres/data/base/1/3609 (32KB, 97.52%) checksum 4035c98ad90a8b03a74517833e0c8deec1d82a5b
+2026-12-06 19:48:01.764 P01 DETAIL: backup file /home/postgres/data/base/16391/16406 (32KB, 97.52%) checksum 647fa67bd12e5fe5f701cf355b9d0d8e3db7f662
+2026-12-06 19:48:01.768 P01 DETAIL: backup file /home/postgres/data/base/16391/2610 (32KB, 97.53%) checksum 9dac56c00a8134b94e9a85bc878dde24d003789b
+2026-12-06 19:48:01.771 P01 DETAIL: backup file /home/postgres/data/base/16391/2662 (32KB, 97.53%) checksum eb6efa282243343779da0231ac2730908461c46d
+2026-12-06 19:48:01.775 P01 DETAIL: backup file /home/postgres/data/base/16391/2703 (32KB, 97.54%) checksum 56409dab3dcd481aa9641ea1d16dac28eec0c66e
+2026-12-06 19:48:01.779 P01 DETAIL: backup file /home/postgres/data/base/16391/2757 (32KB, 97.55%) checksum ce952ae4a7d47c0c5c78fc602c87624160442838
+2026-12-06 19:48:01.783 P01 DETAIL: backup file /home/postgres/data/base/16391/3609 (32KB, 97.55%) checksum 1bba89146205638912809dd4008c50d9c0374961
+2026-12-06 19:48:01.788 P01 DETAIL: backup file /home/postgres/data/base/4/2610 (32KB, 97.56%) checksum 3754e654d3ea8a9cacae55b60d0a01321a2b6321
+2026-12-06 19:48:01.791 P01 DETAIL: backup file /home/postgres/data/base/4/2662 (32KB, 97.57%) checksum 1230304015b8f8f3c10051fae96f49ac3417e7d1
+2026-12-06 19:48:01.796 P01 DETAIL: backup file /home/postgres/data/base/4/2696 (32KB, 97.57%) checksum 80c307ce0fcf98a9f7b393a1722d3a678b637cf9
+2026-12-06 19:48:01.800 P01 DETAIL: backup file /home/postgres/data/base/4/2703 (32KB, 97.58%) checksum 155c1187395d5254675fd92b57b1bfc14ad87957
+2026-12-06 19:48:01.804 P01 DETAIL: backup file /home/postgres/data/base/4/2757 (32KB, 97.59%) checksum 2690849328df9e5561a3f90f4f9df74e158e6bf5
+2026-12-06 19:48:01.808 P01 DETAIL: backup file /home/postgres/data/base/4/3609 (32KB, 97.59%) checksum 4035c98ad90a8b03a74517833e0c8deec1d82a5b
+2026-12-06 19:48:01.812 P01 DETAIL: backup file /home/postgres/data/base/5/2610 (32KB, 97.60%) checksum 3754e654d3ea8a9cacae55b60d0a01321a2b6321
+2026-12-06 19:48:01.815 P01 DETAIL: backup file /home/postgres/data/base/5/2662 (32KB, 97.60%) checksum 1230304015b8f8f3c10051fae96f49ac3417e7d1
+2026-12-06 19:48:01.819 P01 DETAIL: backup file /home/postgres/data/base/5/2696 (32KB, 97.61%) checksum 80c307ce0fcf98a9f7b393a1722d3a678b637cf9
+2026-12-06 19:48:01.823 P01 DETAIL: backup file /home/postgres/data/base/5/2703 (32KB, 97.62%) checksum 155c1187395d5254675fd92b57b1bfc14ad87957
+2026-12-06 19:48:01.828 P01 DETAIL: backup file /home/postgres/data/base/5/2757 (32KB, 97.62%) checksum 2690849328df9e5561a3f90f4f9df74e158e6bf5
+2026-12-06 19:48:01.832 P01 DETAIL: backup file /home/postgres/data/base/5/3609 (32KB, 97.63%) checksum 4035c98ad90a8b03a74517833e0c8deec1d82a5b
+2026-12-06 19:48:01.836 P01 DETAIL: backup file /home/postgres/data/pg_xact/0000 (32KB, 97.64%) checksum df5d9fcaef29bd7a942a301c72586416f0728f7e
+2026-12-06 19:48:01.840 P01 DETAIL: backup file /home/postgres/data/postgresql.base.conf (30.3KB, 97.64%) checksum 883a8348197a73a121710693a4447fabd497504c
+2026-12-06 19:48:01.844 P01 DETAIL: backup file /home/postgres/data/postgresql.base.conf.backup (30.3KB, 97.65%) checksum 883a8348197a73a121710693a4447fabd497504c
+2026-12-06 19:48:01.848 P01 DETAIL: backup file /home/postgres/data/base/1/1247_fsm (24KB, 97.65%) checksum 4282c02dcb8aca8876c07f33fb62542171670224
+2026-12-06 19:48:01.852 P01 DETAIL: backup file /home/postgres/data/base/1/1249_fsm (24KB, 97.66%) checksum 9b5d78b0ad1fe00dbd8050bd059ab821f7e1f6f5
+2026-12-06 19:48:01.855 P01 DETAIL: backup file /home/postgres/data/base/1/1255_fsm (24KB, 97.66%) checksum 355f2fb69ee9d9a5ab2f9b14adf3571803c2fce8
+2026-12-06 19:48:01.858 P01 DETAIL: backup file /home/postgres/data/base/1/1259_fsm (24KB, 97.67%) checksum a3e913fa2b607a05c7ec9e14cca1eaf4ef3b4190
+2026-12-06 19:48:01.862 P01 DETAIL: backup file /home/postgres/data/base/1/13466_fsm (24KB, 97.67%) checksum 63114bf5ba8a2e8ebcb34a4ac721ede4a693acbb
+2026-12-06 19:48:01.866 P01 DETAIL: backup file /home/postgres/data/base/1/13471_fsm (24KB, 97.68%) checksum e702e36fc38d3561903e51b9f3cca8945bdcd123
+2026-12-06 19:48:01.869 P01 DETAIL: backup file /home/postgres/data/base/1/13476_fsm (24KB, 97.68%) checksum 7e601fd7fa24e33bffccaba0b5b3e3efebe84e2d
+2026-12-06 19:48:01.875 P01 DETAIL: backup file /home/postgres/data/base/1/13481_fsm (24KB, 97.69%) checksum ce31e14e54f774e51e1c0be74c088fe841a7ee82
+2026-12-06 19:48:01.879 P01 DETAIL: backup file /home/postgres/data/base/1/2600_fsm (24KB, 97.69%) checksum fc613dc0749aa2cdd7dbaaeb905ceb0808e1b4b8
+2026-12-06 19:48:01.885 P01 DETAIL: backup file /home/postgres/data/base/1/2601_fsm (24KB, 97.70%) checksum f510dc890cc7d118ecd637b7482e6269cfa07ae7
+2026-12-06 19:48:01.889 P01 DETAIL: backup file /home/postgres/data/base/1/2602_fsm (24KB, 97.70%) checksum 960ba50085e6f342e3111f80a547a548f0c5f2ec
+2026-12-06 19:48:01.892 P01 DETAIL: backup file /home/postgres/data/base/1/2603_fsm (24KB, 97.71%) checksum 010a60f7c4300cb41b0c717741fb68cbd90c5e0f
+2026-12-06 19:48:01.896 P01 DETAIL: backup file /home/postgres/data/base/1/2605_fsm (24KB, 97.71%) checksum 4e329a9f27b43a0f716edeb98041d229b5372e02
+2026-12-06 19:48:01.900 P01 DETAIL: backup file /home/postgres/data/base/1/2606 (24KB, 97.72%) checksum c82e09fd26da284b77480dd990527131961da7a2
+2026-12-06 19:48:01.903 P01 DETAIL: backup file /home/postgres/data/base/1/2606_fsm (24KB, 97.72%) checksum fdb5b4a7cb6ef7308bd07c5b9e8a967770be7f81
+2026-12-06 19:48:01.907 P01 DETAIL: backup file /home/postgres/data/base/1/2607_fsm (24KB, 97.73%) checksum ab104ff0e0a15de3af7da4a52736845d6773379c
+2026-12-06 19:48:01.910 P01 DETAIL: backup file /home/postgres/data/base/1/2608_fsm (24KB, 97.73%) checksum c754521940d4601beede3f8c947fc50c32ad0b04
+2026-12-06 19:48:01.913 P01 DETAIL: backup file /home/postgres/data/base/1/2609_fsm (24KB, 97.74%) checksum dad6facb98104a738d3cb3c8e424144f84b5937b
+2026-12-06 19:48:01.921 P01 DETAIL: backup file /home/postgres/data/base/1/2610_fsm (24KB, 97.74%) checksum 441dbfea9e387609afd5f7dc3ef1fe5adf36a851
+2026-12-06 19:48:01.925 P01 DETAIL: backup file /home/postgres/data/base/1/2612_fsm (24KB, 97.75%) checksum 115f0c16765c0499adfc20c9376f79892a021067
+2026-12-06 19:48:01.928 P01 DETAIL: backup file /home/postgres/data/base/1/2615_fsm (24KB, 97.75%) checksum cf2f978fe2a3d41d21903eee02b1ee268b156972
+2026-12-06 19:48:01.932 P01 DETAIL: backup file /home/postgres/data/base/1/2616 (24KB, 97.76%) checksum 8f6f0807e74b1258c41c33211d00cb3d2c112c82
+2026-12-06 19:48:01.936 P01 DETAIL: backup file /home/postgres/data/base/1/2616_fsm (24KB, 97.76%) checksum dc386efc0c0b30f73a8c6f9d9a9827911a576ebf
+2026-12-06 19:48:01.940 P01 DETAIL: backup file /home/postgres/data/base/1/2617_fsm (24KB, 97.76%) checksum 7e508666e6ed7993c91688b0d94be0d9c7756fae
+2026-12-06 19:48:01.944 P01 DETAIL: backup file /home/postgres/data/base/1/2618_fsm (24KB, 97.77%) checksum 1d4215baee4d6fb03ce5762dc8e5c53f7558918e
+2026-12-06 19:48:01.947 P01 DETAIL: backup file /home/postgres/data/base/1/2619_fsm (24KB, 97.77%) checksum 3f30f5e1dca7cbd284469de7ef614810515e375f
+2026-12-06 19:48:01.951 P01 DETAIL: backup file /home/postgres/data/base/1/2753_fsm (24KB, 97.78%) checksum 3e24b38d1eeaba2ac95b573b71e79e4b359b9c7f
+2026-12-06 19:48:01.954 P01 DETAIL: backup file /home/postgres/data/base/1/2836_fsm (24KB, 97.78%) checksum 5df7fb21da77c288cd3b3a42644d8e743ef99ce0
+2026-12-06 19:48:01.958 P01 DETAIL: backup file /home/postgres/data/base/1/2838_fsm (24KB, 97.79%) checksum 5710ed0311a74fe9fc60f4a9a0417598a748e3ac
+2026-12-06 19:48:01.961 P01 DETAIL: backup file /home/postgres/data/base/1/2840_fsm (24KB, 97.79%) checksum 1c85d12d5395a5fd7adc7cf289ceb8c53dccd7b8
+2026-12-06 19:48:01.965 P01 DETAIL: backup file /home/postgres/data/base/1/3079_fsm (24KB, 97.80%) checksum 3f02747e62eefff4fba46bb5a9a23f43ff1089d5
+2026-12-06 19:48:01.968 P01 DETAIL: backup file /home/postgres/data/base/1/3394 (24KB, 97.80%) checksum e894ec8b4feba403e69ce46a04e41387a79bd490
+2026-12-06 19:48:01.972 P01 DETAIL: backup file /home/postgres/data/base/1/3394_fsm (24KB, 97.81%) checksum ee88eefb726707697e598601a21efcfc51474a6c
+2026-12-06 19:48:01.975 P01 DETAIL: backup file /home/postgres/data/base/1/3456_fsm (24KB, 97.81%) checksum b33e7461ffa56b82f3999ae7c38c06b8d35331b9
+2026-12-06 19:48:01.979 P01 DETAIL: backup file /home/postgres/data/base/1/3541_fsm (24KB, 97.82%) checksum 3239206a17c78ab3f05f0066af2a1fd12eb7f1b8
+2026-12-06 19:48:01.982 P01 DETAIL: backup file /home/postgres/data/base/1/3600_fsm (24KB, 97.82%) checksum a0fcc7afb53d5c1342288d3b9095022dfda2c206
+2026-12-06 19:48:01.986 P01 DETAIL: backup file /home/postgres/data/base/1/3601_fsm (24KB, 97.83%) checksum 7fb7017de46e0985694efae8e505a36b25e55dad
+2026-12-06 19:48:01.989 P01 DETAIL: backup file /home/postgres/data/base/1/3602_fsm (24KB, 97.83%) checksum b784541839d26d368921e09154348ce35e239bef
+2026-12-06 19:48:01.993 P01 DETAIL: backup file /home/postgres/data/base/1/3603 (24KB, 97.84%) checksum f561915640a106282b67135d94687fff2f67ace7
+2026-12-06 19:48:01.998 P01 DETAIL: backup file /home/postgres/data/base/1/3603_fsm (24KB, 97.84%) checksum 4c7e181cae3f4d733e46edf04daa3990a3465ccf
+2026-12-06 19:48:02.001 P01 DETAIL: backup file /home/postgres/data/base/1/3764_fsm (24KB, 97.85%) checksum 20d2b60f5fdbb64eb8754c28b26c60d25c428493
+2026-12-06 19:48:02.005 P01 DETAIL: backup file /home/postgres/data/base/16391/1247_fsm (24KB, 97.85%) checksum ea1b02cf09283a3e703439ca22b56b7561bfbd97
+2026-12-06 19:48:02.009 P01 DETAIL: backup file /home/postgres/data/base/16391/1249_fsm (24KB, 97.86%) checksum 551a224c50f6ce329ab2f8aef6ca7c0c1c15dcea
+2026-12-06 19:48:02.012 P01 DETAIL: backup file /home/postgres/data/base/16391/1255_fsm (24KB, 97.86%) checksum 075486c8fadd7c2b50c53a64d759617f0bd961b7
+2026-12-06 19:48:02.015 P01 DETAIL: backup file /home/postgres/data/base/16391/1259_fsm (24KB, 97.87%) checksum 4a540c7c4024e7482d4c542601c136e520ac61ca
+2026-12-06 19:48:02.019 P01 DETAIL: backup file /home/postgres/data/base/16391/13466_fsm (24KB, 97.87%) checksum da9c63a1786bde738f836c6bdfa58eabd9e5d902
+2026-12-06 19:48:02.023 P01 DETAIL: backup file /home/postgres/data/base/16391/13471_fsm (24KB, 97.88%) checksum d583ac62fc2ee92913dd3260fd9245e9096ca55b
+2026-12-06 19:48:02.026 P01 DETAIL: backup file /home/postgres/data/base/16391/13476_fsm (24KB, 97.88%) checksum 485cc3bf420d4ae1a3634960a77cd25669616583
+2026-12-06 19:48:02.030 P01 DETAIL: backup file /home/postgres/data/base/16391/13481_fsm (24KB, 97.88%) checksum f05e4b382381bc8aa24483ad646e29ecd3e1e4b9
+2026-12-06 19:48:02.033 P01 DETAIL: backup file /home/postgres/data/base/16391/16405_fsm (24KB, 97.89%) checksum 87b860db605eb1e76209163d9b39df9c8bb38d41
+2026-12-06 19:48:02.036 P01 DETAIL: backup file /home/postgres/data/base/16391/16406_fsm (24KB, 97.89%) checksum ebdd38b69cd5b9f2d00d273c981e16960fbbb4f7
+2026-12-06 19:48:02.040 P01 DETAIL: backup file /home/postgres/data/base/16391/16407_fsm (24KB, 97.90%) checksum 2152406649f845f36f300dc3c35234e43470d649
+2026-12-06 19:48:02.043 P01 DETAIL: backup file /home/postgres/data/base/16391/16434_fsm (24KB, 97.90%) checksum 7c9de60ae04470cef19c364680adb04eeb3aec1d
+2026-12-06 19:48:02.047 P01 DETAIL: backup file /home/postgres/data/base/16391/16437_fsm (24KB, 97.91%) checksum 99d1fd6ae19bd435a7e053b2028bc461b1246fcc
+2026-12-06 19:48:02.050 P01 DETAIL: backup file /home/postgres/data/base/16391/16440_fsm (24KB, 97.91%) checksum cbbf581307137f90f05a5a5900b3f721bf2c2926
+2026-12-06 19:48:02.055 P01 DETAIL: backup file /home/postgres/data/base/16391/2600_fsm (24KB, 97.92%) checksum 15f433409d8c83705f60bf887345f688d78d0148
+2026-12-06 19:48:02.059 P01 DETAIL: backup file /home/postgres/data/base/16391/2601_fsm (24KB, 97.92%) checksum 7370966d675ccba29f03a5828d4d406757c7c2bc
+2026-12-06 19:48:02.063 P01 DETAIL: backup file /home/postgres/data/base/16391/2602_fsm (24KB, 97.93%) checksum 00e8a75b277fe2d7cd35794300f66498d2fc4aee
+2026-12-06 19:48:02.066 P01 DETAIL: backup file /home/postgres/data/base/16391/2603_fsm (24KB, 97.93%) checksum a46e339d5ca07734929f6775cd17869033106268
+2026-12-06 19:48:02.070 P01 DETAIL: backup file /home/postgres/data/base/16391/2605_fsm (24KB, 97.94%) checksum 16ac38a22229a1681afa1543f851a30692d00846
+2026-12-06 19:48:02.074 P01 DETAIL: backup file /home/postgres/data/base/16391/2606 (24KB, 97.94%) checksum 5cbaee60c3ace4a6352a25de67db430e7021bde9
+2026-12-06 19:48:02.077 P01 DETAIL: backup file /home/postgres/data/base/16391/2606_fsm (24KB, 97.95%) checksum 58f65006cc98012f533a9e85c7b3bad6b97b1cf6
+2026-12-06 19:48:02.081 P01 DETAIL: backup file /home/postgres/data/base/16391/2607_fsm (24KB, 97.95%) checksum ac2ae277a2b521de2cfc22d6a325804caaf974f7
+2026-12-06 19:48:02.084 P01 DETAIL: backup file /home/postgres/data/base/16391/2608_fsm (24KB, 97.96%) checksum 26eed84830ae002e414d9412254bf1a6b46a57eb
+2026-12-06 19:48:02.088 P01 DETAIL: backup file /home/postgres/data/base/16391/2609_fsm (24KB, 97.96%) checksum 448e62f9e449d399a2e9e0a89aa0e372fc7f1033
+2026-12-06 19:48:02.091 P01 DETAIL: backup file /home/postgres/data/base/16391/2610_fsm (24KB, 97.97%) checksum b24a84d79d51df519e31d026ae5c05ba0011683d
+2026-12-06 19:48:02.095 P01 DETAIL: backup file /home/postgres/data/base/16391/2612_fsm (24KB, 97.97%) checksum e97074100bf0ce27feec2c1a4b30dc2518b62874
+2026-12-06 19:48:02.099 P01 DETAIL: backup file /home/postgres/data/base/16391/2615_fsm (24KB, 97.98%) checksum 2fb17f32ca6e046bac1a7f70e8b58c22dde08ba5
+2026-12-06 19:48:02.103 P01 DETAIL: backup file /home/postgres/data/base/16391/2616 (24KB, 97.98%) checksum 0089d0fd45f711913900d782b8461f7a3d08c2fd
+2026-12-06 19:48:02.106 P01 DETAIL: backup file /home/postgres/data/base/16391/2616_fsm (24KB, 97.99%) checksum c751b02b79e87bd156dd0a160bc815386e39b084
+2026-12-06 19:48:02.111 P01 DETAIL: backup file /home/postgres/data/base/16391/2617_fsm (24KB, 97.99%) checksum 2fd3edd6fc525724e8767db78e0d4d4298e16457
+2026-12-06 19:48:02.114 P01 DETAIL: backup file /home/postgres/data/base/16391/2618_fsm (24KB, 98.00%) checksum 6b3dac19581c55f1e9c963ad4ec6dc0dd383b7e6
+2026-12-06 19:48:02.118 P01 DETAIL: backup file /home/postgres/data/base/16391/2619_fsm (24KB, 98.00%) checksum 39f360584a7261f0c4e42b9b320417b1e747d51c
+2026-12-06 19:48:02.121 P01 DETAIL: backup file /home/postgres/data/base/16391/2753_fsm (24KB, 98.01%) checksum 0a6c278b835983b6fbd410af8aef38318e567f6b
+2026-12-06 19:48:02.125 P01 DETAIL: backup file /home/postgres/data/base/16391/2836_fsm (24KB, 98.01%) checksum 40b9aa30d2f0211b997cbcd6db6b8d0bef5fa865
+2026-12-06 19:48:02.128 P01 DETAIL: backup file /home/postgres/data/base/16391/2838_fsm (24KB, 98.01%) checksum f1519dad1990019ffae5733b24a9cf7295e008e5
+2026-12-06 19:48:02.132 P01 DETAIL: backup file /home/postgres/data/base/16391/2840_fsm (24KB, 98.02%) checksum 9a4ad67192601d450f4fa5debb32d1f4b8e937a4
+2026-12-06 19:48:02.135 P01 DETAIL: backup file /home/postgres/data/base/16391/3079_fsm (24KB, 98.02%) checksum 65798246c98d7e01b5e6ce19d5455b03e7a400a8
+2026-12-06 19:48:02.139 P01 DETAIL: backup file /home/postgres/data/base/16391/3394 (24KB, 98.03%) checksum 2f38de36d3d05127542cdbf52e544a9d07ca3471
+2026-12-06 19:48:02.142 P01 DETAIL: backup file /home/postgres/data/base/16391/3394_fsm (24KB, 98.03%) checksum aac0d8efe805c4830469cc56e9d793d4b798486c
+2026-12-06 19:48:02.146 P01 DETAIL: backup file /home/postgres/data/base/16391/3456_fsm (24KB, 98.04%) checksum 1a28ef25d2611b387393ca564acccb9ce17b2459
+2026-12-06 19:48:02.149 P01 DETAIL: backup file /home/postgres/data/base/16391/3541_fsm (24KB, 98.04%) checksum 28525df5498cebbda55c735516d21d80e0fbb1d7
+2026-12-06 19:48:02.153 P01 DETAIL: backup file /home/postgres/data/base/16391/3600_fsm (24KB, 98.05%) checksum 734d5968eba16dba864bf698137d144a49be5101
+2026-12-06 19:48:02.156 P01 DETAIL: backup file /home/postgres/data/base/16391/3601_fsm (24KB, 98.05%) checksum d2c35c30c40048cb6ec07a40805bec290722f5c9
+2026-12-06 19:48:02.160 P01 DETAIL: backup file /home/postgres/data/base/16391/3602_fsm (24KB, 98.06%) checksum 9f910c19f8c9bf5008356593f990a437c51b532e
+2026-12-06 19:48:02.164 P01 DETAIL: backup file /home/postgres/data/base/16391/3603 (24KB, 98.06%) checksum 1f4a592d151d9d100feb5c3743aaa06562c10bb1
+2026-12-06 19:48:02.168 P01 DETAIL: backup file /home/postgres/data/base/16391/3603_fsm (24KB, 98.07%) checksum d2390df2080b246366563c3cf79ffebcb1607f2c
+2026-12-06 19:48:02.173 P01 DETAIL: backup file /home/postgres/data/base/16391/3764_fsm (24KB, 98.07%) checksum 055ea785842838c443cb0f2df08a11a02a752d09
+2026-12-06 19:48:02.178 P01 DETAIL: backup file /home/postgres/data/base/4/1247_fsm (24KB, 98.08%) checksum 4282c02dcb8aca8876c07f33fb62542171670224
+2026-12-06 19:48:02.182 P01 DETAIL: backup file /home/postgres/data/base/4/1249_fsm (24KB, 98.08%) checksum 9b5d78b0ad1fe00dbd8050bd059ab821f7e1f6f5
+2026-12-06 19:48:02.186 P01 DETAIL: backup file /home/postgres/data/base/4/1255_fsm (24KB, 98.09%) checksum 355f2fb69ee9d9a5ab2f9b14adf3571803c2fce8
+2026-12-06 19:48:02.190 P01 DETAIL: backup file /home/postgres/data/base/4/1259_fsm (24KB, 98.09%) checksum a3e913fa2b607a05c7ec9e14cca1eaf4ef3b4190
+2026-12-06 19:48:02.193 P01 DETAIL: backup file /home/postgres/data/base/4/13466_fsm (24KB, 98.10%) checksum 63114bf5ba8a2e8ebcb34a4ac721ede4a693acbb
+2026-12-06 19:48:02.197 P01 DETAIL: backup file /home/postgres/data/base/4/13471_fsm (24KB, 98.10%) checksum e702e36fc38d3561903e51b9f3cca8945bdcd123
+2026-12-06 19:48:02.200 P01 DETAIL: backup file /home/postgres/data/base/4/13476_fsm (24KB, 98.11%) checksum 7e601fd7fa24e33bffccaba0b5b3e3efebe84e2d
+2026-12-06 19:48:02.204 P01 DETAIL: backup file /home/postgres/data/base/4/13481_fsm (24KB, 98.11%) checksum ce31e14e54f774e51e1c0be74c088fe841a7ee82
+2026-12-06 19:48:02.207 P01 DETAIL: backup file /home/postgres/data/base/4/2600_fsm (24KB, 98.12%) checksum fc613dc0749aa2cdd7dbaaeb905ceb0808e1b4b8
+2026-12-06 19:48:02.211 P01 DETAIL: backup file /home/postgres/data/base/4/2601_fsm (24KB, 98.12%) checksum f510dc890cc7d118ecd637b7482e6269cfa07ae7
+2026-12-06 19:48:02.214 P01 DETAIL: backup file /home/postgres/data/base/4/2602_fsm (24KB, 98.13%) checksum 960ba50085e6f342e3111f80a547a548f0c5f2ec
+2026-12-06 19:48:02.218 P01 DETAIL: backup file /home/postgres/data/base/4/2603_fsm (24KB, 98.13%) checksum 010a60f7c4300cb41b0c717741fb68cbd90c5e0f
+2026-12-06 19:48:02.221 P01 DETAIL: backup file /home/postgres/data/base/4/2605_fsm (24KB, 98.14%) checksum 4e329a9f27b43a0f716edeb98041d229b5372e02
+2026-12-06 19:48:02.225 P01 DETAIL: backup file /home/postgres/data/base/4/2606 (24KB, 98.14%) checksum c82e09fd26da284b77480dd990527131961da7a2
+2026-12-06 19:48:02.230 P01 DETAIL: backup file /home/postgres/data/base/4/2606_fsm (24KB, 98.14%) checksum fdb5b4a7cb6ef7308bd07c5b9e8a967770be7f81
+2026-12-06 19:48:02.233 P01 DETAIL: backup file /home/postgres/data/base/4/2607_fsm (24KB, 98.15%) checksum ab104ff0e0a15de3af7da4a52736845d6773379c
+2026-12-06 19:48:02.237 P01 DETAIL: backup file /home/postgres/data/base/4/2608_fsm (24KB, 98.15%) checksum c754521940d4601beede3f8c947fc50c32ad0b04
+2026-12-06 19:48:02.240 P01 DETAIL: backup file /home/postgres/data/base/4/2609_fsm (24KB, 98.16%) checksum dad6facb98104a738d3cb3c8e424144f84b5937b
+2026-12-06 19:48:02.244 P01 DETAIL: backup file /home/postgres/data/base/4/2610_fsm (24KB, 98.16%) checksum 441dbfea9e387609afd5f7dc3ef1fe5adf36a851
+2026-12-06 19:48:02.247 P01 DETAIL: backup file /home/postgres/data/base/4/2612_fsm (24KB, 98.17%) checksum 115f0c16765c0499adfc20c9376f79892a021067
+2026-12-06 19:48:02.251 P01 DETAIL: backup file /home/postgres/data/base/4/2615_fsm (24KB, 98.17%) checksum cf2f978fe2a3d41d21903eee02b1ee268b156972
+2026-12-06 19:48:02.255 P01 DETAIL: backup file /home/postgres/data/base/4/2616 (24KB, 98.18%) checksum 8f6f0807e74b1258c41c33211d00cb3d2c112c82
+2026-12-06 19:48:02.258 P01 DETAIL: backup file /home/postgres/data/base/4/2616_fsm (24KB, 98.18%) checksum dc386efc0c0b30f73a8c6f9d9a9827911a576ebf
+2026-12-06 19:48:02.261 P01 DETAIL: backup file /home/postgres/data/base/4/2617_fsm (24KB, 98.19%) checksum 7e508666e6ed7993c91688b0d94be0d9c7756fae
+2026-12-06 19:48:02.265 P01 DETAIL: backup file /home/postgres/data/base/4/2618_fsm (24KB, 98.19%) checksum 1d4215baee4d6fb03ce5762dc8e5c53f7558918e
+2026-12-06 19:48:02.268 P01 DETAIL: backup file /home/postgres/data/base/4/2619_fsm (24KB, 98.20%) checksum 47b6a3bb9255c7c64ad87b13048c1fdcdf6acad3
+2026-12-06 19:48:02.272 P01 DETAIL: backup file /home/postgres/data/base/4/2753_fsm (24KB, 98.20%) checksum 3e24b38d1eeaba2ac95b573b71e79e4b359b9c7f
+2026-12-06 19:48:02.275 P01 DETAIL: backup file /home/postgres/data/base/4/2836_fsm (24KB, 98.21%) checksum 5df7fb21da77c288cd3b3a42644d8e743ef99ce0
+2026-12-06 19:48:02.279 P01 DETAIL: backup file /home/postgres/data/base/4/2838_fsm (24KB, 98.21%) checksum 5710ed0311a74fe9fc60f4a9a0417598a748e3ac
+2026-12-06 19:48:02.284 P01 DETAIL: backup file /home/postgres/data/base/4/2840 (24KB, 98.22%) checksum bf9e0bcd055dead8b1592e764cb827e8051b7c92
+2026-12-06 19:48:02.288 P01 DETAIL: backup file /home/postgres/data/base/4/2840_fsm (24KB, 98.22%) checksum 347cdd4b7ff0eb0814e0e77817ef006d943ae26f
+2026-12-06 19:48:02.291 P01 DETAIL: backup file /home/postgres/data/base/4/3079_fsm (24KB, 98.23%) checksum 3f02747e62eefff4fba46bb5a9a23f43ff1089d5
+2026-12-06 19:48:02.295 P01 DETAIL: backup file /home/postgres/data/base/4/3394 (24KB, 98.23%) checksum e894ec8b4feba403e69ce46a04e41387a79bd490
+2026-12-06 19:48:02.299 P01 DETAIL: backup file /home/postgres/data/base/4/3394_fsm (24KB, 98.24%) checksum ee88eefb726707697e598601a21efcfc51474a6c
+2026-12-06 19:48:02.302 P01 DETAIL: backup file /home/postgres/data/base/4/3456_fsm (24KB, 98.24%) checksum b33e7461ffa56b82f3999ae7c38c06b8d35331b9
+2026-12-06 19:48:02.306 P01 DETAIL: backup file /home/postgres/data/base/4/3541_fsm (24KB, 98.25%) checksum 3239206a17c78ab3f05f0066af2a1fd12eb7f1b8
+2026-12-06 19:48:02.309 P01 DETAIL: backup file /home/postgres/data/base/4/3600_fsm (24KB, 98.25%) checksum a0fcc7afb53d5c1342288d3b9095022dfda2c206
+2026-12-06 19:48:02.312 P01 DETAIL: backup file /home/postgres/data/base/4/3601_fsm (24KB, 98.26%) checksum 7fb7017de46e0985694efae8e505a36b25e55dad
+2026-12-06 19:48:02.316 P01 DETAIL: backup file /home/postgres/data/base/4/3602_fsm (24KB, 98.26%) checksum b784541839d26d368921e09154348ce35e239bef
+2026-12-06 19:48:02.320 P01 DETAIL: backup file /home/postgres/data/base/4/3603 (24KB, 98.26%) checksum f561915640a106282b67135d94687fff2f67ace7
+2026-12-06 19:48:02.323 P01 DETAIL: backup file /home/postgres/data/base/4/3603_fsm (24KB, 98.27%) checksum 4c7e181cae3f4d733e46edf04daa3990a3465ccf
+2026-12-06 19:48:02.327 P01 DETAIL: backup file /home/postgres/data/base/4/3764_fsm (24KB, 98.27%) checksum 20d2b60f5fdbb64eb8754c28b26c60d25c428493
+2026-12-06 19:48:02.330 P01 DETAIL: backup file /home/postgres/data/base/5/1247_fsm (24KB, 98.28%) checksum 4282c02dcb8aca8876c07f33fb62542171670224
+2026-12-06 19:48:02.335 P01 DETAIL: backup file /home/postgres/data/base/5/1249_fsm (24KB, 98.28%) checksum 9b5d78b0ad1fe00dbd8050bd059ab821f7e1f6f5
+2026-12-06 19:48:02.338 P01 DETAIL: backup file /home/postgres/data/base/5/1255_fsm (24KB, 98.29%) checksum 355f2fb69ee9d9a5ab2f9b14adf3571803c2fce8
+2026-12-06 19:48:02.341 P01 DETAIL: backup file /home/postgres/data/base/5/1259_fsm (24KB, 98.29%) checksum a3e913fa2b607a05c7ec9e14cca1eaf4ef3b4190
+2026-12-06 19:48:02.345 P01 DETAIL: backup file /home/postgres/data/base/5/13466_fsm (24KB, 98.30%) checksum 63114bf5ba8a2e8ebcb34a4ac721ede4a693acbb
+2026-12-06 19:48:02.348 P01 DETAIL: backup file /home/postgres/data/base/5/13471_fsm (24KB, 98.30%) checksum e702e36fc38d3561903e51b9f3cca8945bdcd123
+2026-12-06 19:48:02.352 P01 DETAIL: backup file /home/postgres/data/base/5/13476_fsm (24KB, 98.31%) checksum 7e601fd7fa24e33bffccaba0b5b3e3efebe84e2d
+2026-12-06 19:48:02.355 P01 DETAIL: backup file /home/postgres/data/base/5/13481_fsm (24KB, 98.31%) checksum ce31e14e54f774e51e1c0be74c088fe841a7ee82
+2026-12-06 19:48:02.359 P01 DETAIL: backup file /home/postgres/data/base/5/2600_fsm (24KB, 98.32%) checksum fc613dc0749aa2cdd7dbaaeb905ceb0808e1b4b8
+2026-12-06 19:48:02.362 P01 DETAIL: backup file /home/postgres/data/base/5/2601_fsm (24KB, 98.32%) checksum f510dc890cc7d118ecd637b7482e6269cfa07ae7
+2026-12-06 19:48:02.366 P01 DETAIL: backup file /home/postgres/data/base/5/2602_fsm (24KB, 98.33%) checksum 960ba50085e6f342e3111f80a547a548f0c5f2ec
+2026-12-06 19:48:02.369 P01 DETAIL: backup file /home/postgres/data/base/5/2603_fsm (24KB, 98.33%) checksum 010a60f7c4300cb41b0c717741fb68cbd90c5e0f
+2026-12-06 19:48:02.373 P01 DETAIL: backup file /home/postgres/data/base/5/2605_fsm (24KB, 98.34%) checksum 4e329a9f27b43a0f716edeb98041d229b5372e02
+2026-12-06 19:48:02.377 P01 DETAIL: backup file /home/postgres/data/base/5/2606 (24KB, 98.34%) checksum c82e09fd26da284b77480dd990527131961da7a2
+2026-12-06 19:48:02.380 P01 DETAIL: backup file /home/postgres/data/base/5/2606_fsm (24KB, 98.35%) checksum fdb5b4a7cb6ef7308bd07c5b9e8a967770be7f81
+2026-12-06 19:48:02.384 P01 DETAIL: backup file /home/postgres/data/base/5/2607_fsm (24KB, 98.35%) checksum ab104ff0e0a15de3af7da4a52736845d6773379c
+2026-12-06 19:48:02.387 P01 DETAIL: backup file /home/postgres/data/base/5/2608_fsm (24KB, 98.36%) checksum c754521940d4601beede3f8c947fc50c32ad0b04
+2026-12-06 19:48:02.392 P01 DETAIL: backup file /home/postgres/data/base/5/2609_fsm (24KB, 98.36%) checksum dad6facb98104a738d3cb3c8e424144f84b5937b
+2026-12-06 19:48:02.396 P01 DETAIL: backup file /home/postgres/data/base/5/2610_fsm (24KB, 98.37%) checksum 441dbfea9e387609afd5f7dc3ef1fe5adf36a851
+2026-12-06 19:48:02.399 P01 DETAIL: backup file /home/postgres/data/base/5/2612_fsm (24KB, 98.37%) checksum 115f0c16765c0499adfc20c9376f79892a021067
+2026-12-06 19:48:02.403 P01 DETAIL: backup file /home/postgres/data/base/5/2615_fsm (24KB, 98.38%) checksum cf2f978fe2a3d41d21903eee02b1ee268b156972
+2026-12-06 19:48:02.407 P01 DETAIL: backup file /home/postgres/data/base/5/2616 (24KB, 98.38%) checksum 8f6f0807e74b1258c41c33211d00cb3d2c112c82
+2026-12-06 19:48:02.410 P01 DETAIL: backup file /home/postgres/data/base/5/2616_fsm (24KB, 98.39%) checksum dc386efc0c0b30f73a8c6f9d9a9827911a576ebf
+2026-12-06 19:48:02.414 P01 DETAIL: backup file /home/postgres/data/base/5/2617_fsm (24KB, 98.39%) checksum 7e508666e6ed7993c91688b0d94be0d9c7756fae
+2026-12-06 19:48:02.417 P01 DETAIL: backup file /home/postgres/data/base/5/2618_fsm (24KB, 98.39%) checksum 1d4215baee4d6fb03ce5762dc8e5c53f7558918e
+2026-12-06 19:48:02.421 P01 DETAIL: backup file /home/postgres/data/base/5/2619_fsm (24KB, 98.40%) checksum 47b6a3bb9255c7c64ad87b13048c1fdcdf6acad3
+2026-12-06 19:48:02.424 P01 DETAIL: backup file /home/postgres/data/base/5/2753_fsm (24KB, 98.40%) checksum 3e24b38d1eeaba2ac95b573b71e79e4b359b9c7f
+2026-12-06 19:48:02.428 P01 DETAIL: backup file /home/postgres/data/base/5/2836_fsm (24KB, 98.41%) checksum 5df7fb21da77c288cd3b3a42644d8e743ef99ce0
+2026-12-06 19:48:02.431 P01 DETAIL: backup file /home/postgres/data/base/5/2838_fsm (24KB, 98.41%) checksum 5710ed0311a74fe9fc60f4a9a0417598a748e3ac
+2026-12-06 19:48:02.436 P01 DETAIL: backup file /home/postgres/data/base/5/2840 (24KB, 98.42%) checksum bf9e0bcd055dead8b1592e764cb827e8051b7c92
+2026-12-06 19:48:02.439 P01 DETAIL: backup file /home/postgres/data/base/5/2840_fsm (24KB, 98.42%) checksum 347cdd4b7ff0eb0814e0e77817ef006d943ae26f
+2026-12-06 19:48:02.443 P01 DETAIL: backup file /home/postgres/data/base/5/3079_fsm (24KB, 98.43%) checksum 3f02747e62eefff4fba46bb5a9a23f43ff1089d5
+2026-12-06 19:48:02.447 P01 DETAIL: backup file /home/postgres/data/base/5/3394 (24KB, 98.43%) checksum e894ec8b4feba403e69ce46a04e41387a79bd490
+2026-12-06 19:48:02.451 P01 DETAIL: backup file /home/postgres/data/base/5/3394_fsm (24KB, 98.44%) checksum ee88eefb726707697e598601a21efcfc51474a6c
+2026-12-06 19:48:02.454 P01 DETAIL: backup file /home/postgres/data/base/5/3456_fsm (24KB, 98.44%) checksum b33e7461ffa56b82f3999ae7c38c06b8d35331b9
+2026-12-06 19:48:02.458 P01 DETAIL: backup file /home/postgres/data/base/5/3541_fsm (24KB, 98.45%) checksum 3239206a17c78ab3f05f0066af2a1fd12eb7f1b8
+2026-12-06 19:48:02.461 P01 DETAIL: backup file /home/postgres/data/base/5/3600_fsm (24KB, 98.45%) checksum a0fcc7afb53d5c1342288d3b9095022dfda2c206
+2026-12-06 19:48:02.465 P01 DETAIL: backup file /home/postgres/data/base/5/3601_fsm (24KB, 98.46%) checksum 7fb7017de46e0985694efae8e505a36b25e55dad
+2026-12-06 19:48:02.469 P01 DETAIL: backup file /home/postgres/data/base/5/3602_fsm (24KB, 98.46%) checksum b784541839d26d368921e09154348ce35e239bef
+2026-12-06 19:48:02.474 P01 DETAIL: backup file /home/postgres/data/base/5/3603 (24KB, 98.47%) checksum f561915640a106282b67135d94687fff2f67ace7
+2026-12-06 19:48:02.478 P01 DETAIL: backup file /home/postgres/data/base/5/3603_fsm (24KB, 98.47%) checksum 4c7e181cae3f4d733e46edf04daa3990a3465ccf
+2026-12-06 19:48:02.482 P01 DETAIL: backup file /home/postgres/data/base/5/3764_fsm (24KB, 98.48%) checksum 20d2b60f5fdbb64eb8754c28b26c60d25c428493
+2026-12-06 19:48:02.486 P01 DETAIL: backup file /home/postgres/data/global/1213_fsm (24KB, 98.48%) checksum f8ea80e66f672de4962750cbcedaa7f588a70337
+2026-12-06 19:48:02.491 P01 DETAIL: backup file /home/postgres/data/global/1260_fsm (24KB, 98.49%) checksum 66c9b0c8968e13e84a5971dc41bca25f5907b334
+2026-12-06 19:48:02.495 P01 DETAIL: backup file /home/postgres/data/global/1261_fsm (24KB, 98.49%) checksum 9a0b602dffc19b97204773cc41395872d25fbbfa
+2026-12-06 19:48:02.498 P01 DETAIL: backup file /home/postgres/data/global/1262_fsm (24KB, 98.50%) checksum 14f3a5843f89fe181b22bf7096bc1d97d7398f6b
+2026-12-06 19:48:02.502 P01 DETAIL: backup file /home/postgres/data/global/2396_fsm (24KB, 98.50%) checksum f3dec374e56a05b7b794afaa039148f27145ca68
+2026-12-06 19:48:02.505 P01 DETAIL: backup file /home/postgres/data/base/1/2228 (16KB, 98.50%) checksum 24d2bde7d2f1ed3e84b3d2fbf0f60637a9dde457
+2026-12-06 19:48:02.509 P01 DETAIL: backup file /home/postgres/data/base/1/2579 (16KB, 98.51%) checksum d39f9688a01a44e8dd321b4d439947245b10be3c
+2026-12-06 19:48:02.513 P01 DETAIL: backup file /home/postgres/data/base/1/2600 (16KB, 98.51%) checksum 95b8aa39d566f1e4c65160f027478b1c7211d8d7
+2026-12-06 19:48:02.517 P01 DETAIL: backup file /home/postgres/data/base/1/2605 (16KB, 98.51%) checksum de1a112a3c2776ba7b6e8ade56dfcb5cc8f7adbc
+2026-12-06 19:48:02.521 P01 DETAIL: backup file /home/postgres/data/base/1/2607 (16KB, 98.52%) checksum 5cbfeaf207b1f37c0ade95e881dc84c7837821ad
+2026-12-06 19:48:02.525 P01 DETAIL: backup file /home/postgres/data/base/1/2650 (16KB, 98.52%) checksum 4885373f2068359bc355ceed0a93cb06e11fe9f1
+2026-12-06 19:48:02.528 P01 DETAIL: backup file /home/postgres/data/base/1/2651 (16KB, 98.52%) checksum 5864ba918f2bcdd58e1071ee581b87add4d8d6a0
+2026-12-06 19:48:02.532 P01 DETAIL: backup file /home/postgres/data/base/1/2652 (16KB, 98.53%) checksum 0c627ae662dd08f8dc1bd35883f5761c3409c776
+2026-12-06 19:48:02.536 P01 DETAIL: backup file /home/postgres/data/base/1/2660 (16KB, 98.53%) checksum 72f5c1c60edbf73b036aaab560151aae24e52c06
+2026-12-06 19:48:02.540 P01 DETAIL: backup file /home/postgres/data/base/1/2661 (16KB, 98.53%) checksum fcefdd375bdd260f3649a04ffbefdc6a870a0b62
+2026-12-06 19:48:02.544 P01 DETAIL: backup file /home/postgres/data/base/1/2664 (16KB, 98.54%) checksum 8012a804275609bdc8e5266e3cfaf44175c450df
+2026-12-06 19:48:02.548 P01 DETAIL: backup file /home/postgres/data/base/1/2665 (16KB, 98.54%) checksum 1e3f5695f0bd54716172e20f9313759ad933604a
+2026-12-06 19:48:02.551 P01 DETAIL: backup file /home/postgres/data/base/1/2666 (16KB, 98.54%) checksum 6466dc759e5c29d4fbe141f7fb2eb08a1bcda684
+2026-12-06 19:48:02.556 P01 DETAIL: backup file /home/postgres/data/base/1/2667 (16KB, 98.55%) checksum d8e60ccf96fb218929312bd1acd2db5185686108
+2026-12-06 19:48:02.560 P01 DETAIL: backup file /home/postgres/data/base/1/2668 (16KB, 98.55%) checksum 26132e533caa0608b6ececba8c337f4356e9ab7c
+2026-12-06 19:48:02.564 P01 DETAIL: backup file /home/postgres/data/base/1/2669 (16KB, 98.55%) checksum 44a07580ee458b6b6ea6e79f68c38adafb679429
+2026-12-06 19:48:02.567 P01 DETAIL: backup file /home/postgres/data/base/1/2670 (16KB, 98.56%) checksum e57e36f2e1441eb36e79d6b231a6f4241d4f3c11
+2026-12-06 19:48:02.571 P01 DETAIL: backup file /home/postgres/data/base/1/2678 (16KB, 98.56%) checksum e4b4374860cf5bb18c0fc8304d8ab91bb454ee46
+2026-12-06 19:48:02.575 P01 DETAIL: backup file /home/postgres/data/base/1/2679 (16KB, 98.56%) checksum d13de64fcaff5dd667a54d144abd376b33f4f161
+2026-12-06 19:48:02.578 P01 DETAIL: backup file /home/postgres/data/base/1/2681 (16KB, 98.56%) checksum 0d4de6a881a23cdde1d79ce31f7ddae597d75bde
+2026-12-06 19:48:02.582 P01 DETAIL: backup file /home/postgres/data/base/1/2682 (16KB, 98.57%) checksum 8cf8460bc9713f4f769a902816562760808319a5
+2026-12-06 19:48:02.586 P01 DETAIL: backup file /home/postgres/data/base/1/2684 (16KB, 98.57%) checksum 07acb0edf2bf425741e3f6c3262b413537f9e394
+2026-12-06 19:48:02.589 P01 DETAIL: backup file /home/postgres/data/base/1/2685 (16KB, 98.57%) checksum 6e419915c491c7563cb1f72b0927a4cbd4abd92b
+2026-12-06 19:48:02.593 P01 DETAIL: backup file /home/postgres/data/base/1/2686 (16KB, 98.58%) checksum a433eaf9bfcaf69f3eea9037c51131540cea531a
+2026-12-06 19:48:02.597 P01 DETAIL: backup file /home/postgres/data/base/1/2687 (16KB, 98.58%) checksum 22441a58e12964fca37e3aad0c78b2395a72108e
+2026-12-06 19:48:02.600 P01 DETAIL: backup file /home/postgres/data/base/1/2692 (16KB, 98.58%) checksum 79044d2f06833a4f59eae6833fea868c6b4b308f
+2026-12-06 19:48:02.604 P01 DETAIL: backup file /home/postgres/data/base/1/2693 (16KB, 98.59%) checksum b3c89bdf8e8b893e0e55a7b9f24963c13df7f16a
+2026-12-06 19:48:02.608 P01 DETAIL: backup file /home/postgres/data/base/1/2753 (16KB, 98.59%) checksum 28156ea1306e8b7abd78ae968e07ffe1e1b91de1
+2026-12-06 19:48:02.612 P01 DETAIL: backup file /home/postgres/data/base/1/2754 (16KB, 98.59%) checksum 3dfbbddd1d6a59b3b2c092cc4c3b59d4c89c338f
+2026-12-06 19:48:02.617 P01 DETAIL: backup file /home/postgres/data/base/1/2755 (16KB, 98.60%) checksum 5a520e6ea5902581199b16c061e836e84d5286d4
+2026-12-06 19:48:02.620 P01 DETAIL: backup file /home/postgres/data/base/1/2837 (16KB, 98.60%) checksum 2a42981a9f17401383ee8146de4deee5d1553f29
+2026-12-06 19:48:02.624 P01 DETAIL: backup file /home/postgres/data/base/1/2839 (16KB, 98.60%) checksum cef90a6728b135463c09f6e2f74adfbb24823499
+2026-12-06 19:48:02.628 P01 DETAIL: backup file /home/postgres/data/base/1/2841 (16KB, 98.61%) checksum b7985c144d151ec8a3610531b57fb2438411d8a8
+2026-12-06 19:48:02.631 P01 DETAIL: backup file /home/postgres/data/base/1/3080 (16KB, 98.61%) checksum 044ecc30de8d74597065c74f8f261d3b57b8ced0
+2026-12-06 19:48:02.635 P01 DETAIL: backup file /home/postgres/data/base/1/3081 (16KB, 98.61%) checksum aeef4953bf1b89e4eb43580528df5a00c2c7c678
+2026-12-06 19:48:02.638 P01 DETAIL: backup file /home/postgres/data/base/1/3395 (16KB, 98.62%) checksum 9fdc69cdc4b5ffb23553488a5c89349b48a2a042
+2026-12-06 19:48:02.642 P01 DETAIL: backup file /home/postgres/data/base/1/3455 (16KB, 98.62%) checksum a80f6bf9999554227e07d3ce9825c405f591d844
+2026-12-06 19:48:02.645 P01 DETAIL: backup file /home/postgres/data/base/1/3542 (16KB, 98.62%) checksum cdda26b1bea2b27cf322cae50a66059af1ec5e96
+2026-12-06 19:48:02.649 P01 DETAIL: backup file /home/postgres/data/base/1/3604 (16KB, 98.63%) checksum c27a0317f75c766da8de1e8376d3976140187565
+2026-12-06 19:48:02.652 P01 DETAIL: backup file /home/postgres/data/base/1/3605 (16KB, 98.63%) checksum 8372f12c97af4187b1f722f073c0ffed19528361
+2026-12-06 19:48:02.656 P01 DETAIL: backup file /home/postgres/data/base/1/3606 (16KB, 98.63%) checksum 38217d25b8640c96ec83b474bd94647a8a932d4c
+2026-12-06 19:48:02.660 P01 DETAIL: backup file /home/postgres/data/base/1/3607 (16KB, 98.64%) checksum b8207b4c55189d2e90abc912e361e7230330be22
+2026-12-06 19:48:02.663 P01 DETAIL: backup file /home/postgres/data/base/1/3608 (16KB, 98.64%) checksum 350d83bceddf8d95dfdb5629dd9452a554e2fb71
+2026-12-06 19:48:02.667 P01 DETAIL: backup file /home/postgres/data/base/1/3712 (16KB, 98.64%) checksum 83f8402598074e1bd39fccc92b133f7bac4e97fe
+2026-12-06 19:48:02.670 P01 DETAIL: backup file /home/postgres/data/base/1/3766 (16KB, 98.64%) checksum 688d18e38e733085aee725c41a5cc344ff1fb411
+2026-12-06 19:48:02.675 P01 DETAIL: backup file /home/postgres/data/base/1/3767 (16KB, 98.65%) checksum 04295d32c7171e54868ce05e5fef90fbe3aae460
+2026-12-06 19:48:02.678 P01 DETAIL: backup file /home/postgres/data/base/16391/16404_vm (16KB, 98.65%) checksum dd2bd5634f595957f4f3cff63873b61a8c24d2db
+2026-12-06 19:48:02.682 P01 DETAIL: backup file /home/postgres/data/base/16391/16407 (16KB, 98.65%) checksum 9d0a7e092a9eb7bf1aadf978188c320debc50d43
+2026-12-06 19:48:02.686 P01 DETAIL: backup file /home/postgres/data/base/16391/16408 (16KB, 98.66%) checksum 77a713ade1396d6298e266a67e612f0026b2f65f
+2026-12-06 19:48:02.689 P01 DETAIL: backup file /home/postgres/data/base/16391/16410 (16KB, 98.66%) checksum bbdd89d67f3b2ea51fe0c2fc45212a1111ef269b
+2026-12-06 19:48:02.693 P01 DETAIL: backup file /home/postgres/data/base/16391/16417 (16KB, 98.66%) checksum 15d2ae371f26d63fbc59790e8e615b2502feb21a
+2026-12-06 19:48:02.697 P01 DETAIL: backup file /home/postgres/data/base/16391/16422 (16KB, 98.67%) checksum 5bd963b46278ad25f06503454352d82fc5ad6faf
+2026-12-06 19:48:02.700 P01 DETAIL: backup file /home/postgres/data/base/16391/16432 (16KB, 98.67%) checksum e7b5ce44c55905b31f29e3eff76ae97ed0b7e10d
+2026-12-06 19:48:02.704 P01 DETAIL: backup file /home/postgres/data/base/16391/2228 (16KB, 98.67%) checksum 5f0cf61451d39870c4204823e1953e1df57b43d4
+2026-12-06 19:48:02.708 P01 DETAIL: backup file /home/postgres/data/base/16391/2579 (16KB, 98.68%) checksum 868b9a4ff753a29b4cf7378e82b4e9677e9ab64e
+2026-12-06 19:48:02.712 P01 DETAIL: backup file /home/postgres/data/base/16391/2600 (16KB, 98.68%) checksum 84fd5c304eddbf58da87a9d50c5951f3665964b2
+2026-12-06 19:48:02.716 P01 DETAIL: backup file /home/postgres/data/base/16391/2605 (16KB, 98.68%) checksum d39e341ac546d0c9e35bb1fe118aa2428edb6de5
+2026-12-06 19:48:02.719 P01 DETAIL: backup file /home/postgres/data/base/16391/2607 (16KB, 98.69%) checksum c463e6a45e1b63af72b30c78c1c02e36a1124de1
+2026-12-06 19:48:02.723 P01 DETAIL: backup file /home/postgres/data/base/16391/2650 (16KB, 98.69%) checksum 60816b682359b144c7c5023263d7220d76d61888
+2026-12-06 19:48:02.726 P01 DETAIL: backup file /home/postgres/data/base/16391/2651 (16KB, 98.69%) checksum 62b36290eb6fb5e7cadb89e86e9d2e8d1367176d
+2026-12-06 19:48:02.730 P01 DETAIL: backup file /home/postgres/data/base/16391/2652 (16KB, 98.70%) checksum 21e13e7d8ef8341562d6a1388d88864125c62cbc
+2026-12-06 19:48:02.735 P01 DETAIL: backup file /home/postgres/data/base/16391/2660 (16KB, 98.70%) checksum ce52065b2dd6255289665309427750787d86a9ef
+2026-12-06 19:48:02.738 P01 DETAIL: backup file /home/postgres/data/base/16391/2661 (16KB, 98.70%) checksum 67a4ab037567eaca3d146f330a9f424f73d26b39
+2026-12-06 19:48:02.742 P01 DETAIL: backup file /home/postgres/data/base/16391/2664 (16KB, 98.71%) checksum 2373a4ce121427b3e600a3e4e9d981931372743b
+2026-12-06 19:48:02.746 P01 DETAIL: backup file /home/postgres/data/base/16391/2665 (16KB, 98.71%) checksum f491e25f9fd4f7c6d0f2b9d4130b93eda139c39e
+2026-12-06 19:48:02.750 P01 DETAIL: backup file /home/postgres/data/base/16391/2666 (16KB, 98.71%) checksum 5d76f7bd9aa71fdd22dd088dced7a52b39943cc1
+2026-12-06 19:48:02.753 P01 DETAIL: backup file /home/postgres/data/base/16391/2667 (16KB, 98.72%) checksum 2198ca4d4ebb120be6c8bbf18e615e839add0792
+2026-12-06 19:48:02.757 P01 DETAIL: backup file /home/postgres/data/base/16391/2668 (16KB, 98.72%) checksum 8117dc1dc807de1b212cd6d9e59b66d3c0bceb02
+2026-12-06 19:48:02.761 P01 DETAIL: backup file /home/postgres/data/base/16391/2669 (16KB, 98.72%) checksum f5edbbe6810c1405f2e096b7af2e31b84e07a2b3
+2026-12-06 19:48:02.765 P01 DETAIL: backup file /home/postgres/data/base/16391/2670 (16KB, 98.73%) checksum 314dda17ef16a1e7d4a60fe4e825e72812361e7e
+2026-12-06 19:48:02.769 P01 DETAIL: backup file /home/postgres/data/base/16391/2678 (16KB, 98.73%) checksum e34ff9286b1d929a6b218e60dc505d819d1b5311
+2026-12-06 19:48:02.772 P01 DETAIL: backup file /home/postgres/data/base/16391/2679 (16KB, 98.73%) checksum 3e9f08d4428544d9b49ed169d4014eb18a8bf4a2
+2026-12-06 19:48:02.777 P01 DETAIL: backup file /home/postgres/data/base/16391/2681 (16KB, 98.73%) checksum bb1f5a3cf8fb05596ac8f82ab6b37c1e8059b2d5
+2026-12-06 19:48:02.781 P01 DETAIL: backup file /home/postgres/data/base/16391/2682 (16KB, 98.74%) checksum 9ea4b577155a38fe0fd55fdd75b98dd069d1f0c0
+2026-12-06 19:48:02.787 P01 DETAIL: backup file /home/postgres/data/base/16391/2684 (16KB, 98.74%) checksum a610d48d6624f1b2d6469085d6fd6287d527be0f
+2026-12-06 19:48:02.791 P01 DETAIL: backup file /home/postgres/data/base/16391/2685 (16KB, 98.74%) checksum fef718ffd2a27814ba84d07c889eadd8805ce176
+2026-12-06 19:48:02.795 P01 DETAIL: backup file /home/postgres/data/base/16391/2686 (16KB, 98.75%) checksum b4095e5bf45a08110d8c89c295e1fc80e8a7d1c4
+2026-12-06 19:48:02.799 P01 DETAIL: backup file /home/postgres/data/base/16391/2687 (16KB, 98.75%) checksum 69521c0246a034dcd91ecf5db60ecb28183cfab9
+2026-12-06 19:48:02.803 P01 DETAIL: backup file /home/postgres/data/base/16391/2692 (16KB, 98.75%) checksum 68a304987b834aa0da61295e5f95c4f1ec8a7ce1
+2026-12-06 19:48:02.806 P01 DETAIL: backup file /home/postgres/data/base/16391/2693 (16KB, 98.76%) checksum 698b74e9c01f7ce246d51c138b95ecd9180ade2e
+2026-12-06 19:48:02.810 P01 DETAIL: backup file /home/postgres/data/base/16391/2699 (16KB, 98.76%) checksum 92bdbb9791095f810c0e34b06f18452e6caf3a00
+2026-12-06 19:48:02.814 P01 DETAIL: backup file /home/postgres/data/base/16391/2701 (16KB, 98.76%) checksum a6c6d51e89b183777e74964b53386c5333db74ea
+2026-12-06 19:48:02.817 P01 DETAIL: backup file /home/postgres/data/base/16391/2702 (16KB, 98.77%) checksum bd2cb2ae3a82ec86bec05be5c4dc42588722bd3f
+2026-12-06 19:48:02.821 P01 DETAIL: backup file /home/postgres/data/base/16391/2753 (16KB, 98.77%) checksum 0e701d533f6a4c62b10fa24ec1679095f3e70e51
+2026-12-06 19:48:02.825 P01 DETAIL: backup file /home/postgres/data/base/16391/2754 (16KB, 98.77%) checksum 05cfcd1875c6f2a7b7c5fecfe62b81a0a7d51746
+2026-12-06 19:48:02.828 P01 DETAIL: backup file /home/postgres/data/base/16391/2755 (16KB, 98.78%) checksum 34da51a6d28d0d662929b2bef8f3df071fcb4e2e
+2026-12-06 19:48:02.832 P01 DETAIL: backup file /home/postgres/data/base/16391/2837 (16KB, 98.78%) checksum d6828f73f55b6e78ac8b7e2de38d85118fa17923
+2026-12-06 19:48:02.836 P01 DETAIL: backup file /home/postgres/data/base/16391/2839 (16KB, 98.78%) checksum 2dfe73ce89d31c900196888240e20945dffdcab1
+2026-12-06 19:48:02.839 P01 DETAIL: backup file /home/postgres/data/base/16391/2841 (16KB, 98.79%) checksum d80941887df5bd1a32dd2bc81e5fa9886038b167
+2026-12-06 19:48:02.843 P01 DETAIL: backup file /home/postgres/data/base/16391/3080 (16KB, 98.79%) checksum bcf865e2ab21e8c7f7c5b253e4733dd0d2a2d950
+2026-12-06 19:48:02.848 P01 DETAIL: backup file /home/postgres/data/base/16391/3081 (16KB, 98.79%) checksum f531c7097bc6d4b0983afb3f852d71a2aae056a2
+2026-12-06 19:48:02.851 P01 DETAIL: backup file /home/postgres/data/base/16391/3395 (16KB, 98.80%) checksum 878636d8d12cf4772fa8eee8e96ac99d1f5c7794
+2026-12-06 19:48:02.855 P01 DETAIL: backup file /home/postgres/data/base/16391/3455 (16KB, 98.80%) checksum 1500f8aeef2c9a68b2006f877f2831c91c0b9e82
+2026-12-06 19:48:02.859 P01 DETAIL: backup file /home/postgres/data/base/16391/3542 (16KB, 98.80%) checksum 1d6d6c675edd97dc60d71244116cf826fea05121
+2026-12-06 19:48:02.863 P01 DETAIL: backup file /home/postgres/data/base/16391/3604 (16KB, 98.81%) checksum 64e0fec5d1035405de63a82f95e289d750dbd724
+2026-12-06 19:48:02.867 P01 DETAIL: backup file /home/postgres/data/base/16391/3605 (16KB, 98.81%) checksum 3863aecec77797f94e88f96671cc651a31c420ba
+2026-12-06 19:48:02.870 P01 DETAIL: backup file /home/postgres/data/base/16391/3606 (16KB, 98.81%) checksum c96fd0e3ee86e35c22386491046678cda98a235a
+2026-12-06 19:48:02.874 P01 DETAIL: backup file /home/postgres/data/base/16391/3607 (16KB, 98.81%) checksum 70312654c5fc9c7dfe98e5d035a5f37ac77ccf68
+2026-12-06 19:48:02.878 P01 DETAIL: backup file /home/postgres/data/base/16391/3608 (16KB, 98.82%) checksum 1535224ab68c8c856d75c78261e93d6bbb934c7b
+2026-12-06 19:48:02.882 P01 DETAIL: backup file /home/postgres/data/base/16391/3712 (16KB, 98.82%) checksum 0e477a53cc405af91d8d6bf60940e0063b780fcf
+2026-12-06 19:48:02.885 P01 DETAIL: backup file /home/postgres/data/base/16391/3766 (16KB, 98.82%) checksum 119c647982bf2a74981f24b6ddd471d3d6356588
+2026-12-06 19:48:02.889 P01 DETAIL: backup file /home/postgres/data/base/16391/3767 (16KB, 98.83%) checksum eb33af8991e17594b3b114137eeb06d3d5962f19
+2026-12-06 19:48:02.892 P01 DETAIL: backup file /home/postgres/data/base/4/2228 (16KB, 98.83%) checksum 24d2bde7d2f1ed3e84b3d2fbf0f60637a9dde457
+2026-12-06 19:48:02.896 P01 DETAIL: backup file /home/postgres/data/base/4/2579 (16KB, 98.83%) checksum d39f9688a01a44e8dd321b4d439947245b10be3c
+2026-12-06 19:48:02.901 P01 DETAIL: backup file /home/postgres/data/base/4/2600 (16KB, 98.84%) checksum 95b8aa39d566f1e4c65160f027478b1c7211d8d7
+2026-12-06 19:48:02.905 P01 DETAIL: backup file /home/postgres/data/base/4/2605 (16KB, 98.84%) checksum de1a112a3c2776ba7b6e8ade56dfcb5cc8f7adbc
+2026-12-06 19:48:02.909 P01 DETAIL: backup file /home/postgres/data/base/4/2607 (16KB, 98.84%) checksum 5cbfeaf207b1f37c0ade95e881dc84c7837821ad
+2026-12-06 19:48:02.913 P01 DETAIL: backup file /home/postgres/data/base/4/2650 (16KB, 98.85%) checksum 4885373f2068359bc355ceed0a93cb06e11fe9f1
+2026-12-06 19:48:02.917 P01 DETAIL: backup file /home/postgres/data/base/4/2651 (16KB, 98.85%) checksum 5864ba918f2bcdd58e1071ee581b87add4d8d6a0
+2026-12-06 19:48:02.921 P01 DETAIL: backup file /home/postgres/data/base/4/2652 (16KB, 98.85%) checksum 0c627ae662dd08f8dc1bd35883f5761c3409c776
+2026-12-06 19:48:02.924 P01 DETAIL: backup file /home/postgres/data/base/4/2660 (16KB, 98.86%) checksum 72f5c1c60edbf73b036aaab560151aae24e52c06
+2026-12-06 19:48:02.928 P01 DETAIL: backup file /home/postgres/data/base/4/2661 (16KB, 98.86%) checksum fcefdd375bdd260f3649a04ffbefdc6a870a0b62
+2026-12-06 19:48:02.933 P01 DETAIL: backup file /home/postgres/data/base/4/2664 (16KB, 98.86%) checksum 8012a804275609bdc8e5266e3cfaf44175c450df
+2026-12-06 19:48:02.938 P01 DETAIL: backup file /home/postgres/data/base/4/2665 (16KB, 98.87%) checksum 1e3f5695f0bd54716172e20f9313759ad933604a
+2026-12-06 19:48:02.941 P01 DETAIL: backup file /home/postgres/data/base/4/2666 (16KB, 98.87%) checksum 6466dc759e5c29d4fbe141f7fb2eb08a1bcda684
+2026-12-06 19:48:02.945 P01 DETAIL: backup file /home/postgres/data/base/4/2667 (16KB, 98.87%) checksum d8e60ccf96fb218929312bd1acd2db5185686108
+2026-12-06 19:48:02.949 P01 DETAIL: backup file /home/postgres/data/base/4/2668 (16KB, 98.88%) checksum 26132e533caa0608b6ececba8c337f4356e9ab7c
+2026-12-06 19:48:02.952 P01 DETAIL: backup file /home/postgres/data/base/4/2669 (16KB, 98.88%) checksum 44a07580ee458b6b6ea6e79f68c38adafb679429
+2026-12-06 19:48:02.956 P01 DETAIL: backup file /home/postgres/data/base/4/2670 (16KB, 98.88%) checksum e57e36f2e1441eb36e79d6b231a6f4241d4f3c11
+2026-12-06 19:48:02.960 P01 DETAIL: backup file /home/postgres/data/base/4/2678 (16KB, 98.89%) checksum e4b4374860cf5bb18c0fc8304d8ab91bb454ee46
+2026-12-06 19:48:02.964 P01 DETAIL: backup file /home/postgres/data/base/4/2679 (16KB, 98.89%) checksum d13de64fcaff5dd667a54d144abd376b33f4f161
+2026-12-06 19:48:02.968 P01 DETAIL: backup file /home/postgres/data/base/4/2681 (16KB, 98.89%) checksum 0d4de6a881a23cdde1d79ce31f7ddae597d75bde
+2026-12-06 19:48:02.972 P01 DETAIL: backup file /home/postgres/data/base/4/2682 (16KB, 98.90%) checksum 8cf8460bc9713f4f769a902816562760808319a5
+2026-12-06 19:48:02.976 P01 DETAIL: backup file /home/postgres/data/base/4/2684 (16KB, 98.90%) checksum 07acb0edf2bf425741e3f6c3262b413537f9e394
+2026-12-06 19:48:02.979 P01 DETAIL: backup file /home/postgres/data/base/4/2685 (16KB, 98.90%) checksum 6e419915c491c7563cb1f72b0927a4cbd4abd92b
+2026-12-06 19:48:02.983 P01 DETAIL: backup file /home/postgres/data/base/4/2686 (16KB, 98.90%) checksum a433eaf9bfcaf69f3eea9037c51131540cea531a
+2026-12-06 19:48:02.987 P01 DETAIL: backup file /home/postgres/data/base/4/2687 (16KB, 98.91%) checksum 22441a58e12964fca37e3aad0c78b2395a72108e
+2026-12-06 19:48:02.991 P01 DETAIL: backup file /home/postgres/data/base/4/2692 (16KB, 98.91%) checksum 79044d2f06833a4f59eae6833fea868c6b4b308f
+2026-12-06 19:48:02.994 P01 DETAIL: backup file /home/postgres/data/base/4/2693 (16KB, 98.91%) checksum b3c89bdf8e8b893e0e55a7b9f24963c13df7f16a
+2026-12-06 19:48:02.998 P01 DETAIL: backup file /home/postgres/data/base/4/2753 (16KB, 98.92%) checksum 28156ea1306e8b7abd78ae968e07ffe1e1b91de1
+2026-12-06 19:48:03.002 P01 DETAIL: backup file /home/postgres/data/base/4/2754 (16KB, 98.92%) checksum 3dfbbddd1d6a59b3b2c092cc4c3b59d4c89c338f
+2026-12-06 19:48:03.006 P01 DETAIL: backup file /home/postgres/data/base/4/2755 (16KB, 98.92%) checksum 5a520e6ea5902581199b16c061e836e84d5286d4
+2026-12-06 19:48:03.010 P01 DETAIL: backup file /home/postgres/data/base/4/2837 (16KB, 98.93%) checksum 2a42981a9f17401383ee8146de4deee5d1553f29
+2026-12-06 19:48:03.013 P01 DETAIL: backup file /home/postgres/data/base/4/2839 (16KB, 98.93%) checksum cef90a6728b135463c09f6e2f74adfbb24823499
+2026-12-06 19:48:03.017 P01 DETAIL: backup file /home/postgres/data/base/4/2841 (16KB, 98.93%) checksum f587293c84cc9fd1be46121b8bdb9b2f4d93f94e
+2026-12-06 19:48:03.021 P01 DETAIL: backup file /home/postgres/data/base/4/3080 (16KB, 98.94%) checksum 044ecc30de8d74597065c74f8f261d3b57b8ced0
+2026-12-06 19:48:03.025 P01 DETAIL: backup file /home/postgres/data/base/4/3081 (16KB, 98.94%) checksum aeef4953bf1b89e4eb43580528df5a00c2c7c678
+2026-12-06 19:48:03.029 P01 DETAIL: backup file /home/postgres/data/base/4/3395 (16KB, 98.94%) checksum 9fdc69cdc4b5ffb23553488a5c89349b48a2a042
+2026-12-06 19:48:03.034 P01 DETAIL: backup file /home/postgres/data/base/4/3455 (16KB, 98.95%) checksum a80f6bf9999554227e07d3ce9825c405f591d844
+2026-12-06 19:48:03.037 P01 DETAIL: backup file /home/postgres/data/base/4/3542 (16KB, 98.95%) checksum cdda26b1bea2b27cf322cae50a66059af1ec5e96
+2026-12-06 19:48:03.041 P01 DETAIL: backup file /home/postgres/data/base/4/3604 (16KB, 98.95%) checksum c27a0317f75c766da8de1e8376d3976140187565
+2026-12-06 19:48:03.045 P01 DETAIL: backup file /home/postgres/data/base/4/3605 (16KB, 98.96%) checksum 8372f12c97af4187b1f722f073c0ffed19528361
+2026-12-06 19:48:03.048 P01 DETAIL: backup file /home/postgres/data/base/4/3606 (16KB, 98.96%) checksum 38217d25b8640c96ec83b474bd94647a8a932d4c
+2026-12-06 19:48:03.052 P01 DETAIL: backup file /home/postgres/data/base/4/3607 (16KB, 98.96%) checksum b8207b4c55189d2e90abc912e361e7230330be22
+2026-12-06 19:48:03.056 P01 DETAIL: backup file /home/postgres/data/base/4/3608 (16KB, 98.97%) checksum 350d83bceddf8d95dfdb5629dd9452a554e2fb71
+2026-12-06 19:48:03.060 P01 DETAIL: backup file /home/postgres/data/base/4/3712 (16KB, 98.97%) checksum 83f8402598074e1bd39fccc92b133f7bac4e97fe
+2026-12-06 19:48:03.063 P01 DETAIL: backup file /home/postgres/data/base/4/3766 (16KB, 98.97%) checksum 688d18e38e733085aee725c41a5cc344ff1fb411
+2026-12-06 19:48:03.067 P01 DETAIL: backup file /home/postgres/data/base/4/3767 (16KB, 98.98%) checksum 04295d32c7171e54868ce05e5fef90fbe3aae460
+2026-12-06 19:48:03.070 P01 DETAIL: backup file /home/postgres/data/base/5/2228 (16KB, 98.98%) checksum 24d2bde7d2f1ed3e84b3d2fbf0f60637a9dde457
+2026-12-06 19:48:03.074 P01 DETAIL: backup file /home/postgres/data/base/5/2579 (16KB, 98.98%) checksum d39f9688a01a44e8dd321b4d439947245b10be3c
+2026-12-06 19:48:03.078 P01 DETAIL: backup file /home/postgres/data/base/5/2600 (16KB, 98.98%) checksum 95b8aa39d566f1e4c65160f027478b1c7211d8d7
+2026-12-06 19:48:03.082 P01 DETAIL: backup file /home/postgres/data/base/5/2605 (16KB, 98.99%) checksum de1a112a3c2776ba7b6e8ade56dfcb5cc8f7adbc
+2026-12-06 19:48:03.085 P01 DETAIL: backup file /home/postgres/data/base/5/2607 (16KB, 98.99%) checksum 5cbfeaf207b1f37c0ade95e881dc84c7837821ad
+2026-12-06 19:48:03.090 P01 DETAIL: backup file /home/postgres/data/base/5/2650 (16KB, 98.99%) checksum 4885373f2068359bc355ceed0a93cb06e11fe9f1
+2026-12-06 19:48:03.095 P01 DETAIL: backup file /home/postgres/data/base/5/2651 (16KB, 99.00%) checksum 5864ba918f2bcdd58e1071ee581b87add4d8d6a0
+2026-12-06 19:48:03.100 P01 DETAIL: backup file /home/postgres/data/base/5/2652 (16KB, 99.00%) checksum 0c627ae662dd08f8dc1bd35883f5761c3409c776
+2026-12-06 19:48:03.104 P01 DETAIL: backup file /home/postgres/data/base/5/2660 (16KB, 99.00%) checksum 72f5c1c60edbf73b036aaab560151aae24e52c06
+2026-12-06 19:48:03.109 P01 DETAIL: backup file /home/postgres/data/base/5/2661 (16KB, 99.01%) checksum fcefdd375bdd260f3649a04ffbefdc6a870a0b62
+2026-12-06 19:48:03.112 P01 DETAIL: backup file /home/postgres/data/base/5/2664 (16KB, 99.01%) checksum 8012a804275609bdc8e5266e3cfaf44175c450df
+2026-12-06 19:48:03.116 P01 DETAIL: backup file /home/postgres/data/base/5/2665 (16KB, 99.01%) checksum 1e3f5695f0bd54716172e20f9313759ad933604a
+2026-12-06 19:48:03.119 P01 DETAIL: backup file /home/postgres/data/base/5/2666 (16KB, 99.02%) checksum 6466dc759e5c29d4fbe141f7fb2eb08a1bcda684
+2026-12-06 19:48:03.123 P01 DETAIL: backup file /home/postgres/data/base/5/2667 (16KB, 99.02%) checksum d8e60ccf96fb218929312bd1acd2db5185686108
+2026-12-06 19:48:03.127 P01 DETAIL: backup file /home/postgres/data/base/5/2668 (16KB, 99.02%) checksum 26132e533caa0608b6ececba8c337f4356e9ab7c
+2026-12-06 19:48:03.131 P01 DETAIL: backup file /home/postgres/data/base/5/2669 (16KB, 99.03%) checksum 44a07580ee458b6b6ea6e79f68c38adafb679429
+2026-12-06 19:48:03.135 P01 DETAIL: backup file /home/postgres/data/base/5/2670 (16KB, 99.03%) checksum e57e36f2e1441eb36e79d6b231a6f4241d4f3c11
+2026-12-06 19:48:03.139 P01 DETAIL: backup file /home/postgres/data/base/5/2678 (16KB, 99.03%) checksum e4b4374860cf5bb18c0fc8304d8ab91bb454ee46
+2026-12-06 19:48:03.142 P01 DETAIL: backup file /home/postgres/data/base/5/2679 (16KB, 99.04%) checksum d13de64fcaff5dd667a54d144abd376b33f4f161
+2026-12-06 19:48:03.146 P01 DETAIL: backup file /home/postgres/data/base/5/2681 (16KB, 99.04%) checksum 0d4de6a881a23cdde1d79ce31f7ddae597d75bde
+2026-12-06 19:48:03.149 P01 DETAIL: backup file /home/postgres/data/base/5/2682 (16KB, 99.04%) checksum 8cf8460bc9713f4f769a902816562760808319a5
+2026-12-06 19:48:03.154 P01 DETAIL: backup file /home/postgres/data/base/5/2684 (16KB, 99.05%) checksum 07acb0edf2bf425741e3f6c3262b413537f9e394
+2026-12-06 19:48:03.158 P01 DETAIL: backup file /home/postgres/data/base/5/2685 (16KB, 99.05%) checksum 6e419915c491c7563cb1f72b0927a4cbd4abd92b
+2026-12-06 19:48:03.161 P01 DETAIL: backup file /home/postgres/data/base/5/2686 (16KB, 99.05%) checksum a433eaf9bfcaf69f3eea9037c51131540cea531a
+2026-12-06 19:48:03.165 P01 DETAIL: backup file /home/postgres/data/base/5/2687 (16KB, 99.06%) checksum 22441a58e12964fca37e3aad0c78b2395a72108e
+2026-12-06 19:48:03.169 P01 DETAIL: backup file /home/postgres/data/base/5/2692 (16KB, 99.06%) checksum 79044d2f06833a4f59eae6833fea868c6b4b308f
+2026-12-06 19:48:03.173 P01 DETAIL: backup file /home/postgres/data/base/5/2693 (16KB, 99.06%) checksum b3c89bdf8e8b893e0e55a7b9f24963c13df7f16a
+2026-12-06 19:48:03.178 P01 DETAIL: backup file /home/postgres/data/base/5/2753 (16KB, 99.07%) checksum 28156ea1306e8b7abd78ae968e07ffe1e1b91de1
+2026-12-06 19:48:03.181 P01 DETAIL: backup file /home/postgres/data/base/5/2754 (16KB, 99.07%) checksum 3dfbbddd1d6a59b3b2c092cc4c3b59d4c89c338f
+2026-12-06 19:48:03.193 P01 DETAIL: backup file /home/postgres/data/base/5/2755 (16KB, 99.07%) checksum 5a520e6ea5902581199b16c061e836e84d5286d4
+2026-12-06 19:48:03.197 P01 DETAIL: backup file /home/postgres/data/base/5/2837 (16KB, 99.07%) checksum 2a42981a9f17401383ee8146de4deee5d1553f29
+2026-12-06 19:48:03.201 P01 DETAIL: backup file /home/postgres/data/base/5/2839 (16KB, 99.08%) checksum cef90a6728b135463c09f6e2f74adfbb24823499
+2026-12-06 19:48:03.205 P01 DETAIL: backup file /home/postgres/data/base/5/2841 (16KB, 99.08%) checksum f587293c84cc9fd1be46121b8bdb9b2f4d93f94e
+2026-12-06 19:48:03.209 P01 DETAIL: backup file /home/postgres/data/base/5/3080 (16KB, 99.08%) checksum 044ecc30de8d74597065c74f8f261d3b57b8ced0
+2026-12-06 19:48:03.213 P01 DETAIL: backup file /home/postgres/data/base/5/3081 (16KB, 99.09%) checksum aeef4953bf1b89e4eb43580528df5a00c2c7c678
+2026-12-06 19:48:03.217 P01 DETAIL: backup file /home/postgres/data/base/5/3395 (16KB, 99.09%) checksum 9fdc69cdc4b5ffb23553488a5c89349b48a2a042
+2026-12-06 19:48:03.221 P01 DETAIL: backup file /home/postgres/data/base/5/3455 (16KB, 99.09%) checksum a80f6bf9999554227e07d3ce9825c405f591d844
+2026-12-06 19:48:03.224 P01 DETAIL: backup file /home/postgres/data/base/5/3542 (16KB, 99.10%) checksum cdda26b1bea2b27cf322cae50a66059af1ec5e96
+2026-12-06 19:48:03.228 P01 DETAIL: backup file /home/postgres/data/base/5/3604 (16KB, 99.10%) checksum c27a0317f75c766da8de1e8376d3976140187565
+2026-12-06 19:48:03.232 P01 DETAIL: backup file /home/postgres/data/base/5/3605 (16KB, 99.10%) checksum 8372f12c97af4187b1f722f073c0ffed19528361
+2026-12-06 19:48:03.236 P01 DETAIL: backup file /home/postgres/data/base/5/3606 (16KB, 99.11%) checksum 38217d25b8640c96ec83b474bd94647a8a932d4c
+2026-12-06 19:48:03.239 P01 DETAIL: backup file /home/postgres/data/base/5/3607 (16KB, 99.11%) checksum b8207b4c55189d2e90abc912e361e7230330be22
+2026-12-06 19:48:03.243 P01 DETAIL: backup file /home/postgres/data/base/5/3608 (16KB, 99.11%) checksum 350d83bceddf8d95dfdb5629dd9452a554e2fb71
+2026-12-06 19:48:03.248 P01 DETAIL: backup file /home/postgres/data/base/5/3712 (16KB, 99.12%) checksum 83f8402598074e1bd39fccc92b133f7bac4e97fe
+2026-12-06 19:48:03.251 P01 DETAIL: backup file /home/postgres/data/base/5/3766 (16KB, 99.12%) checksum 688d18e38e733085aee725c41a5cc344ff1fb411
+2026-12-06 19:48:03.255 P01 DETAIL: backup file /home/postgres/data/base/5/3767 (16KB, 99.12%) checksum 04295d32c7171e54868ce05e5fef90fbe3aae460
+2026-12-06 19:48:03.259 P01 DETAIL: backup file /home/postgres/data/global/1232 (16KB, 99.13%) checksum 6f818dd448ff3be40fb51afbca094ab7b1e2cf9b
+2026-12-06 19:48:03.263 P01 DETAIL: backup file /home/postgres/data/global/1233 (16KB, 99.13%) checksum 3f8c81c8d1d916fbc26bcb026040eb7cc019342f
+2026-12-06 19:48:03.266 P01 DETAIL: backup file /home/postgres/data/global/2397 (16KB, 99.13%) checksum 3c9a6cf433456378f5568766fe49535faa56bff7
+2026-12-06 19:48:03.270 P01 DETAIL: backup file /home/postgres/data/global/2671 (16KB, 99.14%) checksum 641af2b63a9ceec76f4a696f0e5eba640fb10d4f
+2026-12-06 19:48:03.273 P01 DETAIL: backup file /home/postgres/data/global/2672 (16KB, 99.14%) checksum 96ea493c3664319c2cb4b22bc19726544a5d4e61
+2026-12-06 19:48:03.277 P01 DETAIL: backup file /home/postgres/data/global/2676 (16KB, 99.14%) checksum cb99b1bce1717e898ca5a03a7928130070728f9e
+2026-12-06 19:48:03.281 P01 DETAIL: backup file /home/postgres/data/global/2677 (16KB, 99.15%) checksum 40de7c535714fcc4913c9e9941dfab055d235e86
+2026-12-06 19:48:03.284 P01 DETAIL: backup file /home/postgres/data/global/2694 (16KB, 99.15%) checksum 087b462c92ce13224af57284fed9b21b5f70ad53
+2026-12-06 19:48:03.288 P01 DETAIL: backup file /home/postgres/data/global/2695 (16KB, 99.15%) checksum 5500dcec97fad13fada0005a60a9fe148438a26f
+2026-12-06 19:48:03.291 P01 DETAIL: backup file /home/postgres/data/global/2697 (16KB, 99.15%) checksum 5c6d4833990742ad958ce86157370a9e5f43f237
+2026-12-06 19:48:03.295 P01 DETAIL: backup file /home/postgres/data/global/2698 (16KB, 99.16%) checksum a781148e3a4d6582af6154149aefb98ba339e293
+2026-12-06 19:48:03.298 P01 DETAIL: backup file /home/postgres/data/global/6302 (16KB, 99.16%) checksum 283b5edcfd6d96947012b9e4e2107739cd73c496
+2026-12-06 19:48:03.302 P01 DETAIL: backup file /home/postgres/data/global/6303 (16KB, 99.16%) checksum e195e5e58c7fa39b3466c2e2848bea6a20b3d3ea
+2026-12-06 19:48:03.307 P01 DETAIL: backup file /home/postgres/data/base/1/112 (8KB, 99.17%) checksum 2cbd5cf8fb22ef627eb539776c5ec7457bdb2890
+2026-12-06 19:48:03.310 P01 DETAIL: backup file /home/postgres/data/base/1/113 (8KB, 99.17%) checksum 1cd643347b87a472ff001ae124e4b532ce998d2f
+2026-12-06 19:48:03.314 P01 DETAIL: backup file /home/postgres/data/base/1/1247_vm (8KB, 99.17%) checksum 77c77053b33834e55774248d61c7ae61fe137045
+2026-12-06 19:48:03.317 P01 DETAIL: backup file /home/postgres/data/base/1/1249_vm (8KB, 99.17%) checksum 16f9124cf8621604781aa7e3b1a01a5aeca31dc1
+2026-12-06 19:48:03.320 P01 DETAIL: backup file /home/postgres/data/base/1/1255_vm (8KB, 99.17%) checksum e2e471f9e9bda0490ea631d6088ebf48888612fd
+2026-12-06 19:48:03.324 P01 DETAIL: backup file /home/postgres/data/base/1/1259_vm (8KB, 99.17%) checksum 856301bce31aedd3719def0c08d302cd6b86afdf
+2026-12-06 19:48:03.327 P01 DETAIL: backup file /home/postgres/data/base/1/13466_vm (8KB, 99.18%) checksum 16392a8e19fd5833d574e78a92adce3a7806c84d
+2026-12-06 19:48:03.331 P01 DETAIL: backup file /home/postgres/data/base/1/13470 (8KB, 99.18%) checksum 1bf24bc302836eebe18700e5986e7c8368c134f4
+2026-12-06 19:48:03.335 P01 DETAIL: backup file /home/postgres/data/base/1/13471 (8KB, 99.18%) checksum 71aa6b04a7ed3143ae46e1767e3f1bda205f6bc3
+2026-12-06 19:48:03.338 P01 DETAIL: backup file /home/postgres/data/base/1/13471_vm (8KB, 99.18%) checksum 14f8f0950735740a5cfa1ad2d429982e032e51d8
+2026-12-06 19:48:03.342 P01 DETAIL: backup file /home/postgres/data/base/1/13475 (8KB, 99.18%) checksum d944da83c0a0e5fdae8cbed3f6dd44f44f48820d
+2026-12-06 19:48:03.345 P01 DETAIL: backup file /home/postgres/data/base/1/13476 (8KB, 99.18%) checksum dbfaaad9969b8feda68ef0fd2352ad94c72e852a
+2026-12-06 19:48:03.349 P01 DETAIL: backup file /home/postgres/data/base/1/13476_vm (8KB, 99.19%) checksum eb2a6182ef421ffad847876af166ba402a178835
+2026-12-06 19:48:03.353 P01 DETAIL: backup file /home/postgres/data/base/1/13480 (8KB, 99.19%) checksum ee9da818bf66715d9e286a4f3b5bd08040ad8fe3
+2026-12-06 19:48:03.356 P01 DETAIL: backup file /home/postgres/data/base/1/13481 (8KB, 99.19%) checksum 02e12b1c9138313deb00c0ac7d424e14dce9e387
+2026-12-06 19:48:03.360 P01 DETAIL: backup file /home/postgres/data/base/1/13481_vm (8KB, 99.19%) checksum 71612a98a1c1358c219640ad4762a4fa9ffb8a45
+2026-12-06 19:48:03.363 P01 DETAIL: backup file /home/postgres/data/base/1/13485 (8KB, 99.19%) checksum c371175c1a7378e8647e1b87fb0180f3584252bc
+2026-12-06 19:48:03.367 P01 DETAIL: backup file /home/postgres/data/base/1/174 (8KB, 99.19%) checksum db852111f393d18bb2f48bd1122aa63e9b5f68c1
+2026-12-06 19:48:03.372 P01 DETAIL: backup file /home/postgres/data/base/1/175 (8KB, 99.19%) checksum ff238621245de4bb91c038e697042dbc15628a8d
+2026-12-06 19:48:03.375 P01 DETAIL: backup file /home/postgres/data/base/1/2187 (8KB, 99.20%) checksum 375401ac46cd4b7b035c7e75d3794ed16064f19d
+2026-12-06 19:48:03.379 P01 DETAIL: backup file /home/postgres/data/base/1/2337 (8KB, 99.20%) checksum 9bc394eb189e57453ce980d7a95b2fbe951d9bce
+2026-12-06 19:48:03.382 P01 DETAIL: backup file /home/postgres/data/base/1/2600_vm (8KB, 99.20%) checksum db74cfb24dacc8540f52342ea11abc9a4f244a29
+2026-12-06 19:48:03.385 P01 DETAIL: backup file /home/postgres/data/base/1/2601 (8KB, 99.20%) checksum ad1e74882d22ed9db038995d0e09011b4bd94512
+2026-12-06 19:48:03.389 P01 DETAIL: backup file /home/postgres/data/base/1/2601_vm (8KB, 99.20%) checksum 34da693895e2da8bf5668af2a882621aaaa2aada
+2026-12-06 19:48:03.392 P01 DETAIL: backup file /home/postgres/data/base/1/2602_vm (8KB, 99.20%) checksum 0ffa0f753fd53441c0e2e4fd1deaed6a83a8062b
+2026-12-06 19:48:03.395 P01 DETAIL: backup file /home/postgres/data/base/1/2603_vm (8KB, 99.21%) checksum f109aa71250660e3c7b68899d22867f8195300cb
+2026-12-06 19:48:03.399 P01 DETAIL: backup file /home/postgres/data/base/1/2605_vm (8KB, 99.21%) checksum af3de7d8e4850a2f554b8e00e8b7ace5ad201f0d
+2026-12-06 19:48:03.403 P01 DETAIL: backup file /home/postgres/data/base/1/2606_vm (8KB, 99.21%) checksum ab64a963a8e0141ab247e3b978ff4ff189178f21
+2026-12-06 19:48:03.408 P01 DETAIL: backup file /home/postgres/data/base/1/2607_vm (8KB, 99.21%) checksum 20064cc972209a7b9109a170f2b4ed560866e5cd
+2026-12-06 19:48:03.412 P01 DETAIL: backup file /home/postgres/data/base/1/2608_vm (8KB, 99.21%) checksum 011faa78a027d1b757db10d67a39631c3c1d67c4
+2026-12-06 19:48:03.417 P01 DETAIL: backup file /home/postgres/data/base/1/2609_vm (8KB, 99.21%) checksum d2b9511ad50e94f1084cea0e9ad04403c9aa0170
+2026-12-06 19:48:03.421 P01 DETAIL: backup file /home/postgres/data/base/1/2610_vm (8KB, 99.22%) checksum 678eef56d6af950dc5c7a9c88feda9570eb73b20
+2026-12-06 19:48:03.425 P01 DETAIL: backup file /home/postgres/data/base/1/2612 (8KB, 99.22%) checksum 94e78dd40e68374ec8671d7f2dcfa072ffa2a49d
+2026-12-06 19:48:03.428 P01 DETAIL: backup file /home/postgres/data/base/1/2612_vm (8KB, 99.22%) checksum 467166a587af61849e30a192c88aec22ac3fe9a1
+2026-12-06 19:48:03.433 P01 DETAIL: backup file /home/postgres/data/base/1/2615 (8KB, 99.22%) checksum adad44d1feeb4ad31e9151c148ebdb27414d43e9
+2026-12-06 19:48:03.436 P01 DETAIL: backup file /home/postgres/data/base/1/2615_vm (8KB, 99.22%) checksum 4a765e11c678c7442d4bb15189547553b3925f44
+2026-12-06 19:48:03.440 P01 DETAIL: backup file /home/postgres/data/base/1/2616_vm (8KB, 99.22%) checksum 991cf5f3bbb3de98acbf0be550ad736fc137e3b2
+2026-12-06 19:48:03.443 P01 DETAIL: backup file /home/postgres/data/base/1/2617_vm (8KB, 99.23%) checksum 6a3c432872ebb391daee0b47911b1a6e2647ce4c
+2026-12-06 19:48:03.447 P01 DETAIL: backup file /home/postgres/data/base/1/2618_vm (8KB, 99.23%) checksum 697b6ad4b233a397721324f6d7a6916b957e6711
+2026-12-06 19:48:03.451 P01 DETAIL: backup file /home/postgres/data/base/1/2619_vm (8KB, 99.23%) checksum 6d2424385f119c07e16eb18735c9851580119b13
+2026-12-06 19:48:03.454 P01 DETAIL: backup file /home/postgres/data/base/1/2656 (8KB, 99.23%) checksum 806c573de8435b6f146ffb3934c9634f422ff636
+2026-12-06 19:48:03.458 P01 DETAIL: backup file /home/postgres/data/base/1/2657 (8KB, 99.23%) checksum fa9dca798e1cc3fb5ba515b2212e7e319350eea6
+2026-12-06 19:48:03.462 P01 DETAIL: backup file /home/postgres/data/base/1/2680 (8KB, 99.23%) checksum cf64de894fbef7d3b552d1c89fb1604f84d30ea4
+2026-12-06 19:48:03.466 P01 DETAIL: backup file /home/postgres/data/base/1/2683 (8KB, 99.24%) checksum 6844839f223b915be424c2fd8e95cb60d4617e1e
+2026-12-06 19:48:03.469 P01 DETAIL: backup file /home/postgres/data/base/1/2699 (8KB, 99.24%) checksum dbf647cec6355db13ceae11183fe37945974b2c1
+2026-12-06 19:48:03.473 P01 DETAIL: backup file /home/postgres/data/base/1/2701 (8KB, 99.24%) checksum f755a94595197df81d6a5adad4efab9a509511bc
+2026-12-06 19:48:03.476 P01 DETAIL: backup file /home/postgres/data/base/1/2702 (8KB, 99.24%) checksum abaa127180e386b5a9f6e0e663924eefea6239d6
+2026-12-06 19:48:03.480 P01 DETAIL: backup file /home/postgres/data/base/1/2753_vm (8KB, 99.24%) checksum 9b627df2c48462580db4a7fa225a1d607f43884d
+2026-12-06 19:48:03.484 P01 DETAIL: backup file /home/postgres/data/base/1/2831 (8KB, 99.24%) checksum f5f4e9c0dc823e2a3b9d2f5f7940da857ba29b78
+2026-12-06 19:48:03.488 P01 DETAIL: backup file /home/postgres/data/base/1/2833 (8KB, 99.24%) checksum b2daec62430ef88e56d332fa4f8f918f0aec814a
+2026-12-06 19:48:03.491 P01 DETAIL: backup file /home/postgres/data/base/1/2835 (8KB, 99.25%) checksum af09587da9ff898689d55db2eba56814a9195172
+2026-12-06 19:48:03.495 P01 DETAIL: backup file /home/postgres/data/base/1/2836 (8KB, 99.25%) checksum dc2340140eca0405fb2fb853ff4635dbecd831e3
+2026-12-06 19:48:03.498 P01 DETAIL: backup file /home/postgres/data/base/1/2836_vm (8KB, 99.25%) checksum 98649ae24ad2983a8499debe476d33a356456aa8
+2026-12-06 19:48:03.502 P01 DETAIL: backup file /home/postgres/data/base/1/2838_vm (8KB, 99.25%) checksum 7b54aced65f7040c0127197cb0a9af847e2118b2
+2026-12-06 19:48:03.506 P01 DETAIL: backup file /home/postgres/data/base/1/2840_vm (8KB, 99.25%) checksum 4d903bee588f48b641750badb7ea794bc99bd01e
+2026-12-06 19:48:03.510 P01 DETAIL: backup file /home/postgres/data/base/1/2996 (8KB, 99.25%) checksum aa5581e8e51a09764ce80895e980e0a58edc7973
+2026-12-06 19:48:03.513 P01 DETAIL: backup file /home/postgres/data/base/1/3079 (8KB, 99.26%) checksum 1cd9a052d0dbb23482f4eb2a1fae9407736b5d18
+2026-12-06 19:48:03.517 P01 DETAIL: backup file /home/postgres/data/base/1/3079_vm (8KB, 99.26%) checksum 8a98a645d735b8cb96a292629281752aad90f620
+2026-12-06 19:48:03.520 P01 DETAIL: backup file /home/postgres/data/base/1/3119 (8KB, 99.26%) checksum a94ea56cacdc266f85c2878596b7f8cfd0e605ac
+2026-12-06 19:48:03.524 P01 DETAIL: backup file /home/postgres/data/base/1/3257 (8KB, 99.26%) checksum 474ebc18e592918e9d6d811c38dd47790335dd2a
+2026-12-06 19:48:03.528 P01 DETAIL: backup file /home/postgres/data/base/1/3258 (8KB, 99.26%) checksum 27584ade854ca98f1d253ce26231a92588aacea1
+2026-12-06 19:48:03.531 P01 DETAIL: backup file /home/postgres/data/base/1/3351 (8KB, 99.26%) checksum d103621802592e04f102716371ded133f5d02c6c
+2026-12-06 19:48:03.535 P01 DETAIL: backup file /home/postgres/data/base/1/3379 (8KB, 99.27%) checksum bb6dba4125ccf8f5068fefa383d4aa30b33b4cc6
+2026-12-06 19:48:03.539 P01 DETAIL: backup file /home/postgres/data/base/1/3380 (8KB, 99.27%) checksum 4792c9fb34159373aaac8d96c6343dfd4a52550a
+2026-12-06 19:48:03.542 P01 DETAIL: backup file /home/postgres/data/base/1/3394_vm (8KB, 99.27%) checksum b72d2626d9072c68d30ed1afe6f463fb9582e5e4
+2026-12-06 19:48:03.545 P01 DETAIL: backup file /home/postgres/data/base/1/3431 (8KB, 99.27%) checksum 91e3c33cc442cc56d08fb13370b33b85305bdc0a
+2026-12-06 19:48:03.549 P01 DETAIL: backup file /home/postgres/data/base/1/3433 (8KB, 99.27%) checksum c80e2a5d94bdbc69f0408a4df9eb573f7e44d2a8
+2026-12-06 19:48:03.552 P01 DETAIL: backup file /home/postgres/data/base/1/3440 (8KB, 99.27%) checksum 512085b7c2e9d97ae38301e081fa0571022c808e
+2026-12-06 19:48:03.556 P01 DETAIL: backup file /home/postgres/data/base/1/3456_vm (8KB, 99.28%) checksum dccc2aeac3d5f7fc3af0b63ab3753a035fc21780
+2026-12-06 19:48:03.559 P01 DETAIL: backup file /home/postgres/data/base/1/3467 (8KB, 99.28%) checksum 0648cca6e40227857785831ecb8777d07d971325
+2026-12-06 19:48:03.563 P01 DETAIL: backup file /home/postgres/data/base/1/3468 (8KB, 99.28%) checksum 45e8e863afdd13bd80ba173861524d758f16516b
+2026-12-06 19:48:03.567 P01 DETAIL: backup file /home/postgres/data/base/1/3502 (8KB, 99.28%) checksum b6d691cd572f3f2bb1800802c7847b4b06f6c140
+2026-12-06 19:48:03.570 P01 DETAIL: backup file /home/postgres/data/base/1/3503 (8KB, 99.28%) checksum 5e92c1a53cfad6c0a169ce290370bd99ea2c42de
+2026-12-06 19:48:03.574 P01 DETAIL: backup file /home/postgres/data/base/1/3534 (8KB, 99.28%) checksum 662691f9c53f553fd14762399a2719c9524d41b5
+2026-12-06 19:48:03.577 P01 DETAIL: backup file /home/postgres/data/base/1/3541 (8KB, 99.28%) checksum fb966c1efccbab572c69452474cdf60bd5637cb1
+2026-12-06 19:48:03.581 P01 DETAIL: backup file /home/postgres/data/base/1/3541_vm (8KB, 99.29%) checksum 79386d7e387a591364a41c7b938aeba8a3d282e3
+2026-12-06 19:48:03.584 P01 DETAIL: backup file /home/postgres/data/base/1/3574 (8KB, 99.29%) checksum f0716df7c6e493738cc74c9dbae3b5e7c78169ac
+2026-12-06 19:48:03.588 P01 DETAIL: backup file /home/postgres/data/base/1/3575 (8KB, 99.29%) checksum 9b53127b31b8f35da2c77e9e86ab7b26f9a82c6e
+2026-12-06 19:48:03.591 P01 DETAIL: backup file /home/postgres/data/base/1/3597 (8KB, 99.29%) checksum f3c0ce1d1eb37c68cfe15e56c085b9cd5f73af8f
+2026-12-06 19:48:03.594 P01 DETAIL: backup file /home/postgres/data/base/1/3599 (8KB, 99.29%) checksum 44aab2f4c5bef5ab8070890314dec86c4a8bca18
+2026-12-06 19:48:03.598 P01 DETAIL: backup file /home/postgres/data/base/1/3600 (8KB, 99.29%) checksum 3dec4c0564a32e2d838b8db6dcce27af7d5e1ee3
+2026-12-06 19:48:03.601 P01 DETAIL: backup file /home/postgres/data/base/1/3600_vm (8KB, 99.30%) checksum 88f1faaabf1a07dcce59349f742b8c851861be2a
+2026-12-06 19:48:03.605 P01 DETAIL: backup file /home/postgres/data/base/1/3601 (8KB, 99.30%) checksum f293afb382ab8c14efe136a759e2481d7eb9186e
+2026-12-06 19:48:03.608 P01 DETAIL: backup file /home/postgres/data/base/1/3601_vm (8KB, 99.30%) checksum 06e34dd5af7227d241b6be53a9cdbfb98a9602c2
+2026-12-06 19:48:03.612 P01 DETAIL: backup file /home/postgres/data/base/1/3602 (8KB, 99.30%) checksum 73a88c689083cf2213f68079ba181cf95a43071f
+2026-12-06 19:48:03.615 P01 DETAIL: backup file /home/postgres/data/base/1/3602_vm (8KB, 99.30%) checksum 39f1bc34660aa95a082b3e8b9cdd6a3a70be6f2f
+2026-12-06 19:48:03.620 P01 DETAIL: backup file /home/postgres/data/base/1/3603_vm (8KB, 99.30%) checksum 82e07ee1ef24fe57e56a5dcf3d3a174631281387
+2026-12-06 19:48:03.623 P01 DETAIL: backup file /home/postgres/data/base/1/3764 (8KB, 99.31%) checksum 28489e315cc6420c457d5a2450c9e9a7e8b65ec7
+2026-12-06 19:48:03.627 P01 DETAIL: backup file /home/postgres/data/base/1/3764_vm (8KB, 99.31%) checksum 4523bcf35b2e741d3f4c268877ea4362984f6c23
+2026-12-06 19:48:03.630 P01 DETAIL: backup file /home/postgres/data/base/1/3997 (8KB, 99.31%) checksum 642214921f5c101be3ec7275062af0e40e0368f6
+2026-12-06 19:48:03.634 P01 DETAIL: backup file /home/postgres/data/base/1/4144 (8KB, 99.31%) checksum 4edb994b7de1abb0a2d51e8e2871147844cac7d7
+2026-12-06 19:48:03.638 P01 DETAIL: backup file /home/postgres/data/base/1/4146 (8KB, 99.31%) checksum 8991a24fde4ac7a6ced9b900a75148f9117adbea
+2026-12-06 19:48:03.641 P01 DETAIL: backup file /home/postgres/data/base/1/4148 (8KB, 99.31%) checksum a8472007471bce1e4d604b3953bf62df3dcdc776
+2026-12-06 19:48:03.645 P01 DETAIL: backup file /home/postgres/data/base/1/4150 (8KB, 99.32%) checksum caa1a00012beb8e5a52e5bf4aff2e9fc136c14d2
+2026-12-06 19:48:03.648 P01 DETAIL: backup file /home/postgres/data/base/1/4152 (8KB, 99.32%) checksum ac62b41d98d88b1710a5a66d06ee523ac3c4f25a
+2026-12-06 19:48:03.652 P01 DETAIL: backup file /home/postgres/data/base/1/4154 (8KB, 99.32%) checksum c5b00762f6f3e60e79dc1ef181ff3647030d409a
+2026-12-06 19:48:03.655 P01 DETAIL: backup file /home/postgres/data/base/1/4156 (8KB, 99.32%) checksum 6fa5d782350da2b92374cfa3657fb599db01b004
+2026-12-06 19:48:03.659 P01 DETAIL: backup file /home/postgres/data/base/1/4158 (8KB, 99.32%) checksum 25cf7c60ee063df726e7ebcc09e7185df923c8ca
+2026-12-06 19:48:03.663 P01 DETAIL: backup file /home/postgres/data/base/1/4160 (8KB, 99.32%) checksum 8532f4806bcb3d1c0d703c449c7b54e56a333fbd
+2026-12-06 19:48:03.666 P01 DETAIL: backup file /home/postgres/data/base/1/4164 (8KB, 99.32%) checksum 44b1841bd063e2e6d89b970752b854220f26a8ce
+2026-12-06 19:48:03.670 P01 DETAIL: backup file /home/postgres/data/base/1/4166 (8KB, 99.33%) checksum 9db3309cd2b58daa0fc0da8f2adcf493172d197f
+2026-12-06 19:48:03.674 P01 DETAIL: backup file /home/postgres/data/base/1/4168 (8KB, 99.33%) checksum 2e6d44ca3c9dd91befecc2f63e19ceee7bfe8773
+2026-12-06 19:48:03.678 P01 DETAIL: backup file /home/postgres/data/base/1/4170 (8KB, 99.33%) checksum fe0529413b2a5e8212c0004730e3ba7a8342a2d1
+2026-12-06 19:48:03.682 P01 DETAIL: backup file /home/postgres/data/base/1/4172 (8KB, 99.33%) checksum a017e5043d567b7546cfa3749c28e81fcd03b3f9
+2026-12-06 19:48:03.685 P01 DETAIL: backup file /home/postgres/data/base/1/4174 (8KB, 99.33%) checksum aed0d3ab1060a2d742ddb390529b1cfa7a85e3c1
+2026-12-06 19:48:03.689 P01 DETAIL: backup file /home/postgres/data/base/1/5002 (8KB, 99.33%) checksum 352a0a5027c122978a09c17ee84a89630adc7a59
+2026-12-06 19:48:03.693 P01 DETAIL: backup file /home/postgres/data/base/1/548 (8KB, 99.34%) checksum 3172aa7cf0545bd03f10147264d22193e7c435bb
+2026-12-06 19:48:03.697 P01 DETAIL: backup file /home/postgres/data/base/1/549 (8KB, 99.34%) checksum d088f7c671a94155a2be276e5386c529b53bd434
+2026-12-06 19:48:03.700 P01 DETAIL: backup file /home/postgres/data/base/1/6110 (8KB, 99.34%) checksum 072b289b74c095dd9b5545467f6826e73ce58ba3
+2026-12-06 19:48:03.705 P01 DETAIL: backup file /home/postgres/data/base/1/6111 (8KB, 99.34%) checksum 8b95a1529616a538b8a2820ec8f2c54d2fe3ae9d
+2026-12-06 19:48:03.710 P01 DETAIL: backup file /home/postgres/data/base/1/6112 (8KB, 99.34%) checksum c0e21051611315e334bd44b595865930005de8b6
+2026-12-06 19:48:03.714 P01 DETAIL: backup file /home/postgres/data/base/1/6113 (8KB, 99.34%) checksum 3cae2d582d12f92ea8e6e83d0242fe61a30d54ba
+2026-12-06 19:48:03.718 P01 DETAIL: backup file /home/postgres/data/base/1/6116 (8KB, 99.35%) checksum 30cc1d5bb98ee699a35fd66e19a6b338a60d4359
+2026-12-06 19:48:03.723 P01 DETAIL: backup file /home/postgres/data/base/1/6117 (8KB, 99.35%) checksum 8d35ff1d1e0d927452e465970f10538004eecbac
+2026-12-06 19:48:03.726 P01 DETAIL: backup file /home/postgres/data/base/1/6176 (8KB, 99.35%) checksum 257bf30f39f498edfded12597f382baddd834cc0
+2026-12-06 19:48:03.730 P01 DETAIL: backup file /home/postgres/data/base/1/6229 (8KB, 99.35%) checksum 2005234afa91122a55f48820087cc30f6718ff40
+2026-12-06 19:48:03.734 P01 DETAIL: backup file /home/postgres/data/base/1/6238 (8KB, 99.35%) checksum 1d4155d43adf6440852dfbdc4e3110923ff51b15
+2026-12-06 19:48:03.737 P01 DETAIL: backup file /home/postgres/data/base/1/6239 (8KB, 99.35%) checksum cf98743febad323ee9eb358251fbde85853b73c3
+2026-12-06 19:48:03.742 P01 DETAIL: backup file /home/postgres/data/base/1/827 (8KB, 99.36%) checksum 762b2cc0901b8bc3641c9658533dd9bf5ad9741c
+2026-12-06 19:48:03.745 P01 DETAIL: backup file /home/postgres/data/base/1/828 (8KB, 99.36%) checksum ca3e41f9deaab54a0ba8695ea5f83afb24e50190
+2026-12-06 19:48:03.749 P01 DETAIL: backup file /home/postgres/data/base/16391/112 (8KB, 99.36%) checksum c884c0b4be0c110de962e0549401e5ecdbeb9178
+2026-12-06 19:48:03.753 P01 DETAIL: backup file /home/postgres/data/base/16391/113 (8KB, 99.36%) checksum 9f2c17eafbf1a374378d8925484edefd297142fd
+2026-12-06 19:48:03.756 P01 DETAIL: backup file /home/postgres/data/base/16391/1247_vm (8KB, 99.36%) checksum 92d7e3f829db1f20db2749495b8e2fe183870bd7
+2026-12-06 19:48:03.760 P01 DETAIL: backup file /home/postgres/data/base/16391/1249_vm (8KB, 99.36%) checksum 7e30e8f601df11f7927b5e319fde0e0616c289ac
+2026-12-06 19:48:03.763 P01 DETAIL: backup file /home/postgres/data/base/16391/1255_vm (8KB, 99.36%) checksum 3be74cd5f7b25bcda64666b216af7df07373d8d2
+2026-12-06 19:48:03.767 P01 DETAIL: backup file /home/postgres/data/base/16391/1259_vm (8KB, 99.37%) checksum 41fc8e9d33df07dab15e66e4cbc69ca20ae9086a
+2026-12-06 19:48:03.770 P01 DETAIL: backup file /home/postgres/data/base/16391/13466_vm (8KB, 99.37%) checksum 353433999e9de473ce49f414cc74f1f0447e6555
+2026-12-06 19:48:03.774 P01 DETAIL: backup file /home/postgres/data/base/16391/13470 (8KB, 99.37%) checksum ef76f3697a0f64adeb13880a7b051b2403f70ee8
+2026-12-06 19:48:03.778 P01 DETAIL: backup file /home/postgres/data/base/16391/13471 (8KB, 99.37%) checksum a083d72216682e117442eec1cfa038323dded512
+2026-12-06 19:48:03.781 P01 DETAIL: backup file /home/postgres/data/base/16391/13471_vm (8KB, 99.37%) checksum 24211853208069471a93cfb9a49c1efeac935985
+2026-12-06 19:48:03.785 P01 DETAIL: backup file /home/postgres/data/base/16391/13475 (8KB, 99.37%) checksum 43c8ceb57e84456d9567b591ed9fce76e54129d8
+2026-12-06 19:48:03.789 P01 DETAIL: backup file /home/postgres/data/base/16391/13476 (8KB, 99.38%) checksum c3488450887371d1e3742069be1e5867a611ec04
+2026-12-06 19:48:03.793 P01 DETAIL: backup file /home/postgres/data/base/16391/13476_vm (8KB, 99.38%) checksum 53900c019e0bb98d93856c72193f75e89f227891
+2026-12-06 19:48:03.796 P01 DETAIL: backup file /home/postgres/data/base/16391/13480 (8KB, 99.38%) checksum 1a732d13b58301ce5741c3d632764e66ebc3cdef
+2026-12-06 19:48:03.801 P01 DETAIL: backup file /home/postgres/data/base/16391/13481 (8KB, 99.38%) checksum dbb45fc4ebd861d4b3327b5f5dede9d8e007334a
+2026-12-06 19:48:03.804 P01 DETAIL: backup file /home/postgres/data/base/16391/13481_vm (8KB, 99.38%) checksum 98edc53f5033efb677e76820d15aa6c866da27e1
+2026-12-06 19:48:03.808 P01 DETAIL: backup file /home/postgres/data/base/16391/13485 (8KB, 99.38%) checksum 5bc64521a327ac4eb5543e18d52ba7104a9fe3d7
+2026-12-06 19:48:03.811 P01 DETAIL: backup file /home/postgres/data/base/16391/16405 (8KB, 99.39%) checksum af7224753d1c19b2c782431c2e3b76c222ca2b64
+2026-12-06 19:48:03.814 P01 DETAIL: backup file /home/postgres/data/base/16391/16405_vm (8KB, 99.39%) checksum 7c7e146ecec777fa7409e01fe1001dbbea895efd
+2026-12-06 19:48:03.818 P01 DETAIL: backup file /home/postgres/data/base/16391/16407_vm (8KB, 99.39%) checksum ea4563d10cd2d124219b651ac309bbd9d5200060
+2026-12-06 19:48:03.821 P01 DETAIL: backup file /home/postgres/data/base/16391/16414 (8KB, 99.39%) checksum b3cdaf8d70cf9369655b5684f985289e3515d0be
+2026-12-06 19:48:03.825 P01 DETAIL: backup file /home/postgres/data/base/16391/16419 (8KB, 99.39%) checksum bd6df1a4eda4ea540a4106ddd3bde90f9b9dd428
+2026-12-06 19:48:03.829 P01 DETAIL: backup file /home/postgres/data/base/16391/16429 (8KB, 99.39%) checksum ad972dac3b13863ac9518667c57b691a1f2403fe
+2026-12-06 19:48:03.832 P01 DETAIL: backup file /home/postgres/data/base/16391/16434_vm (8KB, 99.40%) checksum f30b5055106905abfad16f53d1ed17691fcc8636
+2026-12-06 19:48:03.836 P01 DETAIL: backup file /home/postgres/data/base/16391/16437_vm (8KB, 99.40%) checksum 8de4a9afb710800aef054c53a490a95396ee45ee
+2026-12-06 19:48:03.839 P01 DETAIL: backup file /home/postgres/data/base/16391/16440_vm (8KB, 99.40%) checksum 1bfdb8bb3e06ba5e41cd29fb53ab8bdf8b08b98e
+2026-12-06 19:48:03.843 P01 DETAIL: backup file /home/postgres/data/base/16391/174 (8KB, 99.40%) checksum 7dfa92ccda6bc0dfd7ebc443d7e8e10e2477d150
+2026-12-06 19:48:03.847 P01 DETAIL: backup file /home/postgres/data/base/16391/175 (8KB, 99.40%) checksum ccf1df02ac6e51d4c854a9feed2334c3da2318da
+2026-12-06 19:48:03.850 P01 DETAIL: backup file /home/postgres/data/base/16391/2187 (8KB, 99.40%) checksum e87f3566779c9d01c886fdcbab1374d9a3ca4c51
+2026-12-06 19:48:03.854 P01 DETAIL: backup file /home/postgres/data/base/16391/2337 (8KB, 99.40%) checksum 4aebee0944b05595b11fe314b6d072e0f7b2947e
+2026-12-06 19:48:03.858 P01 DETAIL: backup file /home/postgres/data/base/16391/2600_vm (8KB, 99.41%) checksum 3fe0504fa979cfffb454b86e10232d82ddb5e39e
+2026-12-06 19:48:03.862 P01 DETAIL: backup file /home/postgres/data/base/16391/2601 (8KB, 99.41%) checksum 0929b96391b253f56a71606cc3cfb8e888eecc3c
+2026-12-06 19:48:03.865 P01 DETAIL: backup file /home/postgres/data/base/16391/2601_vm (8KB, 99.41%) checksum 07b7e3aad38eb907e06d05d4ae6f359399740058
+2026-12-06 19:48:03.869 P01 DETAIL: backup file /home/postgres/data/base/16391/2602_vm (8KB, 99.41%) checksum e11cecdaf6a5c2506adb4119b9486c11cf668da3
+2026-12-06 19:48:03.872 P01 DETAIL: backup file /home/postgres/data/base/16391/2603_vm (8KB, 99.41%) checksum 982cc9614ea0c976c135ac8f67af36a8a6fefa85
+2026-12-06 19:48:03.876 P01 DETAIL: backup file /home/postgres/data/base/16391/2605_vm (8KB, 99.41%) checksum e7900548d2f90020dbc8e78f985cc1d2f5fb20bb
+2026-12-06 19:48:03.880 P01 DETAIL: backup file /home/postgres/data/base/16391/2606_vm (8KB, 99.42%) checksum 7d6ae05e634b5aa10ad90010c75d2c9703c62250
+2026-12-06 19:48:03.883 P01 DETAIL: backup file /home/postgres/data/base/16391/2607_vm (8KB, 99.42%) checksum 9f334c66bd2f8fa2ab5dd14c4451186a7458ad35
+2026-12-06 19:48:03.887 P01 DETAIL: backup file /home/postgres/data/base/16391/2608_vm (8KB, 99.42%) checksum 13df554626aa571916c7a82ba820545bfe59aee1
+2026-12-06 19:48:03.890 P01 DETAIL: backup file /home/postgres/data/base/16391/2609_vm (8KB, 99.42%) checksum 6a05c18c5360156e41749c134975226481cee54d
+2026-12-06 19:48:03.894 P01 DETAIL: backup file /home/postgres/data/base/16391/2610_vm (8KB, 99.42%) checksum 2bf2100e042790cd5c38c14d97783450f8305c0b
+2026-12-06 19:48:03.897 P01 DETAIL: backup file /home/postgres/data/base/16391/2612 (8KB, 99.42%) checksum c7ff70cd7b577a9d4c88b1c92a4d4fe21f9ca919
+2026-12-06 19:48:03.901 P01 DETAIL: backup file /home/postgres/data/base/16391/2612_vm (8KB, 99.43%) checksum 6d42345957bc07fe6cc7051c7f6aab23410c95c0
+2026-12-06 19:48:03.904 P01 DETAIL: backup file /home/postgres/data/base/16391/2615 (8KB, 99.43%) checksum 718c6f8137c6e460b662972c5a02932f1ca9e366
+2026-12-06 19:48:03.908 P01 DETAIL: backup file /home/postgres/data/base/16391/2615_vm (8KB, 99.43%) checksum 2a4523cf45c386052781675d863b08dbc22276f3
+2026-12-06 19:48:03.911 P01 DETAIL: backup file /home/postgres/data/base/16391/2616_vm (8KB, 99.43%) checksum 56f1cb0eca63fb86538ca6097f0daad5511ac57a
+2026-12-06 19:48:03.916 P01 DETAIL: backup file /home/postgres/data/base/16391/2617_vm (8KB, 99.43%) checksum 8c2cba076060a0bfacff19f4c4c689de95ef5c53
+2026-12-06 19:48:03.919 P01 DETAIL: backup file /home/postgres/data/base/16391/2618_vm (8KB, 99.43%) checksum debcd26441470f93c643b7e343d2d2e94444de9c
+2026-12-06 19:48:03.923 P01 DETAIL: backup file /home/postgres/data/base/16391/2619_vm (8KB, 99.44%) checksum 6381ccf92f967c7f253f7f71e6af105606cf6bee
+2026-12-06 19:48:03.926 P01 DETAIL: backup file /home/postgres/data/base/16391/2620 (8KB, 99.44%) checksum 36de184d22489f053ef54fc14d54f055a2020479
+2026-12-06 19:48:03.930 P01 DETAIL: backup file /home/postgres/data/base/16391/2656 (8KB, 99.44%) checksum e7704c455eab8269823b57730c2975252ece6267
+2026-12-06 19:48:03.934 P01 DETAIL: backup file /home/postgres/data/base/16391/2657 (8KB, 99.44%) checksum 3a4b65c191b65a41c4767d4a5573846e3adc5f36
+2026-12-06 19:48:03.937 P01 DETAIL: backup file /home/postgres/data/base/16391/2680 (8KB, 99.44%) checksum ad84bbb574624924fc15c9054868dfcd920d6a0f
+2026-12-06 19:48:03.941 P01 DETAIL: backup file /home/postgres/data/base/16391/2683 (8KB, 99.44%) checksum fade8c69ca3885966ba991dc7ce6bfbb761b061f
+2026-12-06 19:48:03.944 P01 DETAIL: backup file /home/postgres/data/base/16391/2753_vm (8KB, 99.45%) checksum df3500cf386e64382db0482ad515ff9d95c58367
+2026-12-06 19:48:03.948 P01 DETAIL: backup file /home/postgres/data/base/16391/2831 (8KB, 99.45%) checksum 47b7ffc96e17e019e80022f2d6f33f1e4761aad9
+2026-12-06 19:48:03.951 P01 DETAIL: backup file /home/postgres/data/base/16391/2833 (8KB, 99.45%) checksum dc3a3a8e4a7577bf56e8def38a67067ea6ba3f82
+2026-12-06 19:48:03.955 P01 DETAIL: backup file /home/postgres/data/base/16391/2835 (8KB, 99.45%) checksum 2fc8dc2243257c6a896d43e70c5391fe94ec494e
+2026-12-06 19:48:03.959 P01 DETAIL: backup file /home/postgres/data/base/16391/2836 (8KB, 99.45%) checksum 35882e91a3754ab5957d7c2bfbd4d4ac66aaafe3
+2026-12-06 19:48:03.962 P01 DETAIL: backup file /home/postgres/data/base/16391/2836_vm (8KB, 99.45%) checksum c96bb755a9e83cb3a72c7da81af2e9ae542ebcf3
+2026-12-06 19:48:03.966 P01 DETAIL: backup file /home/postgres/data/base/16391/2838_vm (8KB, 99.45%) checksum 52c3cd9f442c73ab3d14ce2d01fef6ef4a6d246f
+2026-12-06 19:48:03.969 P01 DETAIL: backup file /home/postgres/data/base/16391/2840_vm (8KB, 99.46%) checksum 48c29b2c209221d9351dfce70ef390e670092774
+2026-12-06 19:48:03.973 P01 DETAIL: backup file /home/postgres/data/base/16391/2996 (8KB, 99.46%) checksum 3bd8aede2305ce7249d672254a2df4935b871331
+2026-12-06 19:48:03.977 P01 DETAIL: backup file /home/postgres/data/base/16391/3079 (8KB, 99.46%) checksum 65b7dda858b7e4c1bc4fba5e2e4f5af81db34663
+2026-12-06 19:48:03.980 P01 DETAIL: backup file /home/postgres/data/base/16391/3079_vm (8KB, 99.46%) checksum 42e671181418c01ca56f25fd3df4aecb7b978177
+2026-12-06 19:48:03.984 P01 DETAIL: backup file /home/postgres/data/base/16391/3119 (8KB, 99.46%) checksum 4739747d0c6af355fcd60ffeb81cf457c3453d3b
+2026-12-06 19:48:03.988 P01 DETAIL: backup file /home/postgres/data/base/16391/3257 (8KB, 99.46%) checksum e2646a890234a33db3a5a2be67908adb85e1e0ce
+2026-12-06 19:48:03.991 P01 DETAIL: backup file /home/postgres/data/base/16391/3258 (8KB, 99.47%) checksum 8ac5aef91e441625b94f812ef5bbe6635d950df3
+2026-12-06 19:48:03.995 P01 DETAIL: backup file /home/postgres/data/base/16391/3351 (8KB, 99.47%) checksum 81eed3343c46550ccd7ec7e82f5b2e1bbe3cd63c
+2026-12-06 19:48:03.998 P01 DETAIL: backup file /home/postgres/data/base/16391/3379 (8KB, 99.47%) checksum 78886f44013df447cec7b11b1ec75e6243d7e17c
+2026-12-06 19:48:04.003 P01 DETAIL: backup file /home/postgres/data/base/16391/3380 (8KB, 99.47%) checksum fbcd12d0ceab96b63d2b0b6198dbe84c9902c8ac
+2026-12-06 19:48:04.007 P01 DETAIL: backup file /home/postgres/data/base/16391/3394_vm (8KB, 99.47%) checksum b92ae7ad2ba79e9aa3b9de4aa6f45d10306bd738
+2026-12-06 19:48:04.011 P01 DETAIL: backup file /home/postgres/data/base/16391/3431 (8KB, 99.47%) checksum fb25b2883230cc881ea52b5aa14f7e2d1ed9d8fb
+2026-12-06 19:48:04.015 P01 DETAIL: backup file /home/postgres/data/base/16391/3433 (8KB, 99.48%) checksum d300495cad7a1cf173a6941c54d6aebdddb0dde8
+2026-12-06 19:48:04.020 P01 DETAIL: backup file /home/postgres/data/base/16391/3440 (8KB, 99.48%) checksum 85edb192b9452c061edffd4618c335f099f29edc
+2026-12-06 19:48:04.024 P01 DETAIL: backup file /home/postgres/data/base/16391/3456_vm (8KB, 99.48%) checksum 1d46d95a5b5313032250a419cdf86c2472f45180
+2026-12-06 19:48:04.027 P01 DETAIL: backup file /home/postgres/data/base/16391/3467 (8KB, 99.48%) checksum 4ef3964081472587dea1e51f9e0d95870e7a105e
+2026-12-06 19:48:04.031 P01 DETAIL: backup file /home/postgres/data/base/16391/3468 (8KB, 99.48%) checksum a3b062bb0b80dfa1a8d4048afc18a737fc406ab9
+2026-12-06 19:48:04.035 P01 DETAIL: backup file /home/postgres/data/base/16391/3502 (8KB, 99.48%) checksum b3f01df78170dd1bb7a5e05873ba72e2d91ff3ff
+2026-12-06 19:48:04.039 P01 DETAIL: backup file /home/postgres/data/base/16391/3503 (8KB, 99.49%) checksum ec294f430792c6f1d5aac48d6b9b2f40a4f1ce13
+2026-12-06 19:48:04.043 P01 DETAIL: backup file /home/postgres/data/base/16391/3534 (8KB, 99.49%) checksum 60541702ff2bc673536e62e66c020ce6cea556f1
+2026-12-06 19:48:04.046 P01 DETAIL: backup file /home/postgres/data/base/16391/3541 (8KB, 99.49%) checksum 1abef61c25106e2386f882c1d1cf2e8b8675e987
+2026-12-06 19:48:04.050 P01 DETAIL: backup file /home/postgres/data/base/16391/3541_vm (8KB, 99.49%) checksum 578eea8d7285230c66ff53060ed1786ea24d9c46
+2026-12-06 19:48:04.053 P01 DETAIL: backup file /home/postgres/data/base/16391/3574 (8KB, 99.49%) checksum 5703af2268b39fd1bf3306b6dc203590ff95ab06
+2026-12-06 19:48:04.057 P01 DETAIL: backup file /home/postgres/data/base/16391/3575 (8KB, 99.49%) checksum 58866a505412d859ce8deb9334a7c95061984d2f
+2026-12-06 19:48:04.061 P01 DETAIL: backup file /home/postgres/data/base/16391/3597 (8KB, 99.49%) checksum 444400e38609c019c4f6a2e4824ac5e8042e78fd
+2026-12-06 19:48:04.064 P01 DETAIL: backup file /home/postgres/data/base/16391/3599 (8KB, 99.50%) checksum e3ee73376cfeb150f64e5fc6fb93e8673127e23c
+2026-12-06 19:48:04.068 P01 DETAIL: backup file /home/postgres/data/base/16391/3600 (8KB, 99.50%) checksum a4f54cc548ce4ef723993ce07b430bc3e7b2bccc
+2026-12-06 19:48:04.071 P01 DETAIL: backup file /home/postgres/data/base/16391/3600_vm (8KB, 99.50%) checksum 664a7c55f87f2c621fe2642a5409e5e54bf6d789
+2026-12-06 19:48:04.075 P01 DETAIL: backup file /home/postgres/data/base/16391/3601 (8KB, 99.50%) checksum 05478ad88dccb280af5502744728b9cf3354edde
+2026-12-06 19:48:04.079 P01 DETAIL: backup file /home/postgres/data/base/16391/3601_vm (8KB, 99.50%) checksum 114aadbbb0bd9c2a0031fc021ccfa18e6db800a8
+2026-12-06 19:48:04.082 P01 DETAIL: backup file /home/postgres/data/base/16391/3602 (8KB, 99.50%) checksum fa54a9668c898eff127e593c47cb45faa0e03a98
+2026-12-06 19:48:04.089 P01 DETAIL: backup file /home/postgres/data/base/16391/3602_vm (8KB, 99.51%) checksum 66b44f3064b6a0d02ccc9d48c3d6b79ad9595aa5
+2026-12-06 19:48:04.096 P01 DETAIL: backup file /home/postgres/data/base/16391/3603_vm (8KB, 99.51%) checksum 5436dc0efd68b0c75d0d72882dc24c4fbb0eca8a
+2026-12-06 19:48:04.100 P01 DETAIL: backup file /home/postgres/data/base/16391/3764 (8KB, 99.51%) checksum 138e3d2a9d8565a6f2029184c74051c7e1f36edd
+2026-12-06 19:48:04.104 P01 DETAIL: backup file /home/postgres/data/base/16391/3764_vm (8KB, 99.51%) checksum 7b055843d7ad6a57c682e1a718fc987acd0ec7ea
+2026-12-06 19:48:04.108 P01 DETAIL: backup file /home/postgres/data/base/16391/3997 (8KB, 99.51%) checksum 6eae2a750576fb8b25b05371bb16cf395e4ba536
+2026-12-06 19:48:04.111 P01 DETAIL: backup file /home/postgres/data/base/16391/4144 (8KB, 99.51%) checksum e34c59035b3301c3588b3a4e0456c22019556eab
+2026-12-06 19:48:04.115 P01 DETAIL: backup file /home/postgres/data/base/16391/4146 (8KB, 99.52%) checksum a46be88cfc64c0627a61a9e1ab7d0fe7331a5ae8
+2026-12-06 19:48:04.119 P01 DETAIL: backup file /home/postgres/data/base/16391/4148 (8KB, 99.52%) checksum 0b352d96239afe0fde99adbb6a3e897ce75477ff
+2026-12-06 19:48:04.123 P01 DETAIL: backup file /home/postgres/data/base/16391/4150 (8KB, 99.52%) checksum c437c61fd2310b6716fe6d659bb6b34728d412d1
+2026-12-06 19:48:04.127 P01 DETAIL: backup file /home/postgres/data/base/16391/4152 (8KB, 99.52%) checksum f60128116e06973692ed49f3b852fa34bf5757e5
+2026-12-06 19:48:04.131 P01 DETAIL: backup file /home/postgres/data/base/16391/4154 (8KB, 99.52%) checksum 2335b1e978d1268bd6b9af353b9559a3c66787e8
+2026-12-06 19:48:04.134 P01 DETAIL: backup file /home/postgres/data/base/16391/4156 (8KB, 99.52%) checksum 60d0ea07ff2672ef464e07209601bd36a3228f3b
+2026-12-06 19:48:04.138 P01 DETAIL: backup file /home/postgres/data/base/16391/4158 (8KB, 99.53%) checksum f1127d13c3302ddfef73032ceaabbb6d2a0e865c
+2026-12-06 19:48:04.141 P01 DETAIL: backup file /home/postgres/data/base/16391/4160 (8KB, 99.53%) checksum 5ec4abd213bb0d5346fedba75ff086e4b9a30058
+2026-12-06 19:48:04.145 P01 DETAIL: backup file /home/postgres/data/base/16391/4164 (8KB, 99.53%) checksum 714d5196bcf27b758e6f2b42b40217ad0f811916
+2026-12-06 19:48:04.148 P01 DETAIL: backup file /home/postgres/data/base/16391/4166 (8KB, 99.53%) checksum 62bae7e54245e69ce869d6e1d60c6168ffb1a1be
+2026-12-06 19:48:04.152 P01 DETAIL: backup file /home/postgres/data/base/16391/4168 (8KB, 99.53%) checksum 06cf64ae65c1d055cdf47c7d2fc333ae9bb4fd21
+2026-12-06 19:48:04.155 P01 DETAIL: backup file /home/postgres/data/base/16391/4170 (8KB, 99.53%) checksum 2a2e4d6ec2665f198a9e512cc475d70652ef0b0a
+2026-12-06 19:48:04.159 P01 DETAIL: backup file /home/postgres/data/base/16391/4172 (8KB, 99.53%) checksum 29d5ed629d94e8c99245d0f5c76bc2ba9a6073e2
+2026-12-06 19:48:04.163 P01 DETAIL: backup file /home/postgres/data/base/16391/4174 (8KB, 99.54%) checksum 85edddc0d99177c8adde20fbdc79ef92e72e715e
+2026-12-06 19:48:04.167 P01 DETAIL: backup file /home/postgres/data/base/16391/5002 (8KB, 99.54%) checksum ac889bab7c7cc0a98796993cbc61f462dbbb008c
+2026-12-06 19:48:04.170 P01 DETAIL: backup file /home/postgres/data/base/16391/548 (8KB, 99.54%) checksum b6e2d4ad9933114e8e3e3cb8d8ef2229466c80cf
+2026-12-06 19:48:04.174 P01 DETAIL: backup file /home/postgres/data/base/16391/549 (8KB, 99.54%) checksum d0d07d39f4040c3e3c0ef8b9a35bd38910127bb7
+2026-12-06 19:48:04.177 P01 DETAIL: backup file /home/postgres/data/base/16391/6110 (8KB, 99.54%) checksum 640d3bb7a3f301311b66634dd5d79f045a5791dd
+2026-12-06 19:48:04.181 P01 DETAIL: backup file /home/postgres/data/base/16391/6111 (8KB, 99.54%) checksum 2420eebf3cde6b1649da5c5daba74ccd41162618
+2026-12-06 19:48:04.185 P01 DETAIL: backup file /home/postgres/data/base/16391/6112 (8KB, 99.55%) checksum 7578568dafe5292bf96b618032200f162f155598
+2026-12-06 19:48:04.188 P01 DETAIL: backup file /home/postgres/data/base/16391/6113 (8KB, 99.55%) checksum 4aba59b87bf56041b4886c3446d0b4f4ae53d134
+2026-12-06 19:48:04.192 P01 DETAIL: backup file /home/postgres/data/base/16391/6116 (8KB, 99.55%) checksum d51b9d8f318cc9e313893a65c522259e677e7e81
+2026-12-06 19:48:04.195 P01 DETAIL: backup file /home/postgres/data/base/16391/6117 (8KB, 99.55%) checksum 768dba3ad1eef55105af78041d8d41f4fb6b0a5b
+2026-12-06 19:48:04.199 P01 DETAIL: backup file /home/postgres/data/base/16391/6176 (8KB, 99.55%) checksum 86195756a545a8cb25eb5fc4aa130678aac925e3
+2026-12-06 19:48:04.203 P01 DETAIL: backup file /home/postgres/data/base/16391/6229 (8KB, 99.55%) checksum 918e182195d2f88254caeea236cffc8fbad0aa5d
+2026-12-06 19:48:04.206 P01 DETAIL: backup file /home/postgres/data/base/16391/6238 (8KB, 99.56%) checksum 4155c823b132d16fb69dbd310a6cf4bb358a6f82
+2026-12-06 19:48:04.209 P01 DETAIL: backup file /home/postgres/data/base/16391/6239 (8KB, 99.56%) checksum edd707d984e16dc42c46e7550e6d79bd6fa1a338
+2026-12-06 19:48:04.213 P01 DETAIL: backup file /home/postgres/data/base/16391/827 (8KB, 99.56%) checksum f79e504817af1acc993fba158165090ef2fdda51
+2026-12-06 19:48:04.217 P01 DETAIL: backup file /home/postgres/data/base/16391/828 (8KB, 99.56%) checksum c6b2feb0147d9e10a2ca068772076f714612a67f
+2026-12-06 19:48:04.221 P01 DETAIL: backup file /home/postgres/data/base/4/112 (8KB, 99.56%) checksum 2cbd5cf8fb22ef627eb539776c5ec7457bdb2890
+2026-12-06 19:48:04.224 P01 DETAIL: backup file /home/postgres/data/base/4/113 (8KB, 99.56%) checksum 1cd643347b87a472ff001ae124e4b532ce998d2f
+2026-12-06 19:48:04.228 P01 DETAIL: backup file /home/postgres/data/base/4/1247_vm (8KB, 99.57%) checksum 77c77053b33834e55774248d61c7ae61fe137045
+2026-12-06 19:48:04.231 P01 DETAIL: backup file /home/postgres/data/base/4/1249_vm (8KB, 99.57%) checksum 16f9124cf8621604781aa7e3b1a01a5aeca31dc1
+2026-12-06 19:48:04.234 P01 DETAIL: backup file /home/postgres/data/base/4/1255_vm (8KB, 99.57%) checksum e2e471f9e9bda0490ea631d6088ebf48888612fd
+2026-12-06 19:48:04.239 P01 DETAIL: backup file /home/postgres/data/base/4/1259_vm (8KB, 99.57%) checksum 856301bce31aedd3719def0c08d302cd6b86afdf
+2026-12-06 19:48:04.243 P01 DETAIL: backup file /home/postgres/data/base/4/13466_vm (8KB, 99.57%) checksum 16392a8e19fd5833d574e78a92adce3a7806c84d
+2026-12-06 19:48:04.246 P01 DETAIL: backup file /home/postgres/data/base/4/13470 (8KB, 99.57%) checksum 1bf24bc302836eebe18700e5986e7c8368c134f4
+2026-12-06 19:48:04.250 P01 DETAIL: backup file /home/postgres/data/base/4/13471 (8KB, 99.57%) checksum 71aa6b04a7ed3143ae46e1767e3f1bda205f6bc3
+2026-12-06 19:48:04.253 P01 DETAIL: backup file /home/postgres/data/base/4/13471_vm (8KB, 99.58%) checksum 14f8f0950735740a5cfa1ad2d429982e032e51d8
+2026-12-06 19:48:04.257 P01 DETAIL: backup file /home/postgres/data/base/4/13475 (8KB, 99.58%) checksum d944da83c0a0e5fdae8cbed3f6dd44f44f48820d
+2026-12-06 19:48:04.261 P01 DETAIL: backup file /home/postgres/data/base/4/13476 (8KB, 99.58%) checksum dbfaaad9969b8feda68ef0fd2352ad94c72e852a
+2026-12-06 19:48:04.264 P01 DETAIL: backup file /home/postgres/data/base/4/13476_vm (8KB, 99.58%) checksum eb2a6182ef421ffad847876af166ba402a178835
+2026-12-06 19:48:04.268 P01 DETAIL: backup file /home/postgres/data/base/4/13480 (8KB, 99.58%) checksum ee9da818bf66715d9e286a4f3b5bd08040ad8fe3
+2026-12-06 19:48:04.271 P01 DETAIL: backup file /home/postgres/data/base/4/13481 (8KB, 99.58%) checksum 02e12b1c9138313deb00c0ac7d424e14dce9e387
+2026-12-06 19:48:04.275 P01 DETAIL: backup file /home/postgres/data/base/4/13481_vm (8KB, 99.59%) checksum 71612a98a1c1358c219640ad4762a4fa9ffb8a45
+2026-12-06 19:48:04.279 P01 DETAIL: backup file /home/postgres/data/base/4/13485 (8KB, 99.59%) checksum c371175c1a7378e8647e1b87fb0180f3584252bc
+2026-12-06 19:48:04.282 P01 DETAIL: backup file /home/postgres/data/base/4/174 (8KB, 99.59%) checksum db852111f393d18bb2f48bd1122aa63e9b5f68c1
+2026-12-06 19:48:04.286 P01 DETAIL: backup file /home/postgres/data/base/4/175 (8KB, 99.59%) checksum ff238621245de4bb91c038e697042dbc15628a8d
+2026-12-06 19:48:04.289 P01 DETAIL: backup file /home/postgres/data/base/4/2187 (8KB, 99.59%) checksum 375401ac46cd4b7b035c7e75d3794ed16064f19d
+2026-12-06 19:48:04.293 P01 DETAIL: backup file /home/postgres/data/base/4/2337 (8KB, 99.59%) checksum 9bc394eb189e57453ce980d7a95b2fbe951d9bce
+2026-12-06 19:48:04.296 P01 DETAIL: backup file /home/postgres/data/base/4/2600_vm (8KB, 99.60%) checksum db74cfb24dacc8540f52342ea11abc9a4f244a29
+2026-12-06 19:48:04.300 P01 DETAIL: backup file /home/postgres/data/base/4/2601 (8KB, 99.60%) checksum ad1e74882d22ed9db038995d0e09011b4bd94512
+2026-12-06 19:48:04.303 P01 DETAIL: backup file /home/postgres/data/base/4/2601_vm (8KB, 99.60%) checksum 34da693895e2da8bf5668af2a882621aaaa2aada
+2026-12-06 19:48:04.307 P01 DETAIL: backup file /home/postgres/data/base/4/2602_vm (8KB, 99.60%) checksum 0ffa0f753fd53441c0e2e4fd1deaed6a83a8062b
+2026-12-06 19:48:04.311 P01 DETAIL: backup file /home/postgres/data/base/4/2603_vm (8KB, 99.60%) checksum f109aa71250660e3c7b68899d22867f8195300cb
+2026-12-06 19:48:04.318 P01 DETAIL: backup file /home/postgres/data/base/4/2605_vm (8KB, 99.60%) checksum af3de7d8e4850a2f554b8e00e8b7ace5ad201f0d
+2026-12-06 19:48:04.326 P01 DETAIL: backup file /home/postgres/data/base/4/2606_vm (8KB, 99.61%) checksum ab64a963a8e0141ab247e3b978ff4ff189178f21
+2026-12-06 19:48:04.334 P01 DETAIL: backup file /home/postgres/data/base/4/2607_vm (8KB, 99.61%) checksum 20064cc972209a7b9109a170f2b4ed560866e5cd
+2026-12-06 19:48:04.339 P01 DETAIL: backup file /home/postgres/data/base/4/2608_vm (8KB, 99.61%) checksum 011faa78a027d1b757db10d67a39631c3c1d67c4
+2026-12-06 19:48:04.343 P01 DETAIL: backup file /home/postgres/data/base/4/2609_vm (8KB, 99.61%) checksum d2b9511ad50e94f1084cea0e9ad04403c9aa0170
+2026-12-06 19:48:04.348 P01 DETAIL: backup file /home/postgres/data/base/4/2610_vm (8KB, 99.61%) checksum 678eef56d6af950dc5c7a9c88feda9570eb73b20
+2026-12-06 19:48:04.351 P01 DETAIL: backup file /home/postgres/data/base/4/2612 (8KB, 99.61%) checksum 94e78dd40e68374ec8671d7f2dcfa072ffa2a49d
+2026-12-06 19:48:04.355 P01 DETAIL: backup file /home/postgres/data/base/4/2612_vm (8KB, 99.62%) checksum 467166a587af61849e30a192c88aec22ac3fe9a1
+2026-12-06 19:48:04.360 P01 DETAIL: backup file /home/postgres/data/base/4/2615 (8KB, 99.62%) checksum adad44d1feeb4ad31e9151c148ebdb27414d43e9
+2026-12-06 19:48:04.364 P01 DETAIL: backup file /home/postgres/data/base/4/2615_vm (8KB, 99.62%) checksum 4a765e11c678c7442d4bb15189547553b3925f44
+2026-12-06 19:48:04.368 P01 DETAIL: backup file /home/postgres/data/base/4/2616_vm (8KB, 99.62%) checksum 991cf5f3bbb3de98acbf0be550ad736fc137e3b2
+2026-12-06 19:48:04.372 P01 DETAIL: backup file /home/postgres/data/base/4/2617_vm (8KB, 99.62%) checksum 6a3c432872ebb391daee0b47911b1a6e2647ce4c
+2026-12-06 19:48:04.378 P01 DETAIL: backup file /home/postgres/data/base/4/2618_vm (8KB, 99.62%) checksum 697b6ad4b233a397721324f6d7a6916b957e6711
+2026-12-06 19:48:04.381 P01 DETAIL: backup file /home/postgres/data/base/4/2619_vm (8KB, 99.62%) checksum 7c331be9c472027071f5f00e1967bc2814c717cd
+2026-12-06 19:48:04.386 P01 DETAIL: backup file /home/postgres/data/base/4/2656 (8KB, 99.63%) checksum 806c573de8435b6f146ffb3934c9634f422ff636
+2026-12-06 19:48:04.389 P01 DETAIL: backup file /home/postgres/data/base/4/2657 (8KB, 99.63%) checksum fa9dca798e1cc3fb5ba515b2212e7e319350eea6
+2026-12-06 19:48:04.393 P01 DETAIL: backup file /home/postgres/data/base/4/2680 (8KB, 99.63%) checksum cf64de894fbef7d3b552d1c89fb1604f84d30ea4
+2026-12-06 19:48:04.396 P01 DETAIL: backup file /home/postgres/data/base/4/2683 (8KB, 99.63%) checksum 6844839f223b915be424c2fd8e95cb60d4617e1e
+2026-12-06 19:48:04.401 P01 DETAIL: backup file /home/postgres/data/base/4/2699 (8KB, 99.63%) checksum dbf647cec6355db13ceae11183fe37945974b2c1
+2026-12-06 19:48:04.405 P01 DETAIL: backup file /home/postgres/data/base/4/2701 (8KB, 99.63%) checksum f755a94595197df81d6a5adad4efab9a509511bc
+2026-12-06 19:48:04.409 P01 DETAIL: backup file /home/postgres/data/base/4/2702 (8KB, 99.64%) checksum abaa127180e386b5a9f6e0e663924eefea6239d6
+2026-12-06 19:48:04.412 P01 DETAIL: backup file /home/postgres/data/base/4/2753_vm (8KB, 99.64%) checksum 9b627df2c48462580db4a7fa225a1d607f43884d
+2026-12-06 19:48:04.416 P01 DETAIL: backup file /home/postgres/data/base/4/2831 (8KB, 99.64%) checksum f5f4e9c0dc823e2a3b9d2f5f7940da857ba29b78
+2026-12-06 19:48:04.419 P01 DETAIL: backup file /home/postgres/data/base/4/2833 (8KB, 99.64%) checksum b2daec62430ef88e56d332fa4f8f918f0aec814a
+2026-12-06 19:48:04.423 P01 DETAIL: backup file /home/postgres/data/base/4/2835 (8KB, 99.64%) checksum af09587da9ff898689d55db2eba56814a9195172
+2026-12-06 19:48:04.427 P01 DETAIL: backup file /home/postgres/data/base/4/2836 (8KB, 99.64%) checksum dc2340140eca0405fb2fb853ff4635dbecd831e3
+2026-12-06 19:48:04.431 P01 DETAIL: backup file /home/postgres/data/base/4/2836_vm (8KB, 99.65%) checksum 98649ae24ad2983a8499debe476d33a356456aa8
+2026-12-06 19:48:04.434 P01 DETAIL: backup file /home/postgres/data/base/4/2838_vm (8KB, 99.65%) checksum 7b54aced65f7040c0127197cb0a9af847e2118b2
+2026-12-06 19:48:04.438 P01 DETAIL: backup file /home/postgres/data/base/4/2840_vm (8KB, 99.65%) checksum 62bc43d6e147fd803e202e516353569834eb1342
+2026-12-06 19:48:04.455 P01 DETAIL: backup file /home/postgres/data/base/4/2996 (8KB, 99.65%) checksum aa5581e8e51a09764ce80895e980e0a58edc7973
+2026-12-06 19:48:04.459 P01 DETAIL: backup file /home/postgres/data/base/4/3079 (8KB, 99.65%) checksum 1cd9a052d0dbb23482f4eb2a1fae9407736b5d18
+2026-12-06 19:48:04.463 P01 DETAIL: backup file /home/postgres/data/base/4/3079_vm (8KB, 99.65%) checksum 8a98a645d735b8cb96a292629281752aad90f620
+2026-12-06 19:48:04.467 P01 DETAIL: backup file /home/postgres/data/base/4/3119 (8KB, 99.66%) checksum a94ea56cacdc266f85c2878596b7f8cfd0e605ac
+2026-12-06 19:48:04.473 P01 DETAIL: backup file /home/postgres/data/base/4/3257 (8KB, 99.66%) checksum 474ebc18e592918e9d6d811c38dd47790335dd2a
+2026-12-06 19:48:04.479 P01 DETAIL: backup file /home/postgres/data/base/4/3258 (8KB, 99.66%) checksum 27584ade854ca98f1d253ce26231a92588aacea1
+2026-12-06 19:48:04.483 P01 DETAIL: backup file /home/postgres/data/base/4/3351 (8KB, 99.66%) checksum d103621802592e04f102716371ded133f5d02c6c
+2026-12-06 19:48:04.487 P01 DETAIL: backup file /home/postgres/data/base/4/3379 (8KB, 99.66%) checksum bb6dba4125ccf8f5068fefa383d4aa30b33b4cc6
+2026-12-06 19:48:04.490 P01 DETAIL: backup file /home/postgres/data/base/4/3380 (8KB, 99.66%) checksum 4792c9fb34159373aaac8d96c6343dfd4a52550a
+2026-12-06 19:48:04.493 P01 DETAIL: backup file /home/postgres/data/base/4/3394_vm (8KB, 99.66%) checksum b72d2626d9072c68d30ed1afe6f463fb9582e5e4
+2026-12-06 19:48:04.499 P01 DETAIL: backup file /home/postgres/data/base/4/3431 (8KB, 99.67%) checksum 91e3c33cc442cc56d08fb13370b33b85305bdc0a
+2026-12-06 19:48:04.506 P01 DETAIL: backup file /home/postgres/data/base/4/3433 (8KB, 99.67%) checksum c80e2a5d94bdbc69f0408a4df9eb573f7e44d2a8
+2026-12-06 19:48:04.511 P01 DETAIL: backup file /home/postgres/data/base/4/3440 (8KB, 99.67%) checksum 512085b7c2e9d97ae38301e081fa0571022c808e
+2026-12-06 19:48:04.516 P01 DETAIL: backup file /home/postgres/data/base/4/3456_vm (8KB, 99.67%) checksum dccc2aeac3d5f7fc3af0b63ab3753a035fc21780
+2026-12-06 19:48:04.521 P01 DETAIL: backup file /home/postgres/data/base/4/3467 (8KB, 99.67%) checksum 0648cca6e40227857785831ecb8777d07d971325
+2026-12-06 19:48:04.527 P01 DETAIL: backup file /home/postgres/data/base/4/3468 (8KB, 99.67%) checksum 45e8e863afdd13bd80ba173861524d758f16516b
+2026-12-06 19:48:04.532 P01 DETAIL: backup file /home/postgres/data/base/4/3502 (8KB, 99.68%) checksum b6d691cd572f3f2bb1800802c7847b4b06f6c140
+2026-12-06 19:48:04.537 P01 DETAIL: backup file /home/postgres/data/base/4/3503 (8KB, 99.68%) checksum 5e92c1a53cfad6c0a169ce290370bd99ea2c42de
+2026-12-06 19:48:04.541 P01 DETAIL: backup file /home/postgres/data/base/4/3534 (8KB, 99.68%) checksum 662691f9c53f553fd14762399a2719c9524d41b5
+2026-12-06 19:48:04.546 P01 DETAIL: backup file /home/postgres/data/base/4/3541 (8KB, 99.68%) checksum fb966c1efccbab572c69452474cdf60bd5637cb1
+2026-12-06 19:48:04.551 P01 DETAIL: backup file /home/postgres/data/base/4/3541_vm (8KB, 99.68%) checksum 79386d7e387a591364a41c7b938aeba8a3d282e3
+2026-12-06 19:48:04.556 P01 DETAIL: backup file /home/postgres/data/base/4/3574 (8KB, 99.68%) checksum f0716df7c6e493738cc74c9dbae3b5e7c78169ac
+2026-12-06 19:48:04.561 P01 DETAIL: backup file /home/postgres/data/base/4/3575 (8KB, 99.69%) checksum 9b53127b31b8f35da2c77e9e86ab7b26f9a82c6e
+2026-12-06 19:48:04.567 P01 DETAIL: backup file /home/postgres/data/base/4/3597 (8KB, 99.69%) checksum f3c0ce1d1eb37c68cfe15e56c085b9cd5f73af8f
+2026-12-06 19:48:04.572 P01 DETAIL: backup file /home/postgres/data/base/4/3599 (8KB, 99.69%) checksum 44aab2f4c5bef5ab8070890314dec86c4a8bca18
+2026-12-06 19:48:04.577 P01 DETAIL: backup file /home/postgres/data/base/4/3600 (8KB, 99.69%) checksum 3dec4c0564a32e2d838b8db6dcce27af7d5e1ee3
+2026-12-06 19:48:04.581 P01 DETAIL: backup file /home/postgres/data/base/4/3600_vm (8KB, 99.69%) checksum 88f1faaabf1a07dcce59349f742b8c851861be2a
+2026-12-06 19:48:04.586 P01 DETAIL: backup file /home/postgres/data/base/4/3601 (8KB, 99.69%) checksum f293afb382ab8c14efe136a759e2481d7eb9186e
+2026-12-06 19:48:04.591 P01 DETAIL: backup file /home/postgres/data/base/4/3601_vm (8KB, 99.70%) checksum 06e34dd5af7227d241b6be53a9cdbfb98a9602c2
+2026-12-06 19:48:04.596 P01 DETAIL: backup file /home/postgres/data/base/4/3602 (8KB, 99.70%) checksum 73a88c689083cf2213f68079ba181cf95a43071f
+2026-12-06 19:48:04.600 P01 DETAIL: backup file /home/postgres/data/base/4/3602_vm (8KB, 99.70%) checksum 39f1bc34660aa95a082b3e8b9cdd6a3a70be6f2f
+2026-12-06 19:48:04.605 P01 DETAIL: backup file /home/postgres/data/base/4/3603_vm (8KB, 99.70%) checksum 82e07ee1ef24fe57e56a5dcf3d3a174631281387
+2026-12-06 19:48:04.610 P01 DETAIL: backup file /home/postgres/data/base/4/3764 (8KB, 99.70%) checksum 28489e315cc6420c457d5a2450c9e9a7e8b65ec7
+2026-12-06 19:48:04.615 P01 DETAIL: backup file /home/postgres/data/base/4/3764_vm (8KB, 99.70%) checksum 4523bcf35b2e741d3f4c268877ea4362984f6c23
+2026-12-06 19:48:04.621 P01 DETAIL: backup file /home/postgres/data/base/4/3997 (8KB, 99.70%) checksum 642214921f5c101be3ec7275062af0e40e0368f6
+2026-12-06 19:48:04.627 P01 DETAIL: backup file /home/postgres/data/base/4/4144 (8KB, 99.71%) checksum 4edb994b7de1abb0a2d51e8e2871147844cac7d7
+2026-12-06 19:48:04.633 P01 DETAIL: backup file /home/postgres/data/base/4/4146 (8KB, 99.71%) checksum 8991a24fde4ac7a6ced9b900a75148f9117adbea
+2026-12-06 19:48:04.639 P01 DETAIL: backup file /home/postgres/data/base/4/4148 (8KB, 99.71%) checksum a8472007471bce1e4d604b3953bf62df3dcdc776
+2026-12-06 19:48:04.644 P01 DETAIL: backup file /home/postgres/data/base/4/4150 (8KB, 99.71%) checksum caa1a00012beb8e5a52e5bf4aff2e9fc136c14d2
+2026-12-06 19:48:04.650 P01 DETAIL: backup file /home/postgres/data/base/4/4152 (8KB, 99.71%) checksum ac62b41d98d88b1710a5a66d06ee523ac3c4f25a
+2026-12-06 19:48:04.654 P01 DETAIL: backup file /home/postgres/data/base/4/4154 (8KB, 99.71%) checksum c5b00762f6f3e60e79dc1ef181ff3647030d409a
+2026-12-06 19:48:04.659 P01 DETAIL: backup file /home/postgres/data/base/4/4156 (8KB, 99.72%) checksum 6fa5d782350da2b92374cfa3657fb599db01b004
+2026-12-06 19:48:04.664 P01 DETAIL: backup file /home/postgres/data/base/4/4158 (8KB, 99.72%) checksum 25cf7c60ee063df726e7ebcc09e7185df923c8ca
+2026-12-06 19:48:04.669 P01 DETAIL: backup file /home/postgres/data/base/4/4160 (8KB, 99.72%) checksum 8532f4806bcb3d1c0d703c449c7b54e56a333fbd
+2026-12-06 19:48:04.674 P01 DETAIL: backup file /home/postgres/data/base/4/4164 (8KB, 99.72%) checksum 44b1841bd063e2e6d89b970752b854220f26a8ce
+2026-12-06 19:48:04.679 P01 DETAIL: backup file /home/postgres/data/base/4/4166 (8KB, 99.72%) checksum 9db3309cd2b58daa0fc0da8f2adcf493172d197f
+2026-12-06 19:48:04.684 P01 DETAIL: backup file /home/postgres/data/base/4/4168 (8KB, 99.72%) checksum 2e6d44ca3c9dd91befecc2f63e19ceee7bfe8773
+2026-12-06 19:48:04.688 P01 DETAIL: backup file /home/postgres/data/base/4/4170 (8KB, 99.73%) checksum fe0529413b2a5e8212c0004730e3ba7a8342a2d1
+2026-12-06 19:48:04.693 P01 DETAIL: backup file /home/postgres/data/base/4/4172 (8KB, 99.73%) checksum a017e5043d567b7546cfa3749c28e81fcd03b3f9
+2026-12-06 19:48:04.698 P01 DETAIL: backup file /home/postgres/data/base/4/4174 (8KB, 99.73%) checksum aed0d3ab1060a2d742ddb390529b1cfa7a85e3c1
+2026-12-06 19:48:04.703 P01 DETAIL: backup file /home/postgres/data/base/4/5002 (8KB, 99.73%) checksum 352a0a5027c122978a09c17ee84a89630adc7a59
+2026-12-06 19:48:04.708 P01 DETAIL: backup file /home/postgres/data/base/4/548 (8KB, 99.73%) checksum 3172aa7cf0545bd03f10147264d22193e7c435bb
+2026-12-06 19:48:04.713 P01 DETAIL: backup file /home/postgres/data/base/4/549 (8KB, 99.73%) checksum d088f7c671a94155a2be276e5386c529b53bd434
+2026-12-06 19:48:04.728 P01 DETAIL: backup file /home/postgres/data/base/4/6110 (8KB, 99.74%) checksum 072b289b74c095dd9b5545467f6826e73ce58ba3
+2026-12-06 19:48:04.733 P01 DETAIL: backup file /home/postgres/data/base/4/6111 (8KB, 99.74%) checksum 8b95a1529616a538b8a2820ec8f2c54d2fe3ae9d
+2026-12-06 19:48:04.738 P01 DETAIL: backup file /home/postgres/data/base/4/6112 (8KB, 99.74%) checksum c0e21051611315e334bd44b595865930005de8b6
+2026-12-06 19:48:04.743 P01 DETAIL: backup file /home/postgres/data/base/4/6113 (8KB, 99.74%) checksum 3cae2d582d12f92ea8e6e83d0242fe61a30d54ba
+2026-12-06 19:48:04.749 P01 DETAIL: backup file /home/postgres/data/base/4/6116 (8KB, 99.74%) checksum 30cc1d5bb98ee699a35fd66e19a6b338a60d4359
+2026-12-06 19:48:04.753 P01 DETAIL: backup file /home/postgres/data/base/4/6117 (8KB, 99.74%) checksum 8d35ff1d1e0d927452e465970f10538004eecbac
+2026-12-06 19:48:04.758 P01 DETAIL: backup file /home/postgres/data/base/4/6176 (8KB, 99.74%) checksum 257bf30f39f498edfded12597f382baddd834cc0
+2026-12-06 19:48:04.763 P01 DETAIL: backup file /home/postgres/data/base/4/6229 (8KB, 99.75%) checksum 2005234afa91122a55f48820087cc30f6718ff40
+2026-12-06 19:48:04.770 P01 DETAIL: backup file /home/postgres/data/base/4/6238 (8KB, 99.75%) checksum 1d4155d43adf6440852dfbdc4e3110923ff51b15
+2026-12-06 19:48:04.774 P01 DETAIL: backup file /home/postgres/data/base/4/6239 (8KB, 99.75%) checksum cf98743febad323ee9eb358251fbde85853b73c3
+2026-12-06 19:48:04.780 P01 DETAIL: backup file /home/postgres/data/base/4/827 (8KB, 99.75%) checksum 762b2cc0901b8bc3641c9658533dd9bf5ad9741c
+2026-12-06 19:48:04.784 P01 DETAIL: backup file /home/postgres/data/base/4/828 (8KB, 99.75%) checksum ca3e41f9deaab54a0ba8695ea5f83afb24e50190
+2026-12-06 19:48:04.789 P01 DETAIL: backup file /home/postgres/data/base/5/112 (8KB, 99.75%) checksum 2cbd5cf8fb22ef627eb539776c5ec7457bdb2890
+2026-12-06 19:48:04.794 P01 DETAIL: backup file /home/postgres/data/base/5/113 (8KB, 99.76%) checksum 1cd643347b87a472ff001ae124e4b532ce998d2f
+2026-12-06 19:48:04.799 P01 DETAIL: backup file /home/postgres/data/base/5/1247_vm (8KB, 99.76%) checksum 77c77053b33834e55774248d61c7ae61fe137045
+2026-12-06 19:48:04.803 P01 DETAIL: backup file /home/postgres/data/base/5/1249_vm (8KB, 99.76%) checksum 16f9124cf8621604781aa7e3b1a01a5aeca31dc1
+2026-12-06 19:48:04.808 P01 DETAIL: backup file /home/postgres/data/base/5/1255_vm (8KB, 99.76%) checksum e2e471f9e9bda0490ea631d6088ebf48888612fd
+2026-12-06 19:48:04.813 P01 DETAIL: backup file /home/postgres/data/base/5/1259_vm (8KB, 99.76%) checksum 856301bce31aedd3719def0c08d302cd6b86afdf
+2026-12-06 19:48:04.818 P01 DETAIL: backup file /home/postgres/data/base/5/13466_vm (8KB, 99.76%) checksum 16392a8e19fd5833d574e78a92adce3a7806c84d
+2026-12-06 19:48:04.822 P01 DETAIL: backup file /home/postgres/data/base/5/13470 (8KB, 99.77%) checksum 1bf24bc302836eebe18700e5986e7c8368c134f4
+2026-12-06 19:48:04.827 P01 DETAIL: backup file /home/postgres/data/base/5/13471 (8KB, 99.77%) checksum 71aa6b04a7ed3143ae46e1767e3f1bda205f6bc3
+2026-12-06 19:48:04.832 P01 DETAIL: backup file /home/postgres/data/base/5/13471_vm (8KB, 99.77%) checksum 14f8f0950735740a5cfa1ad2d429982e032e51d8
+2026-12-06 19:48:04.837 P01 DETAIL: backup file /home/postgres/data/base/5/13475 (8KB, 99.77%) checksum d944da83c0a0e5fdae8cbed3f6dd44f44f48820d
+2026-12-06 19:48:04.842 P01 DETAIL: backup file /home/postgres/data/base/5/13476 (8KB, 99.77%) checksum dbfaaad9969b8feda68ef0fd2352ad94c72e852a
+2026-12-06 19:48:04.846 P01 DETAIL: backup file /home/postgres/data/base/5/13476_vm (8KB, 99.77%) checksum eb2a6182ef421ffad847876af166ba402a178835
+2026-12-06 19:48:04.852 P01 DETAIL: backup file /home/postgres/data/base/5/13480 (8KB, 99.78%) checksum ee9da818bf66715d9e286a4f3b5bd08040ad8fe3
+2026-12-06 19:48:04.858 P01 DETAIL: backup file /home/postgres/data/base/5/13481 (8KB, 99.78%) checksum 02e12b1c9138313deb00c0ac7d424e14dce9e387
+2026-12-06 19:48:04.863 P01 DETAIL: backup file /home/postgres/data/base/5/13481_vm (8KB, 99.78%) checksum 71612a98a1c1358c219640ad4762a4fa9ffb8a45
+2026-12-06 19:48:04.867 P01 DETAIL: backup file /home/postgres/data/base/5/13485 (8KB, 99.78%) checksum c371175c1a7378e8647e1b87fb0180f3584252bc
+2026-12-06 19:48:04.872 P01 DETAIL: backup file /home/postgres/data/base/5/174 (8KB, 99.78%) checksum db852111f393d18bb2f48bd1122aa63e9b5f68c1
+2026-12-06 19:48:04.878 P01 DETAIL: backup file /home/postgres/data/base/5/175 (8KB, 99.78%) checksum ff238621245de4bb91c038e697042dbc15628a8d
+2026-12-06 19:48:04.883 P01 DETAIL: backup file /home/postgres/data/base/5/2187 (8KB, 99.79%) checksum 375401ac46cd4b7b035c7e75d3794ed16064f19d
+2026-12-06 19:48:04.887 P01 DETAIL: backup file /home/postgres/data/base/5/2337 (8KB, 99.79%) checksum 9bc394eb189e57453ce980d7a95b2fbe951d9bce
+2026-12-06 19:48:04.892 P01 DETAIL: backup file /home/postgres/data/base/5/2600_vm (8KB, 99.79%) checksum db74cfb24dacc8540f52342ea11abc9a4f244a29
+2026-12-06 19:48:04.897 P01 DETAIL: backup file /home/postgres/data/base/5/2601 (8KB, 99.79%) checksum ad1e74882d22ed9db038995d0e09011b4bd94512
+2026-12-06 19:48:04.901 P01 DETAIL: backup file /home/postgres/data/base/5/2601_vm (8KB, 99.79%) checksum 34da693895e2da8bf5668af2a882621aaaa2aada
+2026-12-06 19:48:04.907 P01 DETAIL: backup file /home/postgres/data/base/5/2602_vm (8KB, 99.79%) checksum 0ffa0f753fd53441c0e2e4fd1deaed6a83a8062b
+2026-12-06 19:48:04.912 P01 DETAIL: backup file /home/postgres/data/base/5/2603_vm (8KB, 99.79%) checksum f109aa71250660e3c7b68899d22867f8195300cb
+2026-12-06 19:48:04.917 P01 DETAIL: backup file /home/postgres/data/base/5/2605_vm (8KB, 99.80%) checksum af3de7d8e4850a2f554b8e00e8b7ace5ad201f0d
+2026-12-06 19:48:04.921 P01 DETAIL: backup file /home/postgres/data/base/5/2606_vm (8KB, 99.80%) checksum ab64a963a8e0141ab247e3b978ff4ff189178f21
+2026-12-06 19:48:04.926 P01 DETAIL: backup file /home/postgres/data/base/5/2607_vm (8KB, 99.80%) checksum 20064cc972209a7b9109a170f2b4ed560866e5cd
+2026-12-06 19:48:04.931 P01 DETAIL: backup file /home/postgres/data/base/5/2608_vm (8KB, 99.80%) checksum 011faa78a027d1b757db10d67a39631c3c1d67c4
+2026-12-06 19:48:04.936 P01 DETAIL: backup file /home/postgres/data/base/5/2609_vm (8KB, 99.80%) checksum d2b9511ad50e94f1084cea0e9ad04403c9aa0170
+2026-12-06 19:48:04.942 P01 DETAIL: backup file /home/postgres/data/base/5/2610_vm (8KB, 99.80%) checksum 678eef56d6af950dc5c7a9c88feda9570eb73b20
+2026-12-06 19:48:04.948 P01 DETAIL: backup file /home/postgres/data/base/5/2612 (8KB, 99.81%) checksum 94e78dd40e68374ec8671d7f2dcfa072ffa2a49d
+2026-12-06 19:48:04.953 P01 DETAIL: backup file /home/postgres/data/base/5/2612_vm (8KB, 99.81%) checksum 467166a587af61849e30a192c88aec22ac3fe9a1
+2026-12-06 19:48:04.958 P01 DETAIL: backup file /home/postgres/data/base/5/2615 (8KB, 99.81%) checksum adad44d1feeb4ad31e9151c148ebdb27414d43e9
+2026-12-06 19:48:04.963 P01 DETAIL: backup file /home/postgres/data/base/5/2615_vm (8KB, 99.81%) checksum 4a765e11c678c7442d4bb15189547553b3925f44
+2026-12-06 19:48:04.967 P01 DETAIL: backup file /home/postgres/data/base/5/2616_vm (8KB, 99.81%) checksum 991cf5f3bbb3de98acbf0be550ad736fc137e3b2
+2026-12-06 19:48:04.976 P01 DETAIL: backup file /home/postgres/data/base/5/2617_vm (8KB, 99.81%) checksum 6a3c432872ebb391daee0b47911b1a6e2647ce4c
+2026-12-06 19:48:04.981 P01 DETAIL: backup file /home/postgres/data/base/5/2618_vm (8KB, 99.82%) checksum 697b6ad4b233a397721324f6d7a6916b957e6711
+2026-12-06 19:48:04.985 P01 DETAIL: backup file /home/postgres/data/base/5/2619_vm (8KB, 99.82%) checksum 7c331be9c472027071f5f00e1967bc2814c717cd
+2026-12-06 19:48:04.996 P01 DETAIL: backup file /home/postgres/data/base/5/2656 (8KB, 99.82%) checksum 806c573de8435b6f146ffb3934c9634f422ff636
+2026-12-06 19:48:05.001 P01 DETAIL: backup file /home/postgres/data/base/5/2657 (8KB, 99.82%) checksum fa9dca798e1cc3fb5ba515b2212e7e319350eea6
+2026-12-06 19:48:05.006 P01 DETAIL: backup file /home/postgres/data/base/5/2680 (8KB, 99.82%) checksum cf64de894fbef7d3b552d1c89fb1604f84d30ea4
+2026-12-06 19:48:05.013 P01 DETAIL: backup file /home/postgres/data/base/5/2683 (8KB, 99.82%) checksum 6844839f223b915be424c2fd8e95cb60d4617e1e
+2026-12-06 19:48:05.020 P01 DETAIL: backup file /home/postgres/data/base/5/2699 (8KB, 99.83%) checksum dbf647cec6355db13ceae11183fe37945974b2c1
+2026-12-06 19:48:05.025 P01 DETAIL: backup file /home/postgres/data/base/5/2701 (8KB, 99.83%) checksum f755a94595197df81d6a5adad4efab9a509511bc
+2026-12-06 19:48:05.030 P01 DETAIL: backup file /home/postgres/data/base/5/2702 (8KB, 99.83%) checksum abaa127180e386b5a9f6e0e663924eefea6239d6
+2026-12-06 19:48:05.034 P01 DETAIL: backup file /home/postgres/data/base/5/2753_vm (8KB, 99.83%) checksum 9b627df2c48462580db4a7fa225a1d607f43884d
+2026-12-06 19:48:05.040 P01 DETAIL: backup file /home/postgres/data/base/5/2831 (8KB, 99.83%) checksum f5f4e9c0dc823e2a3b9d2f5f7940da857ba29b78
+2026-12-06 19:48:05.046 P01 DETAIL: backup file /home/postgres/data/base/5/2833 (8KB, 99.83%) checksum b2daec62430ef88e56d332fa4f8f918f0aec814a
+2026-12-06 19:48:05.053 P01 DETAIL: backup file /home/postgres/data/base/5/2835 (8KB, 99.83%) checksum af09587da9ff898689d55db2eba56814a9195172
+2026-12-06 19:48:05.065 P01 DETAIL: backup file /home/postgres/data/base/5/2836 (8KB, 99.84%) checksum dc2340140eca0405fb2fb853ff4635dbecd831e3
+2026-12-06 19:48:05.071 P01 DETAIL: backup file /home/postgres/data/base/5/2836_vm (8KB, 99.84%) checksum 98649ae24ad2983a8499debe476d33a356456aa8
+2026-12-06 19:48:05.081 P01 DETAIL: backup file /home/postgres/data/base/5/2838_vm (8KB, 99.84%) checksum 7b54aced65f7040c0127197cb0a9af847e2118b2
+2026-12-06 19:48:05.085 P01 DETAIL: backup file /home/postgres/data/base/5/2840_vm (8KB, 99.84%) checksum 62bc43d6e147fd803e202e516353569834eb1342
+2026-12-06 19:48:05.090 P01 DETAIL: backup file /home/postgres/data/base/5/2996 (8KB, 99.84%) checksum aa5581e8e51a09764ce80895e980e0a58edc7973
+2026-12-06 19:48:05.097 P01 DETAIL: backup file /home/postgres/data/base/5/3079 (8KB, 99.84%) checksum 1cd9a052d0dbb23482f4eb2a1fae9407736b5d18
+2026-12-06 19:48:05.102 P01 DETAIL: backup file /home/postgres/data/base/5/3079_vm (8KB, 99.85%) checksum 8a98a645d735b8cb96a292629281752aad90f620
+2026-12-06 19:48:05.107 P01 DETAIL: backup file /home/postgres/data/base/5/3119 (8KB, 99.85%) checksum a94ea56cacdc266f85c2878596b7f8cfd0e605ac
+2026-12-06 19:48:05.117 P01 DETAIL: backup file /home/postgres/data/base/5/3257 (8KB, 99.85%) checksum 474ebc18e592918e9d6d811c38dd47790335dd2a
+2026-12-06 19:48:05.121 P01 DETAIL: backup file /home/postgres/data/base/5/3258 (8KB, 99.85%) checksum 27584ade854ca98f1d253ce26231a92588aacea1
+2026-12-06 19:48:05.129 P01 DETAIL: backup file /home/postgres/data/base/5/3351 (8KB, 99.85%) checksum d103621802592e04f102716371ded133f5d02c6c
+2026-12-06 19:48:05.136 P01 DETAIL: backup file /home/postgres/data/base/5/3379 (8KB, 99.85%) checksum bb6dba4125ccf8f5068fefa383d4aa30b33b4cc6
+2026-12-06 19:48:05.140 P01 DETAIL: backup file /home/postgres/data/base/5/3380 (8KB, 99.86%) checksum 4792c9fb34159373aaac8d96c6343dfd4a52550a
+2026-12-06 19:48:05.149 P01 DETAIL: backup file /home/postgres/data/base/5/3394_vm (8KB, 99.86%) checksum b72d2626d9072c68d30ed1afe6f463fb9582e5e4
+2026-12-06 19:48:05.152 P01 DETAIL: backup file /home/postgres/data/base/5/3431 (8KB, 99.86%) checksum 91e3c33cc442cc56d08fb13370b33b85305bdc0a
+2026-12-06 19:48:05.177 P01 DETAIL: backup file /home/postgres/data/base/5/3433 (8KB, 99.86%) checksum c80e2a5d94bdbc69f0408a4df9eb573f7e44d2a8
+2026-12-06 19:48:05.194 P01 DETAIL: backup file /home/postgres/data/base/5/3440 (8KB, 99.86%) checksum 512085b7c2e9d97ae38301e081fa0571022c808e
+2026-12-06 19:48:05.209 P01 DETAIL: backup file /home/postgres/data/base/5/3456_vm (8KB, 99.86%) checksum dccc2aeac3d5f7fc3af0b63ab3753a035fc21780
+2026-12-06 19:48:05.216 P01 DETAIL: backup file /home/postgres/data/base/5/3467 (8KB, 99.87%) checksum 0648cca6e40227857785831ecb8777d07d971325
+2026-12-06 19:48:05.239 P01 DETAIL: backup file /home/postgres/data/base/5/3468 (8KB, 99.87%) checksum 45e8e863afdd13bd80ba173861524d758f16516b
+2026-12-06 19:48:05.246 P01 DETAIL: backup file /home/postgres/data/base/5/3502 (8KB, 99.87%) checksum b6d691cd572f3f2bb1800802c7847b4b06f6c140
+2026-12-06 19:48:05.256 P01 DETAIL: backup file /home/postgres/data/base/5/3503 (8KB, 99.87%) checksum 5e92c1a53cfad6c0a169ce290370bd99ea2c42de
+2026-12-06 19:48:05.261 P01 DETAIL: backup file /home/postgres/data/base/5/3534 (8KB, 99.87%) checksum 662691f9c53f553fd14762399a2719c9524d41b5
+2026-12-06 19:48:05.268 P01 DETAIL: backup file /home/postgres/data/base/5/3541 (8KB, 99.87%) checksum fb966c1efccbab572c69452474cdf60bd5637cb1
+2026-12-06 19:48:05.275 P01 DETAIL: backup file /home/postgres/data/base/5/3541_vm (8KB, 99.87%) checksum 79386d7e387a591364a41c7b938aeba8a3d282e3
+2026-12-06 19:48:05.282 P01 DETAIL: backup file /home/postgres/data/base/5/3574 (8KB, 99.88%) checksum f0716df7c6e493738cc74c9dbae3b5e7c78169ac
+2026-12-06 19:48:05.286 P01 DETAIL: backup file /home/postgres/data/base/5/3575 (8KB, 99.88%) checksum 9b53127b31b8f35da2c77e9e86ab7b26f9a82c6e
+2026-12-06 19:48:05.289 P01 DETAIL: backup file /home/postgres/data/base/5/3597 (8KB, 99.88%) checksum f3c0ce1d1eb37c68cfe15e56c085b9cd5f73af8f
+2026-12-06 19:48:05.304 P01 DETAIL: backup file /home/postgres/data/base/5/3599 (8KB, 99.88%) checksum 44aab2f4c5bef5ab8070890314dec86c4a8bca18
+2026-12-06 19:48:05.309 P01 DETAIL: backup file /home/postgres/data/base/5/3600 (8KB, 99.88%) checksum 3dec4c0564a32e2d838b8db6dcce27af7d5e1ee3
+2026-12-06 19:48:05.319 P01 DETAIL: backup file /home/postgres/data/base/5/3600_vm (8KB, 99.88%) checksum 88f1faaabf1a07dcce59349f742b8c851861be2a
+2026-12-06 19:48:05.330 P01 DETAIL: backup file /home/postgres/data/base/5/3601 (8KB, 99.89%) checksum f293afb382ab8c14efe136a759e2481d7eb9186e
+2026-12-06 19:48:05.334 P01 DETAIL: backup file /home/postgres/data/base/5/3601_vm (8KB, 99.89%) checksum 06e34dd5af7227d241b6be53a9cdbfb98a9602c2
+2026-12-06 19:48:05.340 P01 DETAIL: backup file /home/postgres/data/base/5/3602 (8KB, 99.89%) checksum 73a88c689083cf2213f68079ba181cf95a43071f
+2026-12-06 19:48:05.345 P01 DETAIL: backup file /home/postgres/data/base/5/3602_vm (8KB, 99.89%) checksum 39f1bc34660aa95a082b3e8b9cdd6a3a70be6f2f
+2026-12-06 19:48:05.348 P01 DETAIL: backup file /home/postgres/data/base/5/3603_vm (8KB, 99.89%) checksum 82e07ee1ef24fe57e56a5dcf3d3a174631281387
+2026-12-06 19:48:05.353 P01 DETAIL: backup file /home/postgres/data/base/5/3764 (8KB, 99.89%) checksum 28489e315cc6420c457d5a2450c9e9a7e8b65ec7
+2026-12-06 19:48:05.359 P01 DETAIL: backup file /home/postgres/data/base/5/3764_vm (8KB, 99.90%) checksum 4523bcf35b2e741d3f4c268877ea4362984f6c23
+2026-12-06 19:48:05.362 P01 DETAIL: backup file /home/postgres/data/base/5/3997 (8KB, 99.90%) checksum 642214921f5c101be3ec7275062af0e40e0368f6
+2026-12-06 19:48:05.366 P01 DETAIL: backup file /home/postgres/data/base/5/4144 (8KB, 99.90%) checksum 4edb994b7de1abb0a2d51e8e2871147844cac7d7
+2026-12-06 19:48:05.400 P01 DETAIL: backup file /home/postgres/data/base/5/4146 (8KB, 99.90%) checksum 8991a24fde4ac7a6ced9b900a75148f9117adbea
+2026-12-06 19:48:05.407 P01 DETAIL: backup file /home/postgres/data/base/5/4148 (8KB, 99.90%) checksum a8472007471bce1e4d604b3953bf62df3dcdc776
+2026-12-06 19:48:05.413 P01 DETAIL: backup file /home/postgres/data/base/5/4150 (8KB, 99.90%) checksum caa1a00012beb8e5a52e5bf4aff2e9fc136c14d2
+2026-12-06 19:48:05.417 P01 DETAIL: backup file /home/postgres/data/base/5/4152 (8KB, 99.91%) checksum ac62b41d98d88b1710a5a66d06ee523ac3c4f25a
+2026-12-06 19:48:05.423 P01 DETAIL: backup file /home/postgres/data/base/5/4154 (8KB, 99.91%) checksum c5b00762f6f3e60e79dc1ef181ff3647030d409a
+2026-12-06 19:48:05.427 P01 DETAIL: backup file /home/postgres/data/base/5/4156 (8KB, 99.91%) checksum 6fa5d782350da2b92374cfa3657fb599db01b004
+2026-12-06 19:48:05.430 P01 DETAIL: backup file /home/postgres/data/base/5/4158 (8KB, 99.91%) checksum 25cf7c60ee063df726e7ebcc09e7185df923c8ca
+2026-12-06 19:48:05.433 P01 DETAIL: backup file /home/postgres/data/base/5/4160 (8KB, 99.91%) checksum 8532f4806bcb3d1c0d703c449c7b54e56a333fbd
+2026-12-06 19:48:05.439 P01 DETAIL: backup file /home/postgres/data/base/5/4164 (8KB, 99.91%) checksum 44b1841bd063e2e6d89b970752b854220f26a8ce
+2026-12-06 19:48:05.445 P01 DETAIL: backup file /home/postgres/data/base/5/4166 (8KB, 99.91%) checksum 9db3309cd2b58daa0fc0da8f2adcf493172d197f
+2026-12-06 19:48:05.448 P01 DETAIL: backup file /home/postgres/data/base/5/4168 (8KB, 99.92%) checksum 2e6d44ca3c9dd91befecc2f63e19ceee7bfe8773
+2026-12-06 19:48:05.452 P01 DETAIL: backup file /home/postgres/data/base/5/4170 (8KB, 99.92%) checksum fe0529413b2a5e8212c0004730e3ba7a8342a2d1
+2026-12-06 19:48:05.455 P01 DETAIL: backup file /home/postgres/data/base/5/4172 (8KB, 99.92%) checksum a017e5043d567b7546cfa3749c28e81fcd03b3f9
+2026-12-06 19:48:05.459 P01 DETAIL: backup file /home/postgres/data/base/5/4174 (8KB, 99.92%) checksum aed0d3ab1060a2d742ddb390529b1cfa7a85e3c1
+2026-12-06 19:48:05.463 P01 DETAIL: backup file /home/postgres/data/base/5/5002 (8KB, 99.92%) checksum 352a0a5027c122978a09c17ee84a89630adc7a59
+2026-12-06 19:48:05.466 P01 DETAIL: backup file /home/postgres/data/base/5/548 (8KB, 99.92%) checksum 3172aa7cf0545bd03f10147264d22193e7c435bb
+2026-12-06 19:48:05.472 P01 DETAIL: backup file /home/postgres/data/base/5/549 (8KB, 99.93%) checksum d088f7c671a94155a2be276e5386c529b53bd434
+2026-12-06 19:48:05.476 P01 DETAIL: backup file /home/postgres/data/base/5/6110 (8KB, 99.93%) checksum 072b289b74c095dd9b5545467f6826e73ce58ba3
+2026-12-06 19:48:05.480 P01 DETAIL: backup file /home/postgres/data/base/5/6111 (8KB, 99.93%) checksum 8b95a1529616a538b8a2820ec8f2c54d2fe3ae9d
+2026-12-06 19:48:05.485 P01 DETAIL: backup file /home/postgres/data/base/5/6112 (8KB, 99.93%) checksum c0e21051611315e334bd44b595865930005de8b6
+2026-12-06 19:48:05.490 P01 DETAIL: backup file /home/postgres/data/base/5/6113 (8KB, 99.93%) checksum 3cae2d582d12f92ea8e6e83d0242fe61a30d54ba
+2026-12-06 19:48:05.494 P01 DETAIL: backup file /home/postgres/data/base/5/6116 (8KB, 99.93%) checksum 30cc1d5bb98ee699a35fd66e19a6b338a60d4359
+2026-12-06 19:48:05.498 P01 DETAIL: backup file /home/postgres/data/base/5/6117 (8KB, 99.94%) checksum 8d35ff1d1e0d927452e465970f10538004eecbac
+2026-12-06 19:48:05.501 P01 DETAIL: backup file /home/postgres/data/base/5/6176 (8KB, 99.94%) checksum 257bf30f39f498edfded12597f382baddd834cc0
+2026-12-06 19:48:05.505 P01 DETAIL: backup file /home/postgres/data/base/5/6229 (8KB, 99.94%) checksum 2005234afa91122a55f48820087cc30f6718ff40
+2026-12-06 19:48:05.508 P01 DETAIL: backup file /home/postgres/data/base/5/6238 (8KB, 99.94%) checksum 1d4155d43adf6440852dfbdc4e3110923ff51b15
+2026-12-06 19:48:05.512 P01 DETAIL: backup file /home/postgres/data/base/5/6239 (8KB, 99.94%) checksum cf98743febad323ee9eb358251fbde85853b73c3
+2026-12-06 19:48:05.516 P01 DETAIL: backup file /home/postgres/data/base/5/827 (8KB, 99.94%) checksum 762b2cc0901b8bc3641c9658533dd9bf5ad9741c
+2026-12-06 19:48:05.521 P01 DETAIL: backup file /home/postgres/data/base/5/828 (8KB, 99.95%) checksum ca3e41f9deaab54a0ba8695ea5f83afb24e50190
+2026-12-06 19:48:05.524 P01 DETAIL: backup file /home/postgres/data/global/1213 (8KB, 99.95%) checksum 60b631c4f9323be89d9922abb89871f43795cb97
+2026-12-06 19:48:05.527 P01 DETAIL: backup file /home/postgres/data/global/1213_vm (8KB, 99.95%) checksum c78b72c23616040d0cded7a4388da67f45dfcdff
+2026-12-06 19:48:05.531 P01 DETAIL: backup file /home/postgres/data/global/1214 (8KB, 99.95%) checksum 35d08bff2bbd307cb6a3ae04fc12e95ba1b594f1
+2026-12-06 19:48:05.534 P01 DETAIL: backup file /home/postgres/data/global/1260 (8KB, 99.95%) checksum f5654907b3c89b2d3c06462799043533b893707a
+2026-12-06 19:48:05.539 P01 DETAIL: backup file /home/postgres/data/global/1260_vm (8KB, 99.95%) checksum c45a39090119d810f52e6ca3d987ed726ddbca25
+2026-12-06 19:48:05.542 P01 DETAIL: backup file /home/postgres/data/global/1261 (8KB, 99.95%) checksum 6795ef107dbff0078a071141be4008e08df95785
+2026-12-06 19:48:05.546 P01 DETAIL: backup file /home/postgres/data/global/1261_vm (8KB, 99.96%) checksum b400dc12d2c8a85d794a658a5834ea30d786ec51
+2026-12-06 19:48:05.549 P01 DETAIL: backup file /home/postgres/data/global/1262 (8KB, 99.96%) checksum 30a4b62114466af6109ae4e84ed7297191f1f371
+2026-12-06 19:48:05.552 P01 DETAIL: backup file /home/postgres/data/global/1262_vm (8KB, 99.96%) checksum 963da16c4c3f5222e25b1212bec3686bc8fceefc
+2026-12-06 19:48:05.558 P01 DETAIL: backup file /home/postgres/data/global/2396 (8KB, 99.96%) checksum a944730e280120748e79a8c20b711d2ef31c2723
+2026-12-06 19:48:05.561 P01 DETAIL: backup file /home/postgres/data/global/2396_vm (8KB, 99.96%) checksum 6c8df0696f61948a2fe3f742f5b0fe3a946ae5e7
+2026-12-06 19:48:05.565 P01 DETAIL: backup file /home/postgres/data/global/2847 (8KB, 99.96%) checksum dcdd85f5c6f6fcdb43ff3efffa1542bc1dd9a277
+2026-12-06 19:48:05.568 P01 DETAIL: backup file /home/postgres/data/global/2965 (8KB, 99.97%) checksum a5a356ecb5c5e44888af9ea7664e7d7d5e0af19d
+2026-12-06 19:48:05.571 P01 DETAIL: backup file /home/postgres/data/global/2967 (8KB, 99.97%) checksum 593644f49fab952f97ff7b0310eb65ef2ff72894
+2026-12-06 19:48:05.575 P01 DETAIL: backup file /home/postgres/data/global/3593 (8KB, 99.97%) checksum fb74e6281e7474c3b10aa0475fc35fa06edd9d46
+2026-12-06 19:48:05.581 P01 DETAIL: backup file /home/postgres/data/global/4061 (8KB, 99.97%) checksum 2c665ddfee6fddb2fadbf9efc271e308c07a15d1
+2026-12-06 19:48:05.586 P01 DETAIL: backup file /home/postgres/data/global/4176 (8KB, 99.97%) checksum a0ccbe971a71d97570c29967cca6b8f15132327d
+2026-12-06 19:48:05.593 P01 DETAIL: backup file /home/postgres/data/global/4178 (8KB, 99.97%) checksum edc70028524a9d7d4e63b24d17ff348775a5ea68
+2026-12-06 19:48:05.600 P01 DETAIL: backup file /home/postgres/data/global/4182 (8KB, 99.98%) checksum 42336e2e73c0ea5f91cd952877bd52f9c4708f0b
+2026-12-06 19:48:05.605 P01 DETAIL: backup file /home/postgres/data/global/4184 (8KB, 99.98%) checksum fea5e7bbd07c8e306a257c64f86d5358bdfba423
+2026-12-06 19:48:05.613 P01 DETAIL: backup file /home/postgres/data/global/4186 (8KB, 99.98%) checksum ece809f393ddeabadae6e3805eee2c0f6e4c0d14
+2026-12-06 19:48:05.617 P01 DETAIL: backup file /home/postgres/data/global/6001 (8KB, 99.98%) checksum 987cdad0b6516c189ba6cf0d13bc7991f0d2ed12
+2026-12-06 19:48:05.620 P01 DETAIL: backup file /home/postgres/data/global/6002 (8KB, 99.98%) checksum 1b9d0df5d6ea8d94254faf53f9419d87139d1255
+2026-12-06 19:48:05.624 P01 DETAIL: backup file /home/postgres/data/global/6114 (8KB, 99.98%) checksum bef42d10378dbee34339f31e1dbacd52b4cc38f3
+2026-12-06 19:48:05.629 P01 DETAIL: backup file /home/postgres/data/global/6115 (8KB, 99.99%) checksum fc22bab7ec9bcb1b2006676f1d6e31d58832e651
+2026-12-06 19:48:05.633 P01 DETAIL: backup file /home/postgres/data/global/6245 (8KB, 99.99%) checksum 567abc3891077a16c30da2debecc8a724280bfe8
+2026-12-06 19:48:05.637 P01 DETAIL: backup file /home/postgres/data/global/6246 (8KB, 99.99%) checksum efadeeb753810dffce4211007cf6584e6815f8f4
+2026-12-06 19:48:05.641 P01 DETAIL: backup file /home/postgres/data/global/6247 (8KB, 99.99%) checksum 5f017037be1023abfaa751c42ee7394f87dc8f2c
+2026-12-06 19:48:05.644 P01 DETAIL: backup file /home/postgres/data/global/pg_control (8KB, 99.99%) checksum de871cc4b677affc97152a31524f642600285e7c
+2026-12-06 19:48:05.648 P01 DETAIL: backup file /home/postgres/data/pg_multixact/members/0000 (8KB, 99.99%) checksum 0631457264ff7f8d5fb1edc2c0211992a67c73e6
+2026-12-06 19:48:05.652 P01 DETAIL: backup file /home/postgres/data/pg_multixact/offsets/0000 (8KB, 100.00%) checksum 0631457264ff7f8d5fb1edc2c0211992a67c73e6
+2026-12-06 19:48:05.655 P01 DETAIL: backup file /home/postgres/data/pg_hba.conf (5.7KB, 100.00%) checksum 9b3b4a0a53e1e47fa01eef385f9c3e2582d6ea62
+2026-12-06 19:48:05.661 P01 DETAIL: backup file /home/postgres/data/pg_hba.conf.backup (5.7KB, 100.00%) checksum 9b3b4a0a53e1e47fa01eef385f9c3e2582d6ea62
+2026-12-06 19:48:05.665 P01 DETAIL: backup file /home/postgres/data/pg_ident.conf (2.6KB, 100.00%) checksum 99e7ff6b35b1cd1d2a5a5d3f79aee2fd9f6a9ebf
+2026-12-06 19:48:05.668 P01 DETAIL: backup file /home/postgres/data/pg_ident.conf.backup (2.6KB, 100.00%) checksum 99e7ff6b35b1cd1d2a5a5d3f79aee2fd9f6a9ebf
+2026-12-06 19:48:05.671 P01 DETAIL: backup file /home/postgres/data/postgresql.conf (1.9KB, 100.00%) checksum e979fa4b770ced77da072960afbf861261a2b042
+2026-12-06 19:48:05.675 P01 DETAIL: backup file /home/postgres/data/postgresql.conf.backup (1.9KB, 100.00%) checksum e979fa4b770ced77da072960afbf861261a2b042
+2026-12-06 19:48:05.678 P01 DETAIL: backup file /home/postgres/data/patroni.dynamic.json (1.5KB, 100.00%) checksum 185ec912c205ab2e5a2f652514ced5e1b96894c9
+2026-12-06 19:48:05.681 P01 DETAIL: backup file /home/postgres/data/base/1/pg_filenode.map (524B, 100.00%) checksum bbceb133f7ed635fbff25a30c6d029f9c1b5f9f4
+2026-12-06 19:48:05.684 P01 DETAIL: backup file /home/postgres/data/base/16391/pg_filenode.map (524B, 100.00%) checksum bbceb133f7ed635fbff25a30c6d029f9c1b5f9f4
+2026-12-06 19:48:05.690 P01 DETAIL: backup file /home/postgres/data/base/4/pg_filenode.map (524B, 100.00%) checksum bbceb133f7ed635fbff25a30c6d029f9c1b5f9f4
+2026-12-06 19:48:05.694 P01 DETAIL: backup file /home/postgres/data/base/5/pg_filenode.map (524B, 100.00%) checksum bbceb133f7ed635fbff25a30c6d029f9c1b5f9f4
+2026-12-06 19:48:05.697 P01 DETAIL: backup file /home/postgres/data/global/pg_filenode.map (524B, 100.00%) checksum 3de878cf56cdb80345e88da11f91bc6d46f9f804
+2026-12-06 19:48:05.700 P01 DETAIL: backup file /home/postgres/data/postgresql.auto.conf (164B, 100.00%) checksum 091b5cbe003416f57fe1d3b141a9781953fe54c9
+2026-12-06 19:48:05.704 P01 DETAIL: backup file /home/postgres/data/current_logfiles (128B, 100.00%) checksum 59e293beecb0c0f121b9e16fc47ccd07ae613566
+2026-12-06 19:48:05.707 P01 DETAIL: backup file /home/postgres/data/pg_logical/replorigin_checkpoint (8B, 100.00%) checksum 347fc8f2df71bd4436e38bd1516ccd7ea0d46532
+2026-12-06 19:48:05.711 P01 DETAIL: backup file /home/postgres/data/PG_VERSION (3B, 100.00%) checksum ad48103e4fc71796e9708cafc43adeed0d1076b7
+2026-12-06 19:48:05.715 P01 DETAIL: backup file /home/postgres/data/base/1/PG_VERSION (3B, 100.00%) checksum ad48103e4fc71796e9708cafc43adeed0d1076b7
+2026-12-06 19:48:05.718 P01 DETAIL: backup file /home/postgres/data/base/16391/PG_VERSION (3B, 100.00%) checksum ad48103e4fc71796e9708cafc43adeed0d1076b7
+2026-12-06 19:48:05.723 P01 DETAIL: backup file /home/postgres/data/base/4/PG_VERSION (3B, 100.00%) checksum ad48103e4fc71796e9708cafc43adeed0d1076b7
+2026-12-06 19:48:05.728 P01 DETAIL: backup file /home/postgres/data/base/5/PG_VERSION (3B, 100.00%) checksum ad48103e4fc71796e9708cafc43adeed0d1076b7
+2026-12-06 19:48:05.731 P01 DETAIL: backup file /home/postgres/data/base/1/13469 (0B, 100.00%)
+2026-12-06 19:48:05.735 P01 DETAIL: backup file /home/postgres/data/base/1/13474 (0B, 100.00%)
+2026-12-06 19:48:05.738 P01 DETAIL: backup file /home/postgres/data/base/1/13479 (0B, 100.00%)
+2026-12-06 19:48:05.742 P01 DETAIL: backup file /home/postgres/data/base/1/13484 (0B, 100.00%)
+2026-12-06 19:48:05.745 P01 DETAIL: backup file /home/postgres/data/base/1/1417 (0B, 100.00%)
+2026-12-06 19:48:05.749 P01 DETAIL: backup file /home/postgres/data/base/1/1418 (0B, 100.00%)
+2026-12-06 19:48:05.752 P01 DETAIL: backup file /home/postgres/data/base/1/2224 (0B, 100.00%)
+2026-12-06 19:48:05.758 P01 DETAIL: backup file /home/postgres/data/base/1/2328 (0B, 100.00%)
+2026-12-06 19:48:05.764 P01 DETAIL: backup file /home/postgres/data/base/1/2336 (0B, 100.00%)
+2026-12-06 19:48:05.768 P01 DETAIL: backup file /home/postgres/data/base/1/2604 (0B, 100.00%)
+2026-12-06 19:48:05.771 P01 DETAIL: backup file /home/postgres/data/base/1/2611 (0B, 100.00%)
+2026-12-06 19:48:05.775 P01 DETAIL: backup file /home/postgres/data/base/1/2613 (0B, 100.00%)
+2026-12-06 19:48:05.778 P01 DETAIL: backup file /home/postgres/data/base/1/2620 (0B, 100.00%)
+2026-12-06 19:48:05.782 P01 DETAIL: backup file /home/postgres/data/base/1/2830 (0B, 100.00%)
+2026-12-06 19:48:05.785 P01 DETAIL: backup file /home/postgres/data/base/1/2832 (0B, 100.00%)
+2026-12-06 19:48:05.789 P01 DETAIL: backup file /home/postgres/data/base/1/2834 (0B, 100.00%)
+2026-12-06 19:48:05.791 P01 DETAIL: backup file /home/postgres/data/base/1/2995 (0B, 100.00%)
+2026-12-06 19:48:05.796 P01 DETAIL: backup file /home/postgres/data/base/1/3118 (0B, 100.00%)
+2026-12-06 19:48:05.799 P01 DETAIL: backup file /home/postgres/data/base/1/3256 (0B, 100.00%)
+2026-12-06 19:48:05.805 P01 DETAIL: backup file /home/postgres/data/base/1/3350 (0B, 100.00%)
+2026-12-06 19:48:05.809 P01 DETAIL: backup file /home/postgres/data/base/1/3381 (0B, 100.00%)
+2026-12-06 19:48:05.823 P01 DETAIL: backup file /home/postgres/data/base/1/3429 (0B, 100.00%)
+2026-12-06 19:48:05.827 P01 DETAIL: backup file /home/postgres/data/base/1/3430 (0B, 100.00%)
+2026-12-06 19:48:05.831 P01 DETAIL: backup file /home/postgres/data/base/1/3439 (0B, 100.00%)
+2026-12-06 19:48:05.835 P01 DETAIL: backup file /home/postgres/data/base/1/3466 (0B, 100.00%)
+2026-12-06 19:48:05.839 P01 DETAIL: backup file /home/postgres/data/base/1/3501 (0B, 100.00%)
+2026-12-06 19:48:05.846 P01 DETAIL: backup file /home/postgres/data/base/1/3576 (0B, 100.00%)
+2026-12-06 19:48:05.852 P01 DETAIL: backup file /home/postgres/data/base/1/3596 (0B, 100.00%)
+2026-12-06 19:48:05.863 P01 DETAIL: backup file /home/postgres/data/base/1/3598 (0B, 100.00%)
+2026-12-06 19:48:05.871 P01 DETAIL: backup file /home/postgres/data/base/1/4143 (0B, 100.00%)
+2026-12-06 19:48:05.882 P01 DETAIL: backup file /home/postgres/data/base/1/4145 (0B, 100.00%)
+2026-12-06 19:48:05.888 P01 DETAIL: backup file /home/postgres/data/base/1/4147 (0B, 100.00%)
+2026-12-06 19:48:05.892 P01 DETAIL: backup file /home/postgres/data/base/1/4149 (0B, 100.00%)
+2026-12-06 19:48:05.895 P01 DETAIL: backup file /home/postgres/data/base/1/4151 (0B, 100.00%)
+2026-12-06 19:48:05.898 P01 DETAIL: backup file /home/postgres/data/base/1/4153 (0B, 100.00%)
+2026-12-06 19:48:05.902 P01 DETAIL: backup file /home/postgres/data/base/1/4155 (0B, 100.00%)
+2026-12-06 19:48:05.905 P01 DETAIL: backup file /home/postgres/data/base/1/4157 (0B, 100.00%)
+2026-12-06 19:48:05.909 P01 DETAIL: backup file /home/postgres/data/base/1/4159 (0B, 100.00%)
+2026-12-06 19:48:05.913 P01 DETAIL: backup file /home/postgres/data/base/1/4163 (0B, 100.00%)
+2026-12-06 19:48:05.917 P01 DETAIL: backup file /home/postgres/data/base/1/4165 (0B, 100.00%)
+2026-12-06 19:48:05.920 P01 DETAIL: backup file /home/postgres/data/base/1/4167 (0B, 100.00%)
+2026-12-06 19:48:05.924 P01 DETAIL: backup file /home/postgres/data/base/1/4169 (0B, 100.00%)
+2026-12-06 19:48:05.927 P01 DETAIL: backup file /home/postgres/data/base/1/4171 (0B, 100.00%)
+2026-12-06 19:48:05.932 P01 DETAIL: backup file /home/postgres/data/base/1/4173 (0B, 100.00%)
+2026-12-06 19:48:05.936 P01 DETAIL: backup file /home/postgres/data/base/1/6102 (0B, 100.00%)
+2026-12-06 19:48:05.940 P01 DETAIL: backup file /home/postgres/data/base/1/6104 (0B, 100.00%)
+2026-12-06 19:48:05.943 P01 DETAIL: backup file /home/postgres/data/base/1/6106 (0B, 100.00%)
+2026-12-06 19:48:05.947 P01 DETAIL: backup file /home/postgres/data/base/1/6175 (0B, 100.00%)
+2026-12-06 19:48:05.952 P01 DETAIL: backup file /home/postgres/data/base/1/6228 (0B, 100.00%)
+2026-12-06 19:48:05.956 P01 DETAIL: backup file /home/postgres/data/base/1/6237 (0B, 100.00%)
+2026-12-06 19:48:05.961 P01 DETAIL: backup file /home/postgres/data/base/1/826 (0B, 100.00%)
+2026-12-06 19:48:05.964 P01 DETAIL: backup file /home/postgres/data/base/16391/13469 (0B, 100.00%)
+2026-12-06 19:48:05.968 P01 DETAIL: backup file /home/postgres/data/base/16391/13474 (0B, 100.00%)
+2026-12-06 19:48:05.971 P01 DETAIL: backup file /home/postgres/data/base/16391/13479 (0B, 100.00%)
+2026-12-06 19:48:05.975 P01 DETAIL: backup file /home/postgres/data/base/16391/13484 (0B, 100.00%)
+2026-12-06 19:48:05.979 P01 DETAIL: backup file /home/postgres/data/base/16391/1417 (0B, 100.00%)
+2026-12-06 19:48:05.982 P01 DETAIL: backup file /home/postgres/data/base/16391/1418 (0B, 100.00%)
+2026-12-06 19:48:05.986 P01 DETAIL: backup file /home/postgres/data/base/16391/2224 (0B, 100.00%)
+2026-12-06 19:48:05.990 P01 DETAIL: backup file /home/postgres/data/base/16391/2328 (0B, 100.00%)
+2026-12-06 19:48:05.994 P01 DETAIL: backup file /home/postgres/data/base/16391/2336 (0B, 100.00%)
+2026-12-06 19:48:05.998 P01 DETAIL: backup file /home/postgres/data/base/16391/2604 (0B, 100.00%)
+2026-12-06 19:48:06.003 P01 DETAIL: backup file /home/postgres/data/base/16391/2611 (0B, 100.00%)
+2026-12-06 19:48:06.006 P01 DETAIL: backup file /home/postgres/data/base/16391/2613 (0B, 100.00%)
+2026-12-06 19:48:06.010 P01 DETAIL: backup file /home/postgres/data/base/16391/2830 (0B, 100.00%)
+2026-12-06 19:48:06.014 P01 DETAIL: backup file /home/postgres/data/base/16391/2832 (0B, 100.00%)
+2026-12-06 19:48:06.020 P01 DETAIL: backup file /home/postgres/data/base/16391/2834 (0B, 100.00%)
+2026-12-06 19:48:06.024 P01 DETAIL: backup file /home/postgres/data/base/16391/2995 (0B, 100.00%)
+2026-12-06 19:48:06.028 P01 DETAIL: backup file /home/postgres/data/base/16391/3118 (0B, 100.00%)
+2026-12-06 19:48:06.031 P01 DETAIL: backup file /home/postgres/data/base/16391/3256 (0B, 100.00%)
+2026-12-06 19:48:06.035 P01 DETAIL: backup file /home/postgres/data/base/16391/3350 (0B, 100.00%)
+2026-12-06 19:48:06.041 P01 DETAIL: backup file /home/postgres/data/base/16391/3381 (0B, 100.00%)
+2026-12-06 19:48:06.044 P01 DETAIL: backup file /home/postgres/data/base/16391/3429 (0B, 100.00%)
+2026-12-06 19:48:06.048 P01 DETAIL: backup file /home/postgres/data/base/16391/3430 (0B, 100.00%)
+2026-12-06 19:48:06.053 P01 DETAIL: backup file /home/postgres/data/base/16391/3439 (0B, 100.00%)
+2026-12-06 19:48:06.057 P01 DETAIL: backup file /home/postgres/data/base/16391/3466 (0B, 100.00%)
+2026-12-06 19:48:06.065 P01 DETAIL: backup file /home/postgres/data/base/16391/3501 (0B, 100.00%)
+2026-12-06 19:48:06.071 P01 DETAIL: backup file /home/postgres/data/base/16391/3576 (0B, 100.00%)
+2026-12-06 19:48:06.077 P01 DETAIL: backup file /home/postgres/data/base/16391/3596 (0B, 100.00%)
+2026-12-06 19:48:06.083 P01 DETAIL: backup file /home/postgres/data/base/16391/3598 (0B, 100.00%)
+2026-12-06 19:48:06.090 P01 DETAIL: backup file /home/postgres/data/base/16391/4143 (0B, 100.00%)
+2026-12-06 19:48:06.097 P01 DETAIL: backup file /home/postgres/data/base/16391/4145 (0B, 100.00%)
+2026-12-06 19:48:06.104 P01 DETAIL: backup file /home/postgres/data/base/16391/4147 (0B, 100.00%)
+2026-12-06 19:48:06.111 P01 DETAIL: backup file /home/postgres/data/base/16391/4149 (0B, 100.00%)
+2026-12-06 19:48:06.121 P01 DETAIL: backup file /home/postgres/data/base/16391/4151 (0B, 100.00%)
+2026-12-06 19:48:06.127 P01 DETAIL: backup file /home/postgres/data/base/16391/4153 (0B, 100.00%)
+2026-12-06 19:48:06.132 P01 DETAIL: backup file /home/postgres/data/base/16391/4155 (0B, 100.00%)
+2026-12-06 19:48:06.138 P01 DETAIL: backup file /home/postgres/data/base/16391/4157 (0B, 100.00%)
+2026-12-06 19:48:06.145 P01 DETAIL: backup file /home/postgres/data/base/16391/4159 (0B, 100.00%)
+2026-12-06 19:48:06.152 P01 DETAIL: backup file /home/postgres/data/base/16391/4163 (0B, 100.00%)
+2026-12-06 19:48:06.158 P01 DETAIL: backup file /home/postgres/data/base/16391/4165 (0B, 100.00%)
+2026-12-06 19:48:06.165 P01 DETAIL: backup file /home/postgres/data/base/16391/4167 (0B, 100.00%)
+2026-12-06 19:48:06.171 P01 DETAIL: backup file /home/postgres/data/base/16391/4169 (0B, 100.00%)
+2026-12-06 19:48:06.175 P01 DETAIL: backup file /home/postgres/data/base/16391/4171 (0B, 100.00%)
+2026-12-06 19:48:06.182 P01 DETAIL: backup file /home/postgres/data/base/16391/4173 (0B, 100.00%)
+2026-12-06 19:48:06.186 P01 DETAIL: backup file /home/postgres/data/base/16391/6102 (0B, 100.00%)
+2026-12-06 19:48:06.192 P01 DETAIL: backup file /home/postgres/data/base/16391/6104 (0B, 100.00%)
+2026-12-06 19:48:06.199 P01 DETAIL: backup file /home/postgres/data/base/16391/6106 (0B, 100.00%)
+2026-12-06 19:48:06.203 P01 DETAIL: backup file /home/postgres/data/base/16391/6175 (0B, 100.00%)
+2026-12-06 19:48:06.207 P01 DETAIL: backup file /home/postgres/data/base/16391/6228 (0B, 100.00%)
+2026-12-06 19:48:06.211 P01 DETAIL: backup file /home/postgres/data/base/16391/6237 (0B, 100.00%)
+2026-12-06 19:48:06.217 P01 DETAIL: backup file /home/postgres/data/base/16391/826 (0B, 100.00%)
+2026-12-06 19:48:06.224 P01 DETAIL: backup file /home/postgres/data/base/4/13469 (0B, 100.00%)
+2026-12-06 19:48:06.230 P01 DETAIL: backup file /home/postgres/data/base/4/13474 (0B, 100.00%)
+2026-12-06 19:48:06.334 P01 DETAIL: backup file /home/postgres/data/base/4/13479 (0B, 100.00%)
+2026-12-06 19:48:06.340 P01 DETAIL: backup file /home/postgres/data/base/4/13484 (0B, 100.00%)
+2026-12-06 19:48:06.354 P01 DETAIL: backup file /home/postgres/data/base/4/1417 (0B, 100.00%)
+2026-12-06 19:48:06.360 P01 DETAIL: backup file /home/postgres/data/base/4/1418 (0B, 100.00%)
+2026-12-06 19:48:06.368 P01 DETAIL: backup file /home/postgres/data/base/4/2224 (0B, 100.00%)
+2026-12-06 19:48:06.375 P01 DETAIL: backup file /home/postgres/data/base/4/2328 (0B, 100.00%)
+2026-12-06 19:48:06.381 P01 DETAIL: backup file /home/postgres/data/base/4/2336 (0B, 100.00%)
+2026-12-06 19:48:06.389 P01 DETAIL: backup file /home/postgres/data/base/4/2604 (0B, 100.00%)
+2026-12-06 19:48:06.395 P01 DETAIL: backup file /home/postgres/data/base/4/2611 (0B, 100.00%)
+2026-12-06 19:48:06.401 P01 DETAIL: backup file /home/postgres/data/base/4/2613 (0B, 100.00%)
+2026-12-06 19:48:06.408 P01 DETAIL: backup file /home/postgres/data/base/4/2620 (0B, 100.00%)
+2026-12-06 19:48:06.414 P01 DETAIL: backup file /home/postgres/data/base/4/2830 (0B, 100.00%)
+2026-12-06 19:48:06.418 P01 DETAIL: backup file /home/postgres/data/base/4/2832 (0B, 100.00%)
+2026-12-06 19:48:06.424 P01 DETAIL: backup file /home/postgres/data/base/4/2834 (0B, 100.00%)
+2026-12-06 19:48:06.430 P01 DETAIL: backup file /home/postgres/data/base/4/2995 (0B, 100.00%)
+2026-12-06 19:48:06.434 P01 DETAIL: backup file /home/postgres/data/base/4/3118 (0B, 100.00%)
+2026-12-06 19:48:06.444 P01 DETAIL: backup file /home/postgres/data/base/4/3256 (0B, 100.00%)
+2026-12-06 19:48:06.450 P01 DETAIL: backup file /home/postgres/data/base/4/3350 (0B, 100.00%)
+2026-12-06 19:48:06.457 P01 DETAIL: backup file /home/postgres/data/base/4/3381 (0B, 100.00%)
+2026-12-06 19:48:06.465 P01 DETAIL: backup file /home/postgres/data/base/4/3429 (0B, 100.00%)
+2026-12-06 19:48:06.471 P01 DETAIL: backup file /home/postgres/data/base/4/3430 (0B, 100.00%)
+2026-12-06 19:48:06.479 P01 DETAIL: backup file /home/postgres/data/base/4/3439 (0B, 100.00%)
+2026-12-06 19:48:06.485 P01 DETAIL: backup file /home/postgres/data/base/4/3466 (0B, 100.00%)
+2026-12-06 19:48:06.489 P01 DETAIL: backup file /home/postgres/data/base/4/3501 (0B, 100.00%)
+2026-12-06 19:48:06.497 P01 DETAIL: backup file /home/postgres/data/base/4/3576 (0B, 100.00%)
+2026-12-06 19:48:06.504 P01 DETAIL: backup file /home/postgres/data/base/4/3596 (0B, 100.00%)
+2026-12-06 19:48:06.510 P01 DETAIL: backup file /home/postgres/data/base/4/3598 (0B, 100.00%)
+2026-12-06 19:48:06.517 P01 DETAIL: backup file /home/postgres/data/base/4/4143 (0B, 100.00%)
+2026-12-06 19:48:06.524 P01 DETAIL: backup file /home/postgres/data/base/4/4145 (0B, 100.00%)
+2026-12-06 19:48:06.531 P01 DETAIL: backup file /home/postgres/data/base/4/4147 (0B, 100.00%)
+2026-12-06 19:48:06.540 P01 DETAIL: backup file /home/postgres/data/base/4/4149 (0B, 100.00%)
+2026-12-06 19:48:06.547 P01 DETAIL: backup file /home/postgres/data/base/4/4151 (0B, 100.00%)
+2026-12-06 19:48:06.553 P01 DETAIL: backup file /home/postgres/data/base/4/4153 (0B, 100.00%)
+2026-12-06 19:48:06.557 P01 DETAIL: backup file /home/postgres/data/base/4/4155 (0B, 100.00%)
+2026-12-06 19:48:06.562 P01 DETAIL: backup file /home/postgres/data/base/4/4157 (0B, 100.00%)
+2026-12-06 19:48:06.566 P01 DETAIL: backup file /home/postgres/data/base/4/4159 (0B, 100.00%)
+2026-12-06 19:48:06.571 P01 DETAIL: backup file /home/postgres/data/base/4/4163 (0B, 100.00%)
+2026-12-06 19:48:06.578 P01 DETAIL: backup file /home/postgres/data/base/4/4165 (0B, 100.00%)
+2026-12-06 19:48:06.584 P01 DETAIL: backup file /home/postgres/data/base/4/4167 (0B, 100.00%)
+2026-12-06 19:48:06.592 P01 DETAIL: backup file /home/postgres/data/base/4/4169 (0B, 100.00%)
+2026-12-06 19:48:06.597 P01 DETAIL: backup file /home/postgres/data/base/4/4171 (0B, 100.00%)
+2026-12-06 19:48:06.602 P01 DETAIL: backup file /home/postgres/data/base/4/4173 (0B, 100.00%)
+2026-12-06 19:48:06.609 P01 DETAIL: backup file /home/postgres/data/base/4/6102 (0B, 100.00%)
+2026-12-06 19:48:06.615 P01 DETAIL: backup file /home/postgres/data/base/4/6104 (0B, 100.00%)
+2026-12-06 19:48:06.619 P01 DETAIL: backup file /home/postgres/data/base/4/6106 (0B, 100.00%)
+2026-12-06 19:48:06.625 P01 DETAIL: backup file /home/postgres/data/base/4/6175 (0B, 100.00%)
+2026-12-06 19:48:06.631 P01 DETAIL: backup file /home/postgres/data/base/4/6228 (0B, 100.00%)
+2026-12-06 19:48:06.638 P01 DETAIL: backup file /home/postgres/data/base/4/6237 (0B, 100.00%)
+2026-12-06 19:48:06.644 P01 DETAIL: backup file /home/postgres/data/base/4/826 (0B, 100.00%)
+2026-12-06 19:48:06.653 P01 DETAIL: backup file /home/postgres/data/base/5/13469 (0B, 100.00%)
+2026-12-06 19:48:06.659 P01 DETAIL: backup file /home/postgres/data/base/5/13474 (0B, 100.00%)
+2026-12-06 19:48:06.666 P01 DETAIL: backup file /home/postgres/data/base/5/13479 (0B, 100.00%)
+2026-12-06 19:48:06.675 P01 DETAIL: backup file /home/postgres/data/base/5/13484 (0B, 100.00%)
+2026-12-06 19:48:06.680 P01 DETAIL: backup file /home/postgres/data/base/5/1417 (0B, 100.00%)
+2026-12-06 19:48:06.684 P01 DETAIL: backup file /home/postgres/data/base/5/1418 (0B, 100.00%)
+2026-12-06 19:48:06.690 P01 DETAIL: backup file /home/postgres/data/base/5/2224 (0B, 100.00%)
+2026-12-06 19:48:06.698 P01 DETAIL: backup file /home/postgres/data/base/5/2328 (0B, 100.00%)
+2026-12-06 19:48:06.706 P01 DETAIL: backup file /home/postgres/data/base/5/2336 (0B, 100.00%)
+2026-12-06 19:48:06.713 P01 DETAIL: backup file /home/postgres/data/base/5/2604 (0B, 100.00%)
+2026-12-06 19:48:06.717 P01 DETAIL: backup file /home/postgres/data/base/5/2611 (0B, 100.00%)
+2026-12-06 19:48:06.723 P01 DETAIL: backup file /home/postgres/data/base/5/2613 (0B, 100.00%)
+2026-12-06 19:48:06.730 P01 DETAIL: backup file /home/postgres/data/base/5/2620 (0B, 100.00%)
+2026-12-06 19:48:06.737 P01 DETAIL: backup file /home/postgres/data/base/5/2830 (0B, 100.00%)
+2026-12-06 19:48:06.741 P01 DETAIL: backup file /home/postgres/data/base/5/2832 (0B, 100.00%)
+2026-12-06 19:48:06.747 P01 DETAIL: backup file /home/postgres/data/base/5/2834 (0B, 100.00%)
+2026-12-06 19:48:06.754 P01 DETAIL: backup file /home/postgres/data/base/5/2995 (0B, 100.00%)
+2026-12-06 19:48:06.760 P01 DETAIL: backup file /home/postgres/data/base/5/3118 (0B, 100.00%)
+2026-12-06 19:48:06.766 P01 DETAIL: backup file /home/postgres/data/base/5/3256 (0B, 100.00%)
+2026-12-06 19:48:06.773 P01 DETAIL: backup file /home/postgres/data/base/5/3350 (0B, 100.00%)
+2026-12-06 19:48:06.780 P01 DETAIL: backup file /home/postgres/data/base/5/3381 (0B, 100.00%)
+2026-12-06 19:48:06.789 P01 DETAIL: backup file /home/postgres/data/base/5/3429 (0B, 100.00%)
+2026-12-06 19:48:06.796 P01 DETAIL: backup file /home/postgres/data/base/5/3430 (0B, 100.00%)
+2026-12-06 19:48:06.802 P01 DETAIL: backup file /home/postgres/data/base/5/3439 (0B, 100.00%)
+2026-12-06 19:48:06.809 P01 DETAIL: backup file /home/postgres/data/base/5/3466 (0B, 100.00%)
+2026-12-06 19:48:06.816 P01 DETAIL: backup file /home/postgres/data/base/5/3501 (0B, 100.00%)
+2026-12-06 19:48:06.822 P01 DETAIL: backup file /home/postgres/data/base/5/3576 (0B, 100.00%)
+2026-12-06 19:48:06.827 P01 DETAIL: backup file /home/postgres/data/base/5/3596 (0B, 100.00%)
+2026-12-06 19:48:06.834 P01 DETAIL: backup file /home/postgres/data/base/5/3598 (0B, 100.00%)
+2026-12-06 19:48:06.841 P01 DETAIL: backup file /home/postgres/data/base/5/4143 (0B, 100.00%)
+2026-12-06 19:48:06.852 P01 DETAIL: backup file /home/postgres/data/base/5/4145 (0B, 100.00%)
+2026-12-06 19:48:06.855 P01 DETAIL: backup file /home/postgres/data/base/5/4147 (0B, 100.00%)
+2026-12-06 19:48:06.863 P01 DETAIL: backup file /home/postgres/data/base/5/4149 (0B, 100.00%)
+2026-12-06 19:48:06.867 P01 DETAIL: backup file /home/postgres/data/base/5/4151 (0B, 100.00%)
+2026-12-06 19:48:06.871 P01 DETAIL: backup file /home/postgres/data/base/5/4153 (0B, 100.00%)
+2026-12-06 19:48:06.880 P01 DETAIL: backup file /home/postgres/data/base/5/4155 (0B, 100.00%)
+2026-12-06 19:48:06.886 P01 DETAIL: backup file /home/postgres/data/base/5/4157 (0B, 100.00%)
+2026-12-06 19:48:06.891 P01 DETAIL: backup file /home/postgres/data/base/5/4159 (0B, 100.00%)
+2026-12-06 19:48:06.897 P01 DETAIL: backup file /home/postgres/data/base/5/4163 (0B, 100.00%)
+2026-12-06 19:48:06.902 P01 DETAIL: backup file /home/postgres/data/base/5/4165 (0B, 100.00%)
+2026-12-06 19:48:06.905 P01 DETAIL: backup file /home/postgres/data/base/5/4167 (0B, 100.00%)
+2026-12-06 19:48:06.911 P01 DETAIL: backup file /home/postgres/data/base/5/4169 (0B, 100.00%)
+2026-12-06 19:48:06.918 P01 DETAIL: backup file /home/postgres/data/base/5/4171 (0B, 100.00%)
+2026-12-06 19:48:06.926 P01 DETAIL: backup file /home/postgres/data/base/5/4173 (0B, 100.00%)
+2026-12-06 19:48:06.930 P01 DETAIL: backup file /home/postgres/data/base/5/6102 (0B, 100.00%)
+2026-12-06 19:48:06.938 P01 DETAIL: backup file /home/postgres/data/base/5/6104 (0B, 100.00%)
+2026-12-06 19:48:06.945 P01 DETAIL: backup file /home/postgres/data/base/5/6106 (0B, 100.00%)
+2026-12-06 19:48:06.952 P01 DETAIL: backup file /home/postgres/data/base/5/6175 (0B, 100.00%)
+2026-12-06 19:48:06.959 P01 DETAIL: backup file /home/postgres/data/base/5/6228 (0B, 100.00%)
+2026-12-06 19:48:06.967 P01 DETAIL: backup file /home/postgres/data/base/5/6237 (0B, 100.00%)
+2026-12-06 19:48:06.974 P01 DETAIL: backup file /home/postgres/data/base/5/826 (0B, 100.00%)
+2026-12-06 19:48:06.981 P01 DETAIL: backup file /home/postgres/data/global/2846 (0B, 100.00%)
+2026-12-06 19:48:06.987 P01 DETAIL: backup file /home/postgres/data/global/2964 (0B, 100.00%)
+2026-12-06 19:48:06.993 P01 DETAIL: backup file /home/postgres/data/global/2966 (0B, 100.00%)
+2026-12-06 19:48:07.190 P01 DETAIL: backup file /home/postgres/data/global/3592 (0B, 100.00%)
+2026-12-06 19:48:07.212 P01 DETAIL: backup file /home/postgres/data/global/4060 (0B, 100.00%)
+2026-12-06 19:48:07.219 P01 DETAIL: backup file /home/postgres/data/global/4175 (0B, 100.00%)
+2026-12-06 19:48:07.225 P01 DETAIL: backup file /home/postgres/data/global/4177 (0B, 100.00%)
+2026-12-06 19:48:07.230 P01 DETAIL: backup file /home/postgres/data/global/4181 (0B, 100.00%)
+2026-12-06 19:48:07.237 P01 DETAIL: backup file /home/postgres/data/global/4183 (0B, 100.00%)
+2026-12-06 19:48:07.245 P01 DETAIL: backup file /home/postgres/data/global/4185 (0B, 100.00%)
+2026-12-06 19:48:07.251 P01 DETAIL: backup file /home/postgres/data/global/6000 (0B, 100.00%)
+2026-12-06 19:48:07.257 P01 DETAIL: backup file /home/postgres/data/global/6100 (0B, 100.00%)
+2026-12-06 19:48:07.264 P01 DETAIL: backup file /home/postgres/data/global/6243 (0B, 100.00%)
+2026-12-06 19:48:07.369 P01 DETAIL: backup file /home/postgres/data/global/6244 (0B, 100.00%)
+2026-12-06 19:48:07.379 P00   INFO: execute backup stop and wait for all WAL segments to archive
+2026-12-06 19:48:07.406 P00   INFO: backup stop archive = 0000000500000000000000C0, lsn = 0/C0000158
+2026-12-06 19:48:07.419 P00 DETAIL: wrote 'backup_label' file returned from backup stop function
+2026-12-06 19:48:07.419 P00   INFO: check archive for segment(s) 0000000500000000000000C0:0000000500000000000000C0
+2026-12-06 19:48:07.559 P00   INFO: new backup label = 20261206-194756F
+2026-12-06 19:48:07.670 P00   INFO: full backup size = 487.2MB, file total = 1300
+2026-12-06 19:48:07.671 P00   INFO: backup command end: completed successfully (11213ms)
