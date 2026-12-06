@@ -158,3 +158,73 @@ func TestRegression_SyslogWhateverThePackaging(t *testing.T) {
 		})
 	}
 }
+
+// syslogQueries maps each query ID of doc's SQL report to its count.
+func syslogQueries(doc map[string]any) map[string]float64 {
+	counts := map[string]float64{}
+	sp, _ := doc["sql_performance"].(map[string]any)
+	queries, _ := sp["queries"].([]any)
+	for _, q := range queries {
+		m := q.(map[string]any)
+		counts[m["id"].(string)] = m["count"].(float64)
+	}
+	return counts
+}
+
+// TestRegression_SyslogRealCaptures runs the real syslog captures of
+// testdata/syslog_real/ (stock Debian and Rocky servers, rsyslog and
+// syslog-ng). Each gives the same report plain, compressed and on stdin,
+// and the queries of the stderr log written during the same run, with
+// their IDs: rsyslog's #011 tab escape must not reach the query text. In
+// debian-rsyslog journald dropped a few messages on their way to rsyslog,
+// so its syslog queries need only be found in the stderr log.
+func TestRegression_SyslogRealCaptures(t *testing.T) {
+	captures := []struct {
+		name     string
+		complete bool
+	}{
+		{"debian-rsyslog", false},
+		{"debian-syslogng", true},
+		{"rocky-rsyslog", true},
+	}
+	for _, c := range captures {
+		t.Run(c.name, func(t *testing.T) {
+			dir := filepath.Join("testdata/syslog_real", c.name)
+			plain := filepath.Join(dir, "syslog.log")
+			data := mustRead(t, plain)
+			doc := runJSON(t, plain)
+			want := jsonOf(doc)
+
+			tmp := t.TempDir()
+			gz := filepath.Join(tmp, "syslog.log.gz")
+			zst := filepath.Join(tmp, "syslog.log.zst")
+			if err := os.WriteFile(gz, gzipBytes(t, data), 0o644); err != nil {
+				t.Fatal(err)
+			}
+			if err := os.WriteFile(zst, zstdBytes(t, data), 0o644); err != nil {
+				t.Fatal(err)
+			}
+			variants := map[string]map[string]any{
+				"gzip":  runJSON(t, gz),
+				"zstd":  runJSON(t, zst),
+				"stdin": runJSONWithStdin(t, data),
+			}
+			for variant, vdoc := range variants {
+				if got := jsonOf(vdoc); got != want {
+					t.Errorf("%s report differs from the plain file's", variant)
+				}
+			}
+
+			got := syslogQueries(doc)
+			ref := syslogQueries(runJSON(t, filepath.Join(dir, "stderr.log")))
+			for id, n := range got {
+				if ref[id] != n {
+					t.Errorf("query %s: %v in syslog, %v in stderr", id, n, ref[id])
+				}
+			}
+			if c.complete && len(got) != len(ref) {
+				t.Errorf("%d queries in syslog, %d in stderr", len(got), len(ref))
+			}
+		})
+	}
+}

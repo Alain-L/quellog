@@ -1,0 +1,6 @@
+FROM docker.io/library/debian:trixie
+RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
+    systemd systemd-sysv postgresql postgresql-contrib rsyslog && rm -rf /var/lib/apt/lists/*
+COPY logging.conf /etc/postgresql/17/main/conf.d/zz-logging.conf
+COPY workload.sh /usr/local/bin/
+CMD ["/sbin/init"]
