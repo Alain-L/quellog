@@ -84,16 +84,17 @@ func parseFiltersArg(args []js.Value, idx int) parser.LogFilters {
 // AggregateMetrics gives the WASM build the same parallel SQL analyzer
 // activation (>200 MB), the same StreamingAnalyzer state machine, and
 // frees us from maintaining a parallel analyzer-orchestration block.
-func parseAndAnalyze(files [][]byte, filters parser.LogFilters) string {
+func parseAndAnalyze(files [][]byte, names []string, filters parser.LogFilters) string {
 	t0 := time.Now()
 
 	// Each file is detected on its own head, as on the CLI: Patroni logs
-	// take their own track, one member per file, and the others feed the
-	// PostgreSQL pipeline one after the other.
-	var pgFiles, patroniFiles [][]byte
-	var formats []string
+	// take their own track, one member per file, pgBouncer logs theirs, one
+	// analyzer per file, and the others feed the PostgreSQL pipeline one
+	// after the other.
+	var pgFiles, patroniFiles, poolerFiles [][]byte
+	var formats, poolerNames []string
 	var size int
-	for _, data := range files {
+	for i, data := range files {
 		size += len(data)
 		format := parser.DetectFormatFromContent(string(data[:min(len(data), 32*1024)]))
 		switch format {
@@ -101,10 +102,13 @@ func parseAndAnalyze(files [][]byte, filters parser.LogFilters) string {
 			patroniFiles = append(patroniFiles, data)
 			continue
 		case "pgbouncer":
-			// This build carries no pooler analysis. Falling back to stderr
-			// would read a pooler log as a server one and render a
-			// plausible, wrong report instead of refusing it.
-			return `{"error": "pgBouncer logs are not supported in the browser demo; use the quellog command line"}`
+			poolerFiles = append(poolerFiles, data)
+			name := "pgbouncer.log"
+			if i < len(names) && names[i] != "" {
+				name = names[i]
+			}
+			poolerNames = append(poolerNames, name)
+			continue
 		case "":
 			format = "stderr"
 		}
@@ -141,6 +145,27 @@ func parseAndAnalyze(files [][]byte, filters parser.LogFilters) string {
 		patroni = analysis.AnalyzePatroniMembers(ctx, feeds, filters)
 	}
 
+	// The pooler track, as computePgBouncerMetrics on the CLI: only the time
+	// bounds apply, the attribute filters select PostgreSQL backends.
+	var pgb []analysis.PgBouncerMetrics
+	if len(poolerFiles) > 0 {
+		bounds := parser.LogFilters{BeginT: filters.BeginT, EndT: filters.EndT}
+		var parts []*analysis.PgBouncerAnalyzer
+		for i, data := range poolerFiles {
+			parser.ResetPgBouncerLineCounts()
+			raw := make(chan []parser.LogEntry, 64)
+			go func() {
+				parser.ParseFromBytesStream(data, "pgbouncer", raw)
+				close(raw)
+			}()
+			parts = append(parts, analysis.ConsumeInput(ctx, raw, bounds, poolerNames[i])...)
+		}
+		pgb = analysis.PgBouncerInstances(parts)
+		if len(pgFiles) == 0 && len(patroniFiles) == 0 {
+			return pgBouncerOnlyJSON(pgb, size, t0)
+		}
+	}
+
 	rawChan := make(chan []parser.LogEntry, 64)
 	var parseErr error
 	go func() {
@@ -171,11 +196,15 @@ func parseAndAnalyze(files [][]byte, filters parser.LogFilters) string {
 	if pgbr != nil {
 		pbr = pgbr.Finalize()
 	}
-	if metrics.Global.Count == 0 && len(pbr) > 0 && patroni == nil {
+	if metrics.Global.Count == 0 && len(pbr) > 0 && patroni == nil && len(pgb) == 0 {
 		return pgBackRestOnlyJSON(pbr, format, size, t0)
 	}
 
 	entries := metrics.Global.Count
+	for _, m := range pgb {
+		entries += m.Lines
+	}
+	metrics.PgBouncer = pgb
 	if patroni != nil {
 		patroni.CorrelatePostgres(metrics.Server.Timeline)
 		metrics.Patroni = patroni
@@ -188,7 +217,7 @@ func parseAndAnalyze(files [][]byte, filters parser.LogFilters) string {
 		Bytes:     int64(size),
 		ParseTime: output.FormatDurationMs(processingMs),
 	}
-	jsonStr, err := output.ExportJSONStringWithMeta(metrics, pbr, []string{"all"}, true, meta, true)
+	jsonStr, err := output.ExportJSONStringWithMeta(metrics, pbr, pgb, false, []string{"all"}, true, meta, true)
 	if err != nil {
 		return `{"error": "JSON export error: ` + err.Error() + `"}`
 	}
@@ -211,6 +240,29 @@ func pgBackRestOnlyJSON(pbr []analysis.PgBackRestMetrics, format string, size in
 	return jsonStr
 }
 
+// pgBouncerOnlyJSON returns the browser demo's report of a pure pgBouncer
+// run, as the CLI's: the pooler reports and no PostgreSQL section.
+func pgBouncerOnlyJSON(pgb []analysis.PgBouncerMetrics, size int, t0 time.Time) string {
+	if len(pgb) == 0 {
+		return `{"error": "no pgBouncer entries in the time window"}`
+	}
+	entries := 0
+	for _, m := range pgb {
+		entries += m.Lines
+	}
+	meta := &output.MetaInfo{
+		Format:    "pgbouncer",
+		Entries:   entries,
+		Bytes:     int64(size),
+		ParseTime: output.FormatDurationMs(time.Since(t0).Milliseconds()),
+	}
+	jsonStr, err := output.ExportJSONStringWithMeta(analysis.AggregatedMetrics{}, nil, pgb, true, []string{"all"}, true, meta, true)
+	if err != nil {
+		return `{"error": "JSON export error: ` + err.Error() + `"}`
+	}
+	return jsonStr
+}
+
 // splitAndAnalyze runs the same parse pipeline as parseAndAnalyze but, instead
 // of one aggregate, buckets the stream by interval (AggregateMetricsBySplit) and
 // returns the period-navigator payload — a JSON array of per-period blobs,
@@ -225,10 +277,8 @@ func splitAndAnalyze(data []byte, filters parser.LogFilters, interval time.Durat
 	}
 	format := parser.DetectFormatFromContent(string(data[:sampleSize]))
 	if format == "pgbouncer" {
-		// This build carries the PostgreSQL parsers only. Falling back to
-		// stderr would read a pooler log as a server one and render a
-		// plausible, wrong report instead of refusing it.
-		return `{"error": "pgBouncer logs are not supported in the browser demo; use the quellog command line"}`
+		// As on the CLI, periods split PostgreSQL's report only.
+		return `{"error": "Split periods are not supported with pgBouncer logs"}`
 	}
 	if format == "" {
 		format = "stderr"
@@ -320,12 +370,13 @@ func parseLog(this js.Value, args []js.Value) interface{} {
 	if len(content) == 0 {
 		return `{"error": "Empty input"}`
 	}
-	return parseAndAnalyze([][]byte{[]byte(content)}, parseFiltersArg(args, 1))
+	return parseAndAnalyze([][]byte{[]byte(content)}, nil, parseFiltersArg(args, 1))
 }
 
 // parseLogBytes accepts a Uint8Array directly instead of a string.
 // This reduces memory usage by avoiding the JS string → Go string conversion.
-// Usage from JS: quellogParseBytes(uint8Array, filtersJson)
+// Usage from JS: quellogParseBytes(uint8Array, filtersJson, namesJson), where
+// namesJson lists the files' names, which the pgBouncer report shows.
 func parseLogBytes(this js.Value, args []js.Value) interface{} {
 	if len(args) < 1 {
 		return `{"error": "No input provided"}`
@@ -343,16 +394,25 @@ func parseLogBytes(this js.Value, args []js.Value) interface{} {
 			arrays = append(arrays, input.Index(i))
 		}
 	}
+	var allNames, names []string
+	if len(args) > 2 && args[2].Type() == js.TypeString {
+		json.Unmarshal([]byte(args[2].String()), &allNames)
+	}
 	var files [][]byte
-	for _, a := range arrays {
+	for i, a := range arrays {
 		if n := a.Get("length").Int(); n > 0 {
 			data := make([]byte, n)
 			js.CopyBytesToGo(data, a)
 			files = append(files, data)
+			name := ""
+			if i < len(allNames) {
+				name = allNames[i]
+			}
+			names = append(names, name)
 		}
 	}
 	if len(files) == 0 {
 		return `{"error": "Empty input"}`
 	}
-	return parseAndAnalyze(files, parseFiltersArg(args, 1))
+	return parseAndAnalyze(files, names, parseFiltersArg(args, 1))
 }

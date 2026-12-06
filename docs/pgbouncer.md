@@ -305,7 +305,6 @@ Four bar charts: throughput, network I/O, timing and pool wait (three before pgB
 ## Limitations
 
 - `pool_mode` is not in the log: see [`pool_mode`](#pool_mode).
-- The browser demo refuses pgBouncer logs.
 - `syslog = 1` logs are not read. Such a file is rejected, and such an archive member is not read as a pooler log.
 - A pooler log cannot be read from standard input: give the file.
 - Grouping into poolers rests on the log alone. Two hosts' logs on the same address from different days read as one pooler restarted; a restart on another address reads as two poolers.

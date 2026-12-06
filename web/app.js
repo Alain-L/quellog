@@ -1,9 +1,9 @@
 // ES Module imports
 import { fmtBytes } from './js/utils.js';
 import {
-    wasmReady, currentFileContent, currentFileName, currentFileSize,
+    wasmReady, currentFileContent, currentFileName, currentFileNames, currentFileSize,
     charts, currentFilters,
-    setAnalysisData, setCurrentFileContent, setCurrentFileName, setCurrentFileSize,
+    setAnalysisData, setCurrentFileContent, setCurrentFileName, setCurrentFileNames, setCurrentFileSize,
     setOriginalDimensions, setAppliedFilters, clearAllCharts
 } from './js/state.js';
 import { initTheme, toggleTheme } from './js/theme.js';
@@ -116,7 +116,7 @@ async function processFile(files) {
         return;
     }
     await runAnalysis(() => Promise.all(files.map(async f => asBytes(await prepareContent(f)))),
-        `${files.length} files`, size);
+        `${files.length} files`, size, files.map(f => f.name));
 }
 
 // asBytes gives an archive's joined text the Uint8Array form of a plain log.
@@ -143,7 +143,7 @@ async function loadDemo(kind) {
         const files = window.DEMO_PATRONI || [];
         if (!files.length) { alert('No example log is bundled in this build.'); return; }
         await runAnalysis(() => files.map(f => unzstd(Uint8Array.from(atob(f.b64), c => c.charCodeAt(0)).buffer)),
-            `${files.length} files`, 0);
+            `${files.length} files`, 0, files.map(f => f.name));
         scrollToSection('patroni');
         return;
     }
@@ -173,7 +173,7 @@ function scrollToSection(id) {
 // bundled demo. getContent is an (async) producer returning either a
 // Uint8Array (fast quellogParseBytes path) or a string (archive path);
 // size is the on-disk byte count, or 0 to derive it from the content.
-async function runAnalysis(getContent, name, size) {
+async function runAnalysis(getContent, name, size, names = [name]) {
     showLoading(dropZone, loading, results);
     clearAllCharts();
     clearChartData();
@@ -199,6 +199,7 @@ async function runAnalysis(getContent, name, size) {
         // Store for re-filtering
         setCurrentFileContent(content);
         setCurrentFileName(name);
+        setCurrentFileNames(names);
         setCurrentFileSize(size || (Array.isArray(content) ? content.reduce((n, c) => n + c.byteLength, 0)
             : content instanceof Uint8Array ? content.byteLength : content.length));
         setOriginalDimensions(null);  // Reset for new file
@@ -216,7 +217,7 @@ async function runAnalysis(getContent, name, size) {
         // logs. Archive paths still pass a string.
         const parseStart = performance.now();
         const resultJson = byteContent(content)
-            ? quellogParseBytes(content)
+            ? quellogParseBytes(content, null, JSON.stringify(names))
             : quellogParse(content);
         const parseEnd = performance.now();
         const parseTimeMs = Math.round(parseEnd - parseStart);
@@ -518,7 +519,7 @@ window.applyFilters = async function() {
         // initial drop, see processFile.
         const parseStart = performance.now();
         const resultJson = byteContent(currentFileContent)
-            ? quellogParseBytes(currentFileContent, filtersJson)
+            ? quellogParseBytes(currentFileContent, filtersJson, JSON.stringify(currentFileNames))
             : quellogParse(currentFileContent, filtersJson);
         const parseEnd = performance.now();
         const parseTimeMs = Math.round(parseEnd - parseStart);
