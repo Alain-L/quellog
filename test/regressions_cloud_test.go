@@ -15,10 +15,10 @@ import (
 // (introduced when the mmap path was dropped in aa0e769) was stripping
 // the timestamp from these lines, causing partial or total parse failure.
 //
-// The fixtures here are inline so the suite has zero external dependencies
-// — the original test/testdata/cloud/ directory is gitignored as
-// developer-local material. Keep the fixtures > 10 lines so they trigger
-// StderrParser.detectPrefixStructure (the path the bug lives in).
+// The fixtures here are inline, hand-written in each provider's format;
+// the real captures of test/testdata/cloud/ are run further down. Keep the
+// fixtures > 10 lines so they trigger StderrParser.detectPrefixStructure
+// (the path the bug lives in).
 
 // writeFixture writes content to a t.TempDir() file and returns the path.
 func writeFixture(t *testing.T, name, content string) string {
@@ -123,5 +123,72 @@ func TestRegression_AzurePostgresFormat(t *testing.T) {
 	}
 	if start, _ := summary["start_date"].(string); start != "2024-01-15 10:00:01" {
 		t.Errorf("summary.start_date = %q, want %q", start, "2024-01-15 10:00:01")
+	}
+}
+
+// eventCounts maps each severity of doc's events section to its count.
+func eventCounts(doc map[string]any) map[string]float64 {
+	counts := map[string]float64{}
+	events, _ := doc["events"].([]any)
+	for _, e := range events {
+		m := e.(map[string]any)
+		counts[m["type"].(string)] = m["count"].(float64)
+	}
+	return counts
+}
+
+// numberAt returns the number at section.key of doc, 0 when absent.
+func numberAt(doc map[string]any, section, key string) float64 {
+	m, _ := doc[section].(map[string]any)
+	n, _ := m[key].(float64)
+	return n
+}
+
+// TestRegression_RealCloudCaptures pins the reports of the real cloud
+// captures of testdata/cloud/: an RDS night, RDS samples in each log
+// format, and an hour of Cloud SQL both as its log lines and as a Cloud
+// Logging export.
+func TestRegression_RealCloudCaptures(t *testing.T) {
+	cases := []struct {
+		file                        string
+		queries, errors, checkpoint float64
+	}{
+		{"rds_overnight.log", 969, 210, 97},
+		{"rds_sample.log", 0, 0, 11},
+		{"rds_sample.csv", 0, 0, 2},
+		{"rds_sample.json", 0, 0, 3},
+		{"cloudsql.log", 182, 30, 12},
+		{"cloudsql.json", 182, 30, 12},
+	}
+	for _, c := range cases {
+		t.Run(c.file, func(t *testing.T) {
+			doc := runJSON(t, filepath.Join("testdata/cloud", c.file))
+			if got := numberAt(doc, "sql_performance", "total_queries_parsed"); got != c.queries {
+				t.Errorf("queries = %v, want %v", got, c.queries)
+			}
+			if got := eventCounts(doc)["ERROR"]; got != c.errors {
+				t.Errorf("errors = %v, want %v", got, c.errors)
+			}
+			if got := numberAt(doc, "checkpoints", "total_checkpoints"); got != c.checkpoint {
+				t.Errorf("checkpoints = %v, want %v", got, c.checkpoint)
+			}
+		})
+	}
+}
+
+// TestRegression_CloudSQLExportsAgree pins that the same Cloud SQL hour
+// gives the same queries and events read from its log lines or from its
+// Cloud Logging JSON export.
+func TestRegression_CloudSQLExportsAgree(t *testing.T) {
+	text := runJSON(t, "testdata/cloud/cloudsql.log")
+	export := runJSON(t, "testdata/cloud/cloudsql.json")
+	if len(syslogQueries(text)) == 0 {
+		t.Fatal("no query read from cloudsql.log")
+	}
+	if a, b := jsonOf(syslogQueries(text)), jsonOf(syslogQueries(export)); a != b {
+		t.Errorf("queries differ:\n log:  %s\n json: %s", a, b)
+	}
+	if a, b := jsonOf(eventCounts(text)), jsonOf(eventCounts(export)); a != b {
+		t.Errorf("events differ: log %s, json %s", a, b)
 	}
 }
