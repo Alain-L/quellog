@@ -288,6 +288,11 @@ func parseSyslogReader(r io.Reader, format SyslogFormat, out chan<- []LogEntry) 
 		if len(lineBytes) == 0 {
 			continue
 		}
+		// rsyslog escapes a tab as #011: restore it, as syslog-ng writes
+		// it, or the marker stays in the query text and its normalization.
+		if bytes.Contains(lineBytes, []byte(syslogTabMarker)) {
+			lineBytes = bytes.ReplaceAll(lineBytes, []byte(syslogTabMarker), []byte{'\t'})
+		}
 		lineStr := string(lineBytes)
 		_, message, ok := parseLine(lineStr)
 		if !ok {

@@ -9,6 +9,7 @@ All notable changes to this project will be documented in this file.
 - **No connection count with `--dbname`, `--dbuser` or `--appname`**: PostgreSQL logs `connection received` before it knows the database, user or application (`db=[unknown]`), so the filter dropped it and the connection report was missing (no CONNECTIONS & SESSIONS section in text, "No data available" in HTML). The line is now kept when a later line of the same session passes the filter (#7).
 
 - **Syslog logs lost most of their queries when compressed, piped or opened in the browser demo**: a `.gz` or `.zst` syslog log, one read from standard input, or one dropped on the demo page was read line by line, so the lines PostgreSQL numbers `[N-2]`, `[N-3]`… were not joined back to their message, and a query whose text starts on such a line was lost (181 queries instead of 1385 on a test log). These inputs now reassemble the message per process, as a plain file does, and give the same report.
+- **rsyslog's `#011` in query texts**: rsyslog, the default syslog daemon of Debian and Red Hat, writes the tab that indents a multi-line query as `#011`. It stayed in the query text, so `select abalance, #011 bid` was reported apart from the same query read from the stderr or CSV log, under another ID, and a query starting on a new line was filed under no type. The tab is now restored, and real captures from stock Debian and Rocky servers are part of the tests.
 
 ### Performance
 - **Database, user and application filters are faster in the browser demo**: 3 to 10% on the logs measured.
