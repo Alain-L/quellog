@@ -92,7 +92,7 @@ func parseAndAnalyze(files [][]byte, names []string, filters parser.LogFilters) 
 	// analyzer per file, and the others feed the PostgreSQL pipeline one
 	// after the other.
 	var pgFiles, patroniFiles, poolerFiles [][]byte
-	var formats, poolerNames []string
+	var formats, pgNames, poolerNames []string
 	var size int
 	for i, data := range files {
 		size += len(data)
@@ -114,6 +114,11 @@ func parseAndAnalyze(files [][]byte, names []string, filters parser.LogFilters) 
 		}
 		pgFiles = append(pgFiles, data)
 		formats = append(formats, format)
+		name := ""
+		if i < len(names) {
+			name = names[i]
+		}
+		pgNames = append(pgNames, name)
 	}
 	format := "stderr"
 	if len(formats) > 0 {
@@ -170,6 +175,11 @@ func parseAndAnalyze(files [][]byte, names []string, filters parser.LogFilters) 
 	var parseErr error
 	go func() {
 		for i, data := range pgFiles {
+			// As on the CLI, each named file starts with a marker: the
+			// pgBackRest observer names its stanza and its files after it.
+			if pgNames[i] != "" {
+				rawChan <- []parser.LogEntry{parser.PgBackRestSourceMarker(pgNames[i], false)}
+			}
 			if err := parser.ParseFromBytesStream(data, formats[i], rawChan); err != nil && parseErr == nil {
 				parseErr = err
 			}
