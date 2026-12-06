@@ -1,0 +1,121 @@
+-------------------PROCESS START-------------------
+2026-12-06 19:41:19.069 P00   INFO: archive-push:async command begin 2.60.1: [/home/postgres/data/pg_wal] --archive-async --archive-push-queue-max=16MB --exec-id=706-a59af91a --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-06 19:41:19.069 P00   INFO: push 1 WAL file(s) to archive: 00000001000000000000008F
+2026-12-06 19:41:19.084 P00  ERROR: [103]: unable to find a valid repository:
+                                    repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:41:19.084 P00   INFO: archive-push:async command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:41:20.185 P00   INFO: archive-push:async command begin 2.60.1: [/home/postgres/data/pg_wal] --archive-async --archive-push-queue-max=16MB --exec-id=711-8f66f241 --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-06 19:41:20.185 P00   INFO: push 5 WAL file(s) to archive: 00000001000000000000008F...000000010000000000000093
+2026-12-06 19:41:20.194 P00   WARN: dropped WAL file '00000001000000000000008F' because archive queue exceeded 16MB
+2026-12-06 19:41:20.202 P00   WARN: dropped WAL file '000000010000000000000090' because archive queue exceeded 16MB
+2026-12-06 19:41:20.210 P00   WARN: dropped WAL file '000000010000000000000091' because archive queue exceeded 16MB
+2026-12-06 19:41:20.218 P00   WARN: dropped WAL file '000000010000000000000092' because archive queue exceeded 16MB
+2026-12-06 19:41:20.224 P00   WARN: dropped WAL file '000000010000000000000093' because archive queue exceeded 16MB
+2026-12-06 19:41:20.224 P00   INFO: archive-push:async command end: completed successfully (39ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:41:40.221 P00   INFO: archive-push:async command begin 2.60.1: [/home/postgres/data/pg_wal] --archive-async --archive-push-queue-max=16MB --exec-id=730-98a778a4 --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-06 19:41:40.222 P00   INFO: push 1 WAL file(s) to archive: 000000010000000000000094
+2026-12-06 19:41:40.242 P00  ERROR: [103]: unable to find a valid repository:
+                                    repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:41:40.242 P00   INFO: archive-push:async command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:41:41.336 P00   INFO: archive-push:async command begin 2.60.1: [/home/postgres/data/pg_wal] --archive-async --archive-push-queue-max=16MB --exec-id=736-041ac490 --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-06 19:41:41.336 P00   INFO: push 6 WAL file(s) to archive: 000000010000000000000094...000000010000000000000099
+2026-12-06 19:41:41.344 P00   WARN: dropped WAL file '000000010000000000000094' because archive queue exceeded 16MB
+2026-12-06 19:41:41.350 P00   WARN: dropped WAL file '000000010000000000000095' because archive queue exceeded 16MB
+2026-12-06 19:41:41.357 P00   WARN: dropped WAL file '000000010000000000000096' because archive queue exceeded 16MB
+2026-12-06 19:41:41.363 P00   WARN: dropped WAL file '000000010000000000000097' because archive queue exceeded 16MB
+2026-12-06 19:41:41.370 P00   WARN: dropped WAL file '000000010000000000000098' because archive queue exceeded 16MB
+2026-12-06 19:41:41.376 P00   WARN: dropped WAL file '000000010000000000000099' because archive queue exceeded 16MB
+2026-12-06 19:41:41.376 P00   INFO: archive-push:async command end: completed successfully (41ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:41:43.997 P00   INFO: archive-push:async command begin 2.60.1: [/home/postgres/data/pg_wal] --archive-async --archive-push-queue-max=16MB --exec-id=751-87ca6916 --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-06 19:41:43.997 P00   INFO: push 1 WAL file(s) to archive: 00000001000000000000009A
+2026-12-06 19:41:44.026 P00  ERROR: [103]: unable to find a valid repository:
+                                    repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:41:44.026 P00   INFO: archive-push:async command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:41:45.112 P00   INFO: archive-push:async command begin 2.60.1: [/home/postgres/data/pg_wal] --archive-async --archive-push-queue-max=16MB --exec-id=755-97ab0982 --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-06 19:41:45.112 P00   INFO: push 2 WAL file(s) to archive: 00000001000000000000009A...00000001000000000000009B
+2026-12-06 19:41:45.129 P00   WARN: dropped WAL file '00000001000000000000009A' because archive queue exceeded 16MB
+2026-12-06 19:41:45.142 P00   WARN: dropped WAL file '00000001000000000000009B' because archive queue exceeded 16MB
+2026-12-06 19:41:45.142 P00   INFO: archive-push:async command end: completed successfully (31ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:41:46.415 P00   INFO: archive-push:async command begin 2.60.1: [/home/postgres/data/pg_wal] --archive-async --archive-push-queue-max=16MB --exec-id=761-b31419cb --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-06 19:41:46.416 P00   INFO: push 1 WAL file(s) to archive: 00000001000000000000009C
+2026-12-06 19:41:46.448 P00  ERROR: [103]: unable to find a valid repository:
+                                    repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:41:46.448 P00   INFO: archive-push:async command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:41:47.531 P00   INFO: archive-push:async command begin 2.60.1: [/home/postgres/data/pg_wal] --archive-async --archive-push-queue-max=16MB --exec-id=765-dfdacc45 --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-06 19:41:47.532 P00   INFO: push 1 WAL file(s) to archive: 00000001000000000000009C
+2026-12-06 19:41:47.546 P00  ERROR: [103]: unable to find a valid repository:
+                                    repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:41:47.546 P00   INFO: archive-push:async command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:41:48.646 P00   INFO: archive-push:async command begin 2.60.1: [/home/postgres/data/pg_wal] --archive-async --archive-push-queue-max=16MB --exec-id=770-96cd9581 --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-06 19:41:48.647 P00   INFO: push 2 WAL file(s) to archive: 00000001000000000000009C...00000001000000000000009D
+2026-12-06 19:41:48.656 P00   WARN: dropped WAL file '00000001000000000000009C' because archive queue exceeded 16MB
+2026-12-06 19:41:48.665 P00   WARN: dropped WAL file '00000001000000000000009D' because archive queue exceeded 16MB
+2026-12-06 19:41:48.665 P00   INFO: archive-push:async command end: completed successfully (19ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:42:01.569 P00   INFO: archive-push:async command begin 2.60.1: [/home/postgres/data/pg_wal] --archive-async --archive-push-queue-max=16MB --exec-id=781-4ed22796 --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-06 19:42:01.570 P00   INFO: push 1 WAL file(s) to archive: 00000001000000000000009E
+2026-12-06 19:42:01.635 P00  ERROR: [103]: unable to find a valid repository:
+                                    repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:42:01.635 P00   INFO: archive-push:async command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:42:02.684 P00   INFO: archive-push:async command begin 2.60.1: [/home/postgres/data/pg_wal] --archive-async --archive-push-queue-max=16MB --exec-id=786-0cd66e4d --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-06 19:42:02.684 P00   INFO: push 4 WAL file(s) to archive: 00000001000000000000009E...0000000100000000000000A1
+2026-12-06 19:42:02.694 P00   WARN: dropped WAL file '00000001000000000000009E' because archive queue exceeded 16MB
+2026-12-06 19:42:02.702 P00   WARN: dropped WAL file '00000001000000000000009F' because archive queue exceeded 16MB
+2026-12-06 19:42:02.708 P00   WARN: dropped WAL file '0000000100000000000000A0' because archive queue exceeded 16MB
+2026-12-06 19:42:02.715 P00   WARN: dropped WAL file '0000000100000000000000A1' because archive queue exceeded 16MB
+2026-12-06 19:42:02.715 P00   INFO: archive-push:async command end: completed successfully (32ms)

@@ -1,0 +1,807 @@
+2026-12-06 19:34:54,450 INFO: Using default value thread_stack_size = 524288
+2026-12-06 19:34:54,458 INFO: Patroni global thread_pool_size = 5
+2026-12-06 19:34:54,534 INFO: Selected new etcd server http://etcd3:2379
+2026-12-06 19:34:54,543 INFO: No PostgreSQL configuration items changed, nothing to reload.
+2026-12-06 19:34:54,544 INFO: REST API thread_pool_size = 5
+2026-12-06 19:34:54,592 INFO: Lock owner: None; I am pg1
+2026-12-06 19:34:54,685 INFO: trying to bootstrap a new cluster
+2026-12-06 19:34:58,445 INFO: postmaster pid=47
+2026-12-06 19:34:58,648 INFO: establishing a new patroni heartbeat connection to postgres
+2026-12-06 19:34:58,654 INFO: establishing a new patroni restapi connection to postgres
+2026-12-06 19:34:59,566 INFO: running post_bootstrap
+2026-12-06 19:34:59,765 INFO: initialized a new cluster
+2026-12-06 19:34:59,862 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:35:10,015 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:35:18,565 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:35:18,567 INFO: Changed max_slot_wal_keep_size from '-1MB' to '64MB'
+2026-12-06 19:35:18,568 INFO: Changed max_standby_streaming_delay from '30s' to '5s'
+2026-12-06 19:35:18,568 INFO: Changed shared_preload_libraries from '' to 'auto_explain' (restart might be required)
+2026-12-06 19:35:18,568 INFO: Changed work_mem from '4MB' to '2MB'
+2026-12-06 19:35:18,568 INFO: Changed auto_explain.log_min_duration from 'None' to '80ms'
+2026-12-06 19:35:18,568 INFO: Changed auto_explain.log_analyze from 'None' to 'on'
+2026-12-06 19:35:18,568 INFO: Changed auto_explain.log_format from 'None' to 'text'
+2026-12-06 19:35:18,568 INFO: Reloading PostgreSQL configuration.
+2026-12-06 19:35:28,577 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:35:33,979 INFO: Lock owner: pg1; I am pg1
+2026-12-06 19:35:35,147 INFO: closed patroni connections to postgres
+2026-12-06 19:35:35,428 INFO: postmaster pid=126
+2026-12-06 19:35:36,456 INFO: Lock owner: pg1; I am pg1
+2026-12-06 19:35:36,456 INFO: establishing a new patroni heartbeat connection to postgres
+2026-12-06 19:35:36,706 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:35:41,773 INFO: establishing a new patroni restapi connection to postgres
+2026-12-06 19:35:46,549 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:35:56,597 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:36:06,598 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:36:16,603 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:36:22,895 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:36:22,899 INFO: Changed auto_explain.log_format from 'text' to 'json'
+2026-12-06 19:36:22,900 INFO: Reloading PostgreSQL configuration.
+2026-12-06 19:36:32,929 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:36:42,937 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:36:52,936 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:37:02,946 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:37:12,934 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:37:22,929 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:37:32,930 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:37:42,933 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:37:52,933 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:38:02,929 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:38:12,924 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:38:22,929 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:38:32,933 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:38:42,932 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:38:52,965 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:39:02,937 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:39:13,032 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:39:22,936 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:39:32,934 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:39:42,932 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:39:52,834 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:40:02,878 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:40:12,834 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:40:22,834 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:40:32,834 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:40:42,959 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:40:52,929 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:41:02,936 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:41:12,959 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:41:22,948 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:41:32,932 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:41:42,930 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:41:52,929 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:42:02,929 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:42:12,939 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:42:22,834 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:42:32,834 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:42:42,930 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:42:52,789 INFO: Lock owner: pg1; I am pg1
+2026-12-06 19:42:52,929 INFO: establishing a new patroni heartbeat connection to postgres
+2026-12-06 19:42:53,040 INFO: Trying to drop replication slot 'pg3' with wal_status=lost
+2026-12-06 19:42:53,050 INFO: Dropped replication slot 'pg3'
+2026-12-06 19:42:53,117 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:43:02,883 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:43:12,789 INFO: Lock owner: pg1; I am pg1
+2026-12-06 19:43:13,439 INFO: establishing a new patroni heartbeat connection to postgres
+2026-12-06 19:43:13,585 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:43:22,835 INFO: no action. I am (pg1), the leader with the lock
+2026-12-06 19:43:23,020 ERROR: get_postgresql_status
+Traceback (most recent call last):
+  File "/opt/patroni/lib/python3.13/site-packages/patroni/postgresql/connection.py", line 77, in query
+    cursor.execute(sql.encode('utf-8'), params or None)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/patroni/lib/python3.13/site-packages/psycopg/cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/patroni/lib/python3.13/site-packages/patroni/api.py", line 1395, in get_postgresql_status
+    row = self.query(stmt.format(postgresql.wal_name, postgresql.lsn_name,
+          ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                 postgresql.wal_flush), retry=retry)[0]
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/patroni/lib/python3.13/site-packages/patroni/api.py", line 1324, in query
+    return self.server.query(sql, *params)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/opt/patroni/lib/python3.13/site-packages/patroni/api.py", line 1563, in query
+    return connection.query(sql, *params)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/opt/patroni/lib/python3.13/site-packages/patroni/postgresql/connection.py", line 88, in query
+    raise PostgresConnectionException('connection problems') from exc
+patroni.exceptions.PostgresConnectionException: connection problems
+2026-12-06 19:43:23,439 INFO: received switchover request with leader=pg1 candidate=pg2 scheduled_at=None
+2026-12-06 19:43:23,442 INFO: Got response from pg2 http://pg2:8008/patroni: {"state": "running", "postmaster_start_time": "2026-12-06 19:35:38.071716+00:00", "role": "replica", "server_version": 170012, "xlog": {"received_location": 2751463816, "replayed_location": 2751463816, "replayed_timestamp": "2026-12-06 19:42:05.014231+00:00", "paused": false}, "timeline": 1, "replication_state": "streaming", "dcs_last_seen": 1796586193, "database_system_identifier": "7716276803255021604", "patroni": {"version": "4.1.5", "scope": "main", "name": "pg2"}}
+2026-12-06 19:43:23,583 INFO: Got response from pg2 http://pg2:8008/patroni: {"state": "running", "postmaster_start_time": "2026-12-06 19:35:38.071716+00:00", "role": "replica", "server_version": 170012, "xlog": {"received_location": 2751463816, "replayed_location": 2751463816, "replayed_timestamp": "2026-12-06 19:42:05.014231+00:00", "paused": false}, "timeline": 1, "replication_state": "streaming", "dcs_last_seen": 1796586203, "database_system_identifier": "7716276803255021604", "patroni": {"version": "4.1.5", "scope": "main", "name": "pg2"}}
+2026-12-06 19:43:23,491 INFO: Lock owner: pg1; I am pg1
+2026-12-06 19:43:23,632 INFO: switchover: demoting myself
+2026-12-06 19:43:23,633 INFO: Demoting self (graceful)
+2026-12-06 19:43:24,883 INFO: Leader key released
+2026-12-06 19:43:24,884 INFO: Lock owner: None; I am pg1
+2026-12-06 19:43:24,884 INFO: not healthy enough for leader race
+2026-12-06 19:43:24,884 INFO: switchover: demote in progress
+2026-12-06 19:43:24,929 INFO: Lock owner: pg2; I am pg1
+2026-12-06 19:43:24,974 INFO: switchover: demote in progress
+2026-12-06 19:43:26,132 INFO: Lock owner: pg2; I am pg1
+2026-12-06 19:43:26,174 INFO: switchover: demote in progress
+2026-12-06 19:43:26,324 INFO: Lock owner: pg2; I am pg1
+2026-12-06 19:43:26,366 INFO: switchover: demote in progress
+2026-12-06 19:43:26,885 INFO: Local timeline=1 lsn=0/A5000028
+2026-12-06 19:43:26,898 INFO: primary_timeline=2
+2026-12-06 19:43:26,899 INFO: primary: history=1	0/A50000A0	no recovery target specified
+2026-12-06 19:43:26,899 INFO: closed patroni connections to postgres
+2026-12-06 19:43:27,184 INFO: postmaster pid=872
+2026-12-06 19:43:28,208 INFO: Lock owner: pg2; I am pg1
+2026-12-06 19:43:28,208 INFO: establishing a new patroni heartbeat connection to postgres
+2026-12-06 19:43:28,310 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-06 19:43:36,431 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-06 19:43:42,528 INFO: PAUSE: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-06 19:43:42,531 INFO: No PostgreSQL configuration items changed, nothing to reload.
+2026-12-06 19:43:42,582 INFO: PAUSE: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-06 19:43:52,636 INFO: PAUSE: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-06 19:43:59,092 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-06 19:43:59,095 INFO: No PostgreSQL configuration items changed, nothing to reload.
+2026-12-06 19:44:00,237 INFO: establishing a new patroni restapi connection to postgres
+2026-12-06 19:44:00,911 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-06 19:44:00,914 INFO: No PostgreSQL configuration items changed, nothing to reload.
+2026-12-06 19:44:00,966 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-06 19:44:11,003 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-06 19:44:21,455 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-06 19:44:31,507 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-06 19:44:41,454 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-06 19:44:51,194 INFO: following a different leader because i am not the healthiest node
+2026-12-06 19:44:55,238 INFO: Lock owner: pg3; I am pg1
+2026-12-06 19:44:55,242 INFO: Local timeline=2 lsn=0/A7000C28
+2026-12-06 19:44:55,294 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:44:56,444 INFO: Lock owner: pg3; I am pg1
+2026-12-06 19:44:56,451 INFO: Local timeline=3 lsn=0/A7000D68
+2026-12-06 19:44:56,545 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:45:06,434 INFO: Lock owner: pg3; I am pg1
+2026-12-06 19:45:06,437 INFO: Local timeline=3 lsn=0/A7000D90
+2026-12-06 19:45:06,447 INFO: primary_timeline=3
+2026-12-06 19:45:06,581 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:45:12,219 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:45:12,221 INFO: No PostgreSQL configuration items changed, nothing to reload.
+2026-12-06 19:45:12,310 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:45:22,408 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:45:32,314 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:45:34,025 ERROR: watchprefix failed: <Unavailable error: 'error reading from server: EOF', code: 14>
+2026-12-06 19:45:34,026 ERROR: Request to server http://etcd3:2379 failed: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/kv/range (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: [Errno 111] Connection refused"))')
+2026-12-06 19:45:34,026 INFO: Reconnection allowed, looking for another server.
+2026-12-06 19:45:34,026 INFO: Retrying on http://etcd2:2379
+2026-12-06 19:45:35,695 ERROR: Request to server http://etcd2:2379 failed: MaxRetryError("HTTPConnectionPool(host='etcd2', port=2379): Max retries exceeded with url: /v3/kv/range (Caused by ConnectTimeoutError(<HTTPConnection(host='etcd2', port=2379) at 0x7f6cdf5f5ba0>, 'Connection to etcd2 timed out. (connect timeout=1.6666666666666667)'))")
+2026-12-06 19:45:35,695 INFO: Reconnection allowed, looking for another server.
+2026-12-06 19:45:35,695 INFO: Retrying on http://etcd1:2379
+2026-12-06 19:45:37,365 ERROR: Request to server http://etcd1:2379 failed: MaxRetryError("HTTPConnectionPool(host='etcd1', port=2379): Max retries exceeded with url: /v3/kv/range (Caused by ConnectTimeoutError(<HTTPConnection(host='etcd1', port=2379) at 0x7f6cdf17f650>, 'Connection to etcd1 timed out. (connect timeout=1.6666666666666667)'))")
+2026-12-06 19:45:37,365 INFO: Reconnection allowed, looking for another server.
+2026-12-06 19:45:37,367 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:37,367 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:37,368 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:37,368 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:37,369 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:37,369 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:37,741 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:37,741 ERROR: Request to server http://etcd3:2379 failed: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/kv/range (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:37,741 INFO: Reconnection allowed, looking for another server.
+2026-12-06 19:45:37,741 INFO: Retrying on http://etcd2:2379
+2026-12-06 19:45:37,744 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:37,744 ERROR: Request to server http://etcd2:2379 failed: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/kv/range (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:37,744 INFO: Reconnection allowed, looking for another server.
+2026-12-06 19:45:37,744 INFO: Retrying on http://etcd1:2379
+2026-12-06 19:45:37,745 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:37,745 ERROR: Request to server http://etcd1:2379 failed: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/kv/range (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:37,745 INFO: Reconnection allowed, looking for another server.
+2026-12-06 19:45:37,746 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:37,746 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:37,747 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:37,747 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:37,748 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:37,748 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:38,210 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:38,210 ERROR: Request to server http://etcd3:2379 failed: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/kv/range (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:38,210 INFO: Reconnection allowed, looking for another server.
+2026-12-06 19:45:38,210 INFO: Retrying on http://etcd2:2379
+2026-12-06 19:45:38,211 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:38,211 ERROR: Request to server http://etcd2:2379 failed: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/kv/range (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:38,211 INFO: Reconnection allowed, looking for another server.
+2026-12-06 19:45:38,211 INFO: Retrying on http://etcd1:2379
+2026-12-06 19:45:38,212 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:38,212 ERROR: Request to server http://etcd1:2379 failed: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/kv/range (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:38,212 INFO: Reconnection allowed, looking for another server.
+2026-12-06 19:45:38,213 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:38,213 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:38,214 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:38,214 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:38,215 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:38,215 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:39,407 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:39,407 ERROR: Request to server http://etcd3:2379 failed: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/kv/range (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:39,407 INFO: Reconnection allowed, looking for another server.
+2026-12-06 19:45:39,407 INFO: Retrying on http://etcd2:2379
+2026-12-06 19:45:39,408 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:39,408 ERROR: Request to server http://etcd2:2379 failed: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/kv/range (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:39,408 INFO: Reconnection allowed, looking for another server.
+2026-12-06 19:45:39,408 INFO: Retrying on http://etcd1:2379
+2026-12-06 19:45:39,409 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:39,409 ERROR: Request to server http://etcd1:2379 failed: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/kv/range (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:39,409 INFO: Reconnection allowed, looking for another server.
+2026-12-06 19:45:39,410 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:39,410 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:39,411 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:39,411 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:39,411 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:39,411 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:40,713 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:40,713 ERROR: Request to server http://etcd3:2379 failed: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/kv/range (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:40,713 INFO: Reconnection allowed, looking for another server.
+2026-12-06 19:45:40,713 INFO: Retrying on http://etcd2:2379
+2026-12-06 19:45:40,714 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:40,714 ERROR: Request to server http://etcd2:2379 failed: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/kv/range (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:40,715 INFO: Reconnection allowed, looking for another server.
+2026-12-06 19:45:40,715 INFO: Retrying on http://etcd1:2379
+2026-12-06 19:45:40,715 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:40,715 ERROR: Request to server http://etcd1:2379 failed: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/kv/range (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:40,715 INFO: Reconnection allowed, looking for another server.
+2026-12-06 19:45:40,716 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:40,717 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:40,717 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:40,717 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:40,719 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:40,719 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:42,521 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:42,521 ERROR: Request to server http://etcd3:2379 failed: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/kv/range (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:42,521 INFO: Reconnection allowed, looking for another server.
+2026-12-06 19:45:42,522 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:42,522 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:42,523 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:42,523 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:42,524 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:42,524 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:42,524 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:45:43,526 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:43,526 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:43,527 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:43,527 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:43,527 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:43,528 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:43,528 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:45:44,530 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:44,530 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:44,531 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:44,531 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:44,532 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:44,532 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:44,532 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:45:45,536 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:45,537 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:45,538 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:45,538 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:45,539 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:45,540 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:45,540 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:45:46,542 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:46,542 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:46,543 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:46,543 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:46,543 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:46,544 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:46,544 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:45:47,545 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:47,546 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:47,547 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:47,547 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:47,548 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:47,548 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:47,548 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:45:48,552 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:48,552 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:48,553 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:48,553 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:48,554 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:48,554 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:48,554 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:45:49,556 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:49,556 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:49,557 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:49,557 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:49,558 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:49,559 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:49,559 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:45:50,561 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:50,561 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:50,562 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:50,562 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:50,563 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:50,563 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:50,563 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:45:51,565 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:51,565 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:51,566 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:51,566 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:51,566 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:51,566 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:51,566 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:45:52,569 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:52,569 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:52,570 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:52,570 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:52,571 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:52,571 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:52,571 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:45:52,722 ERROR: get_cluster
+Traceback (most recent call last):
+  File "/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py", line 938, in _load_cluster
+    cluster = loader(path)
+  File "/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py", line 914, in _postgresql_cluster_loader
+    for node in self._client.get_cluster(path)
+                ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py", line 736, in get_cluster
+    self._wait_cache(self.read_timeout)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py", line 730, in _wait_cache
+    raise RetryFailedError('Exceeded retry deadline')
+patroni.utils.RetryFailedError: Exceeded retry deadline
+2026-12-06 19:45:52,723 ERROR: Error communicating with DCS
+2026-12-06 19:45:52,724 INFO: DCS is not accessible
+2026-12-06 19:45:52,725 WARNING: Loop time exceeded, rescheduling immediately.
+2026-12-06 19:45:53,573 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:53,573 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:53,574 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:53,574 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:53,575 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:53,575 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:53,575 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:45:54,579 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:54,579 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:54,580 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:54,580 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:54,581 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:54,581 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:54,581 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:45:55,584 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:55,584 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:55,585 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:55,585 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:55,586 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:55,586 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:55,586 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:45:56,588 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:56,588 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:56,589 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:56,589 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:56,590 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:56,590 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:56,590 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:45:57,592 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:57,593 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:57,594 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:57,594 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:57,594 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:57,594 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:57,594 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:45:58,597 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:58,598 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:58,599 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:58,599 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:58,600 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:58,600 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:58,600 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:45:59,601 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:59,601 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:59,602 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:59,602 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:59,603 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:45:59,603 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:45:59,603 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:00,605 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:00,605 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:00,606 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:00,606 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:00,607 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:00,607 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:00,607 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:01,609 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:01,609 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:01,610 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:01,611 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:01,611 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:01,612 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:01,612 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:02,614 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:02,614 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:02,615 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:02,615 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:02,616 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:02,616 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:02,616 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:02,725 ERROR: Exceeded retry deadline
+2026-12-06 19:46:02,725 ERROR: Error communicating with DCS
+2026-12-06 19:46:02,726 INFO: DCS is not accessible
+2026-12-06 19:46:02,727 WARNING: Loop time exceeded, rescheduling immediately.
+2026-12-06 19:46:03,618 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:03,618 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:03,619 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:03,619 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:03,620 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:03,620 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:03,620 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:04,622 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:04,622 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:04,622 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:04,623 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:04,623 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:04,623 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:04,623 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:05,625 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:05,626 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:05,626 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:05,626 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:05,627 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:05,627 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:05,627 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:06,629 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:06,629 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:06,630 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:06,630 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:06,632 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:06,632 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:06,632 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:07,634 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:07,634 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:07,635 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:07,635 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:07,635 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:07,636 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:07,636 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:08,637 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:08,638 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:08,638 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:08,639 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:08,639 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:08,639 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:08,640 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:09,641 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:09,642 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:09,642 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:09,642 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:09,643 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:09,643 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:09,643 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:10,646 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:10,646 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:10,646 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:10,646 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:10,647 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:10,647 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:10,647 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:11,649 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:11,649 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:11,650 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:11,650 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:11,651 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:11,651 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:11,651 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:12,653 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:12,653 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:12,654 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:12,654 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:12,655 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:12,655 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:12,655 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:12,727 ERROR: Exceeded retry deadline
+2026-12-06 19:46:12,727 ERROR: Error communicating with DCS
+2026-12-06 19:46:12,728 INFO: DCS is not accessible
+2026-12-06 19:46:12,729 WARNING: Loop time exceeded, rescheduling immediately.
+2026-12-06 19:46:13,657 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:13,657 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:13,658 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:13,658 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:13,659 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:13,659 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:13,659 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:14,661 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:14,661 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:14,662 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:14,662 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:14,663 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:14,663 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:14,663 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:15,666 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:15,666 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:15,667 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:15,667 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:15,668 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:15,668 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:15,668 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:16,670 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:16,670 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:16,671 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:16,671 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:16,673 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:16,674 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:16,674 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:17,677 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:17,677 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:17,678 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:17,678 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:17,679 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:17,679 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:17,679 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:18,681 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:18,681 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:18,683 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:18,683 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:18,683 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:18,684 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:18,684 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:19,686 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:19,686 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:19,687 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:19,687 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:19,687 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:19,688 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:19,688 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:20,690 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:20,690 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:20,691 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:20,691 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:20,691 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:20,692 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:20,692 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:21,693 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:21,694 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:21,694 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:21,694 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:21,695 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:21,695 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:21,695 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:22,697 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:22,697 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:22,698 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:22,698 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:22,699 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:22,699 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:22,699 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:22,729 ERROR: Exceeded retry deadline
+2026-12-06 19:46:22,729 ERROR: Error communicating with DCS
+2026-12-06 19:46:22,730 INFO: DCS is not accessible
+2026-12-06 19:46:22,731 WARNING: Loop time exceeded, rescheduling immediately.
+2026-12-06 19:46:23,701 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:23,701 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:23,702 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:23,702 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:23,703 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:23,704 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:23,704 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:24,707 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:24,707 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:24,708 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:24,708 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:24,709 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:24,710 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:24,710 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:25,713 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:25,713 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:25,714 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:25,714 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:25,715 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:25,715 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:25,715 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:26,718 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:26,718 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:26,719 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:26,719 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:26,720 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:26,720 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:26,720 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:27,722 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:27,722 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:27,723 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:27,723 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:27,724 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:27,724 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:27,724 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:28,727 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:28,727 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:28,728 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:28,728 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:28,729 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:28,729 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:28,729 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:29,731 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:29,731 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:29,731 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:29,732 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:29,732 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:29,733 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:29,733 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:30,737 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:30,737 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:30,738 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:30,738 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:30,739 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:30,740 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:30,740 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:31,741 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:31,741 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:31,742 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:31,742 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:31,743 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:31,743 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:31,743 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:32,732 ERROR: Exceeded retry deadline
+2026-12-06 19:46:32,732 ERROR: Error communicating with DCS
+2026-12-06 19:46:32,733 INFO: DCS is not accessible
+2026-12-06 19:46:32,734 WARNING: Loop time exceeded, rescheduling immediately.
+2026-12-06 19:46:32,746 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:32,746 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:32,747 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:32,747 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:32,748 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:32,748 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:32,748 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:33,750 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:33,750 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:33,751 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:33,752 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:33,752 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:33,752 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:33,752 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:34,754 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:34,754 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:34,755 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:34,755 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:34,756 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:34,756 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:34,756 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:35,758 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:35,758 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:35,759 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:35,759 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:35,760 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:35,760 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:35,760 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:36,762 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:36,762 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:36,763 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:36,763 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:36,764 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:36,764 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:36,764 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:37,766 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:37,766 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:37,767 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:37,767 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:37,768 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:37,768 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:37,768 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:38,770 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:38,770 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:38,771 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:38,771 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:38,772 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:38,772 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:38,772 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:39,774 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:39,774 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:39,775 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:39,775 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:39,776 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:39,776 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:39,776 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:40,778 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:40,778 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:40,779 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:40,780 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:40,781 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:40,781 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:40,781 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:41,783 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:41,783 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:41,784 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:41,784 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:41,785 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:41,785 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:41,785 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:42,734 ERROR: Exceeded retry deadline
+2026-12-06 19:46:42,734 ERROR: Error communicating with DCS
+2026-12-06 19:46:42,735 INFO: DCS is not accessible
+2026-12-06 19:46:42,736 WARNING: Loop time exceeded, rescheduling immediately.
+2026-12-06 19:46:42,787 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:42,787 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:42,788 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:42,788 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:42,788 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:42,788 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:42,788 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:43,790 WARNING: failed to resolve host etcd2: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:43,790 ERROR: Failed to get list of machines from http://etcd2:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd2\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd2\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:43,791 WARNING: failed to resolve host etcd3: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:43,791 ERROR: Failed to get list of machines from http://etcd3:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd3\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd3\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:43,792 WARNING: failed to resolve host etcd1: [Errno -3] Temporary failure in name resolution
+2026-12-06 19:46:43,792 ERROR: Failed to get list of machines from http://etcd1:2379/v3: MaxRetryError('HTTPConnectionPool(host=\'etcd1\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError("HTTPConnection(host=\'etcd1\', port=2379): Failed to establish a new connection: getaddrinfo returns an empty list"))')
+2026-12-06 19:46:43,792 ERROR: KVCache.run EtcdConnectionFailed('No more machines in the cluster')
+2026-12-06 19:46:44,848 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:46:45,038 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:46:46,237 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:46:56,193 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:47:06,698 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:47:16,694 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:47:26,608 INFO: My wal position exceeds maximum replication lag
+2026-12-06 19:47:26,662 INFO: following a different leader because i am not the healthiest node
+2026-12-06 19:47:36,606 INFO: My wal position exceeds maximum replication lag
+2026-12-06 19:47:36,700 INFO: following a different leader because i am not the healthiest node
+2026-12-06 19:47:46,606 INFO: My wal position exceeds maximum replication lag
+2026-12-06 19:47:46,654 INFO: following a different leader because i am not the healthiest node
+2026-12-06 19:47:53,020 INFO: Lock owner: pg3; I am pg1
+2026-12-06 19:47:53,024 INFO: Local timeline=4 lsn=0/BDFFFFE8
+2026-12-06 19:47:53,031 INFO: Trying to drop replication slot 'pg2' with wal_status=lost
+2026-12-06 19:47:53,045 INFO: Dropped replication slot 'pg2'
+2026-12-06 19:47:53,045 INFO: Trying to drop replication slot 'pg3' with wal_status=lost
+2026-12-06 19:47:53,053 INFO: Dropped replication slot 'pg3'
+2026-12-06 19:47:53,266 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:47:54,313 INFO: Lock owner: pg3; I am pg1
+2026-12-06 19:47:54,317 INFO: Local timeline=4 lsn=0/BDFFFFE8
+2026-12-06 19:47:54,366 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:48:04,319 INFO: Lock owner: pg3; I am pg1
+2026-12-06 19:48:04,322 INFO: Local timeline=5 lsn=0/C00000F8
+2026-12-06 19:48:04,334 INFO: primary_timeline=5
+2026-12-06 19:48:04,341 INFO: Local timeline=5 lsn=0/C00000F8
+2026-12-06 19:48:04,354 INFO: primary_timeline=5
+2026-12-06 19:48:04,457 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:48:14,327 INFO: Lock owner: pg3; I am pg1
+2026-12-06 19:48:14,329 INFO: Trying to drop replication slot 'pg2' with wal_status=lost
+2026-12-06 19:48:14,337 INFO: Dropped replication slot 'pg2'
+2026-12-06 19:48:14,338 INFO: Trying to drop replication slot 'pg3' with wal_status=lost
+2026-12-06 19:48:14,349 INFO: Dropped replication slot 'pg3'
+2026-12-06 19:48:14,552 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:48:24,314 INFO: Lock owner: pg3; I am pg1
+2026-12-06 19:48:24,316 INFO: Trying to drop replication slot 'pg2' with wal_status=lost
+2026-12-06 19:48:24,331 INFO: Dropped replication slot 'pg2'
+2026-12-06 19:48:24,331 INFO: Trying to drop replication slot 'pg3' with wal_status=lost
+2026-12-06 19:48:24,347 INFO: Dropped replication slot 'pg3'
+2026-12-06 19:48:24,551 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:48:34,310 INFO: Lock owner: pg3; I am pg1
+2026-12-06 19:48:34,312 INFO: Trying to drop replication slot 'pg2' with wal_status=lost
+2026-12-06 19:48:34,318 INFO: Dropped replication slot 'pg2'
+2026-12-06 19:48:34,318 INFO: Trying to drop replication slot 'pg3' with wal_status=lost
+2026-12-06 19:48:34,330 INFO: Dropped replication slot 'pg3'
+2026-12-06 19:48:34,580 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:48:44,412 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:48:54,409 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:49:04,862 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:49:14,858 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:49:24,861 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:49:34,858 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:49:44,858 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:49:53,858 ERROR: Can not fetch local timeline and lsn from replication connection
+Traceback (most recent call last):
+  File "/opt/patroni/lib/python3.13/site-packages/patroni/postgresql/__init__.py", line 1119, in get_replica_timeline
+    with self.get_replication_connection_cursor(**self.config.local_replication_address) as cur:
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/contextlib.py", line 141, in __enter__
+    return next(self.gen)
+  File "/opt/patroni/lib/python3.13/site-packages/patroni/postgresql/__init__.py", line 1114, in get_replication_connection_cursor
+    with get_connection_cursor(**conn_kwargs) as cur:
+         ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/contextlib.py", line 141, in __enter__
+    return next(self.gen)
+  File "/opt/patroni/lib/python3.13/site-packages/patroni/postgresql/connection.py", line 164, in get_connection_cursor
+    conn = psycopg.connect(**conn_kwargs)
+  File "/opt/patroni/lib/python3.13/site-packages/patroni/psycopg.py", line 150, in connect
+    ret = _connect(*args, **kwargs)
+  File "/opt/patroni/lib/python3.13/site-packages/patroni/psycopg.py", line 104, in _connect
+    ret: 'Connection[Any]' = __connect(dsn or "", **kwargs)
+                             ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/patroni/lib/python3.13/site-packages/psycopg/connection.py", line 134, in connect
+    raise new_ex.with_traceback(None)
+psycopg.OperationalError: connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  the database system is shutting down
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  the database system is shutting down
+2026-12-06 19:49:54,858 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:50:04,415 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)
+2026-12-06 19:50:14,410 INFO: no action. I am (pg1), a secondary, and following a leader (pg3)

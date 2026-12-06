@@ -1,0 +1,1191 @@
+-------------------PROCESS START-------------------
+2026-12-06 19:35:13.832 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=45-0ea42d02 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:35:13.833 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:35:13.833 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:35:13.839 P00   INFO: archive-get command begin 2.60.1: [000000010000000000000002, pg_wal/RECOVERYXLOG] --exec-id=47-e6cd9e4d --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:35:13.875 P00   INFO: found 000000010000000000000002 in the repo1: 17-1 archive
+2026-12-06 19:35:13.875 P00   INFO: archive-get command end: completed successfully (38ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:35:13.929 P00   INFO: archive-get command begin 2.60.1: [000000010000000000000003, pg_wal/RECOVERYXLOG] --exec-id=49-ad4abdd1 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:35:13.965 P00   INFO: found 000000010000000000000003 in the repo1: 17-1 archive
+2026-12-06 19:35:13.965 P00   INFO: archive-get command end: completed successfully (38ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:35:14.004 P00   INFO: archive-get command begin 2.60.1: [000000010000000000000004, pg_wal/RECOVERYXLOG] --exec-id=51-721ce4d8 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:35:14.005 P00   INFO: unable to find 000000010000000000000004 in the archive
+2026-12-06 19:35:14.005 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:35:14.015 P00   INFO: archive-get command begin 2.60.1: [000000010000000000000004, pg_wal/RECOVERYXLOG] --exec-id=53-f10c1bcd --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:35:14.016 P00   INFO: unable to find 000000010000000000000004 in the archive
+2026-12-06 19:35:14.016 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:35:34.274 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=64-78f0d505 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:35:34.274 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:35:34.274 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:35:34.282 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000000C, pg_wal/RECOVERYXLOG] --exec-id=66-7c0c8031 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:35:34.282 P00   INFO: unable to find 00000001000000000000000C in the archive
+2026-12-06 19:35:34.282 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:35:34.295 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=69-ef30e2c8 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:35:34.295 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:35:34.295 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:35:38.082 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=83-eeb47a3e --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:35:38.082 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:35:38.082 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:35:38.088 P00   INFO: archive-get command begin 2.60.1: [00000001000000000000000C, pg_wal/RECOVERYXLOG] --exec-id=85-96affdb8 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:35:38.088 P00   INFO: unable to find 00000001000000000000000C in the archive
+2026-12-06 19:35:38.088 P00   INFO: archive-get command end: completed successfully (1ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:42:50.479 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=97-9ab72752 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:42:50.480 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:42:50.480 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:42:50.486 P00   INFO: archive-get command begin 2.60.1: [0000000100000000000000A4, pg_wal/RECOVERYXLOG] --exec-id=99-fd490775 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:42:50.486 P00   INFO: unable to find 0000000100000000000000A4 in the archive
+2026-12-06 19:42:50.486 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:42:50.513 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=102-5c4f302a --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:42:50.513 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:42:50.513 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:42:55.491 P00   INFO: archive-get command begin 2.60.1: [0000000100000000000000A4, pg_wal/RECOVERYXLOG] --exec-id=104-b568f663 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:42:55.491 P00   INFO: unable to find 0000000100000000000000A4 in the archive
+2026-12-06 19:42:55.491 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:07.853 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=107-c6f0455e --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:07.853 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:43:07.853 P00   INFO: archive-get command end: completed successfully (8ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:07.862 P00   INFO: archive-get command begin 2.60.1: [0000000100000000000000A4, pg_wal/RECOVERYXLOG] --exec-id=109-35a6cbe4 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:07.862 P00   INFO: unable to find 0000000100000000000000A4 in the archive
+2026-12-06 19:43:07.862 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:07.876 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=112-2342f80e --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:07.877 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:43:07.877 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:12.863 P00   INFO: archive-get command begin 2.60.1: [0000000100000000000000A4, pg_wal/RECOVERYXLOG] --exec-id=114-f57336be --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:12.863 P00   INFO: unable to find 0000000100000000000000A4 in the archive
+2026-12-06 19:43:12.863 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:23.909 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=117-720b9020 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:23.910 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:43:23.910 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:23.915 P00   INFO: archive-get command begin 2.60.1: [0000000100000000000000A5, pg_wal/RECOVERYXLOG] --exec-id=119-7f930887 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:23.916 P00   INFO: unable to find 0000000100000000000000A5 in the archive
+2026-12-06 19:43:23.916 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:23.925 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=122-39636eb8 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:23.925 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:43:23.925 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:25.036 P00   INFO: archive-get command begin 2.60.1: [0000000100000000000000A5, pg_wal/RECOVERYXLOG] --exec-id=128-cc16c3e3 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:25.036 P00   INFO: unable to find 0000000100000000000000A5 in the archive
+2026-12-06 19:43:25.036 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:25.042 P00   INFO: archive-get command begin 2.60.1: [0000000100000000000000A5, pg_wal/RECOVERYXLOG] --exec-id=130-0ecbd1dd --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:25.043 P00   INFO: unable to find 0000000100000000000000A5 in the archive
+2026-12-06 19:43:25.043 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:25.060 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=132-1f0b86d6 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:25.060 P00   INFO: unable to find 00000002.history in the archive
+2026-12-06 19:43:25.060 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:43:25.151 P00   INFO: archive-get command begin 2.60.1: [00000001.history, pg_wal/RECOVERYHISTORY] --exec-id=134-754c0da7 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:43:25.151 P00   INFO: unable to find 00000001.history in the archive
+2026-12-06 19:43:25.151 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:10.615 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=70-9403a123 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:10.616 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:45:10.616 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:10.622 P00   INFO: archive-get command begin 2.60.1: [00000003.history, pg_wal/RECOVERYHISTORY] --exec-id=72-2106092d --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:10.622 P00   INFO: found 00000003.history in the repo1: 17-1 archive
+2026-12-06 19:45:10.622 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:10.635 P00   INFO: archive-get command begin 2.60.1: [0000000200000000000000A6, pg_wal/RECOVERYXLOG] --exec-id=74-bb80bb7e --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:10.672 P00   INFO: found 0000000200000000000000A6 in the repo1: 17-1 archive
+2026-12-06 19:45:10.672 P00   INFO: archive-get command end: completed successfully (38ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:10.716 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=76-650007ce --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:10.716 P00   INFO: found 00000002.history in the repo1: 17-1 archive
+2026-12-06 19:45:10.716 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:10.736 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A7, pg_wal/RECOVERYXLOG] --exec-id=78-d99a3152 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:10.736 P00   INFO: unable to find 0000000300000000000000A7 in the archive
+2026-12-06 19:45:10.736 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:30.153 P00   INFO: archive-get command begin 2.60.1: [00000003.history, pg_wal/RECOVERYHISTORY] --exec-id=105-a2349649 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:30.153 P00   INFO: found 00000003.history in the repo1: 17-1 archive
+2026-12-06 19:45:30.153 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:30.161 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=107-6f718eb7 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:30.161 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:45:30.161 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:30.169 P00   INFO: archive-get command begin 2.60.1: [00000003.history, pg_wal/RECOVERYHISTORY] --exec-id=109-ef0846e0 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:30.169 P00   INFO: found 00000003.history in the repo1: 17-1 archive
+2026-12-06 19:45:30.169 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:30.186 P00   INFO: archive-get command begin 2.60.1: [0000000200000000000000A6, pg_wal/RECOVERYXLOG] --exec-id=111-4b974c0f --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:30.222 P00   INFO: found 0000000200000000000000A6 in the repo1: 17-1 archive
+2026-12-06 19:45:30.222 P00   INFO: archive-get command end: completed successfully (38ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:30.264 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=113-73fb5e91 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:30.265 P00   INFO: found 00000002.history in the repo1: 17-1 archive
+2026-12-06 19:45:30.265 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:30.285 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A7, pg_wal/RECOVERYXLOG] --exec-id=115-7fb60c7b --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:30.285 P00   INFO: unable to find 0000000300000000000000A7 in the archive
+2026-12-06 19:45:30.285 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:30.291 P00   INFO: archive-get command begin 2.60.1: [0000000200000000000000A7, pg_wal/RECOVERYXLOG] --exec-id=117-19056860 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:30.328 P00   INFO: found 0000000200000000000000A7 in the repo1: 17-1 archive
+2026-12-06 19:45:30.328 P00   INFO: archive-get command end: completed successfully (38ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:30.366 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=119-ea9c20c5 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:30.367 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:45:30.367 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:30.373 P00   INFO: archive-get command begin 2.60.1: [0000000200000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=121-a035c161 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:30.373 P00   INFO: unable to find 0000000200000000000000A8 in the archive
+2026-12-06 19:45:30.373 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:55.412 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=130-79eaa531 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:55.412 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:45:55.412 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:55.418 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=132-d1a582f3 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:55.418 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:45:55.418 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:55.484 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=135-8142eb30 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:55.485 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:45:55.485 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:55.491 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=137-fce03107 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:55.491 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:45:55.491 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:45:55.497 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=140-4174cac1 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:45:55.497 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:45:55.497 P00   INFO: archive-get command end: completed successfully (1ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:00.492 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=142-e8c1d8b1 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:00.493 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:46:00.493 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:00.499 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=145-caad61fd --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:00.499 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:46:00.499 P00   INFO: archive-get command end: completed successfully (1ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:05.497 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=147-58f1a807 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:05.498 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:46:05.498 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:05.504 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=150-df3c406f --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:05.505 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:46:05.505 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:10.497 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=152-aa10cab2 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:10.498 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:46:10.498 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:10.504 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=155-a4464657 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:10.504 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:46:10.504 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:15.501 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=157-20c45daf --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:15.502 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:46:15.502 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:15.508 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=160-3a92c901 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:15.508 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:46:15.508 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:20.501 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=162-1e4a3cc1 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:20.502 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:46:20.502 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:20.509 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=165-0a03a14c --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:20.509 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:46:20.509 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:25.506 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=167-b350299b --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:25.506 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:46:25.506 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:25.514 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=170-58f5bb56 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:25.514 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:46:25.514 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:30.506 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=172-e4f5d272 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:30.507 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:46:30.507 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:30.513 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=175-62ec1f3d --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:30.513 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:46:30.513 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:35.511 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=177-f75328d5 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:35.511 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:46:35.511 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:35.517 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=180-b1457a1f --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:35.518 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:46:35.518 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:40.513 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=182-0814090f --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:40.514 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:46:40.514 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:40.520 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=185-2b880b75 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:40.520 P00   INFO: unable to find 00000004.history in the archive
+2026-12-06 19:46:40.520 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:45.519 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=188-136fcf3b --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:45.520 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:46:45.520 P00   INFO: archive-get command end: completed successfully (7ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:45.537 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=190-97edfc6b --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:45.538 P00   INFO: found 00000004.history in the repo1: 17-1 archive
+2026-12-06 19:46:45.538 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:45.546 P00   INFO: archive-get command begin 2.60.1: [00000005.history, pg_wal/RECOVERYHISTORY] --exec-id=193-2c9381e8 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:45.546 P00   INFO: unable to find 00000005.history in the archive
+2026-12-06 19:46:45.546 P00   INFO: archive-get command end: completed successfully (4ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:45.552 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=195-9c830d88 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:45.553 P00   INFO: found 00000004.history in the repo1: 17-1 archive
+2026-12-06 19:46:45.553 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:45.576 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=197-50d46b0b --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:45.577 P00   INFO: unable to find 0000000400000000000000A8 in the archive
+2026-12-06 19:46:45.577 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:45.583 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=199-04d38455 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:45.583 P00   INFO: unable to find 0000000300000000000000A8 in the archive
+2026-12-06 19:46:45.583 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:45.589 P00   INFO: archive-get command begin 2.60.1: [00000005.history, pg_wal/RECOVERYHISTORY] --exec-id=202-17701dd6 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:45.590 P00   INFO: unable to find 00000005.history in the archive
+2026-12-06 19:46:45.590 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:50.516 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=206-5cef4513 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:50.523 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:46:50.523 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:46:50.523 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:50.533 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=208-04480580 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:50.539 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:46:50.539 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:46:50.539 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:50.548 P00   INFO: archive-get command begin 2.60.1: [00000005.history, pg_wal/RECOVERYHISTORY] --exec-id=211-a3ee9984 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:50.554 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:46:50.554 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:46:50.554 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:55.521 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=213-340e6ea1 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:55.526 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:46:55.526 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:46:55.526 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:55.532 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=215-2698b222 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:55.538 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:46:55.538 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:46:55.538 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:46:55.544 P00   INFO: archive-get command begin 2.60.1: [00000005.history, pg_wal/RECOVERYHISTORY] --exec-id=218-a8bebc04 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:46:55.550 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:46:55.550 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:46:55.550 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:00.522 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=223-02b26cc2 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:00.527 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:00.527 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:00.527 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:00.534 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=225-3d8ebdfd --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:00.539 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:00.539 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:00.539 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:00.545 P00   INFO: archive-get command begin 2.60.1: [00000005.history, pg_wal/RECOVERYHISTORY] --exec-id=228-90713bea --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:00.551 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:00.551 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:00.551 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:05.523 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=231-6fc48cb7 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:05.529 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:05.529 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:05.529 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:05.535 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=233-91957ed7 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:05.541 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:05.541 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:05.541 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:05.548 P00   INFO: archive-get command begin 2.60.1: [00000005.history, pg_wal/RECOVERYHISTORY] --exec-id=236-79e9c412 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:05.553 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:05.553 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:05.553 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:10.523 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=243-bafc2080 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:10.529 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:10.529 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:10.529 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:10.535 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=245-2c45bf42 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:10.541 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:10.541 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:10.541 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:10.547 P00   INFO: archive-get command begin 2.60.1: [00000005.history, pg_wal/RECOVERYHISTORY] --exec-id=248-0b77d596 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:10.553 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:10.553 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:10.553 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:15.527 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=250-bf106a0b --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:15.533 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:15.533 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:15.533 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:15.539 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=252-c3bebf80 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:15.545 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:15.545 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:15.545 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:15.552 P00   INFO: archive-get command begin 2.60.1: [00000005.history, pg_wal/RECOVERYHISTORY] --exec-id=255-b346968b --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:15.558 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:15.558 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:15.558 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:20.529 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=262-0c832f4d --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:20.535 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:20.535 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:20.535 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:20.542 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=264-916cfa53 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:20.548 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:20.548 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:20.548 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:20.555 P00   INFO: archive-get command begin 2.60.1: [00000005.history, pg_wal/RECOVERYHISTORY] --exec-id=267-a5588230 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:20.561 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:20.561 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:20.561 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:25.531 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=269-69d4f376 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:25.537 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:25.537 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:25.537 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:25.543 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=271-7ec78325 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:25.549 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:25.549 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:25.549 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:25.555 P00   INFO: archive-get command begin 2.60.1: [00000005.history, pg_wal/RECOVERYHISTORY] --exec-id=274-3d46a25b --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:25.561 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:25.561 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:25.561 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:26.620 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=279-83b89065 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:26.626 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:26.626 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:26.626 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:26.633 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=283-f7e66c44 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:26.638 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:26.638 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:26.638 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:26.645 P00   INFO: archive-get command begin 2.60.1: [00000005.history, pg_wal/RECOVERYHISTORY] --exec-id=285-61a7ed84 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:26.650 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:26.650 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:26.650 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:31.621 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=287-c78acc25 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:31.627 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:31.627 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:31.627 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:31.633 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=289-5a02e49f --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:31.638 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:31.638 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:31.638 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:31.645 P00   INFO: archive-get command begin 2.60.1: [00000005.history, pg_wal/RECOVERYHISTORY] --exec-id=291-ee13791d --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:31.650 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:31.650 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:31.650 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:36.623 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=295-d927845c --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:36.628 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:36.628 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:36.628 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:36.635 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=297-c44a57ed --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:36.641 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:36.641 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:36.641 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:36.647 P00   INFO: archive-get command begin 2.60.1: [00000005.history, pg_wal/RECOVERYHISTORY] --exec-id=299-ded57e95 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:36.653 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:36.653 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:36.653 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:41.624 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=301-1fe9bfb6 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:41.630 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:41.630 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:41.630 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:41.637 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=303-9b0e255e --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:41.642 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:41.642 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:41.642 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:41.648 P00   INFO: archive-get command begin 2.60.1: [00000005.history, pg_wal/RECOVERYHISTORY] --exec-id=305-6827f4bc --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:41.654 P00   WARN: repo1: [FileOpenError] unable to load info file '/var/lib/pgbackrest/archive/main/archive.info' or '/var/lib/pgbackrest/archive/main/archive.info.copy':
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info' for read: [13] Permission denied
+                                    FileOpenError: unable to open file '/var/lib/pgbackrest/archive/main/archive.info.copy' for read: [13] Permission denied
+                                    HINT: archive.info cannot be opened but is required to push/get WAL segments.
+                                    HINT: is archive_command configured correctly in postgresql.conf?
+                                    HINT: has a stanza-create been performed?
+                                    HINT: use --no-archive-check to disable archive checks during backup if you have an alternate archiving scheme.
+2026-12-06 19:47:41.654 P00  ERROR: [103]: unable to find a valid repository
+2026-12-06 19:47:41.654 P00   INFO: archive-get command end: aborted with exception [103]
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:46.627 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=314-dc715838 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:46.655 P00   INFO: found 0000000400000000000000A8 in the repo1: 17-1 archive
+2026-12-06 19:47:46.655 P00   INFO: archive-get command end: completed successfully (30ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:46.701 P00   INFO: archive-get command begin 2.60.1: [00000005.history, pg_wal/RECOVERYHISTORY] --exec-id=316-1c24e9e3 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:46.702 P00   INFO: unable to find 00000005.history in the archive
+2026-12-06 19:47:46.702 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:51.628 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=322-3a64f134 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:51.656 P00   INFO: found 0000000400000000000000A8 in the repo1: 17-1 archive
+2026-12-06 19:47:51.656 P00   INFO: archive-get command end: completed successfully (29ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:51.705 P00   INFO: archive-get command begin 2.60.1: [00000005.history, pg_wal/RECOVERYHISTORY] --exec-id=324-47040dc9 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:51.706 P00   INFO: unable to find 00000005.history in the archive
+2026-12-06 19:47:51.706 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:53.038 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=333-ed264efb --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:53.067 P00   INFO: found 0000000400000000000000A8 in the repo1: 17-1 archive
+2026-12-06 19:47:53.067 P00   INFO: archive-get command end: completed successfully (31ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:54.779 P00   INFO: archive-get command begin 2.60.1: [00000003.history, pg_wal/RECOVERYHISTORY] --exec-id=353-b73bdd99 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:54.779 P00   INFO: found 00000003.history in the repo1: 17-1 archive
+2026-12-06 19:47:54.779 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:54.786 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=355-123fd090 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:54.786 P00   INFO: found 00000004.history in the repo1: 17-1 archive
+2026-12-06 19:47:54.786 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:54.792 P00   INFO: archive-get command begin 2.60.1: [00000005.history, pg_wal/RECOVERYHISTORY] --exec-id=357-9f6a2a09 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:54.793 P00   INFO: found 00000005.history in the repo1: 17-1 archive
+2026-12-06 19:47:54.793 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:54.799 P00   INFO: archive-get command begin 2.60.1: [00000006.history, pg_wal/RECOVERYHISTORY] --exec-id=359-a95e24ab --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:54.799 P00   INFO: unable to find 00000006.history in the archive
+2026-12-06 19:47:54.799 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:54.805 P00   INFO: archive-get command begin 2.60.1: [00000005.history, pg_wal/RECOVERYHISTORY] --exec-id=361-13b0255f --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:54.805 P00   INFO: found 00000005.history in the repo1: 17-1 archive
+2026-12-06 19:47:54.805 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:47:54.818 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A7, pg_wal/RECOVERYXLOG] --exec-id=363-45df0661 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:47:54.853 P00   INFO: found 0000000300000000000000A7 in the repo1: 17-1 archive
+2026-12-06 19:47:54.853 P00   INFO: archive-get command end: completed successfully (36ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:10.982 P00   INFO: archive-get command begin 2.60.1: [00000006.history, pg_wal/RECOVERYHISTORY] --exec-id=407-bb2cfa93 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:10.982 P00   INFO: unable to find 00000006.history in the archive
+2026-12-06 19:48:10.982 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:10.990 P00   INFO: archive-get command begin 2.60.1: [00000005.history, pg_wal/RECOVERYHISTORY] --exec-id=409-9126d176 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:10.991 P00   INFO: found 00000005.history in the repo1: 17-1 archive
+2026-12-06 19:48:10.991 P00   INFO: archive-get command end: completed successfully (3ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:11.008 P00   INFO: archive-get command begin 2.60.1: [0000000200000000000000A6, pg_wal/RECOVERYXLOG] --exec-id=411-b7d6902a --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:11.048 P00   INFO: found 0000000200000000000000A6 in the repo1: 17-1 archive
+2026-12-06 19:48:11.048 P00   INFO: archive-get command end: completed successfully (41ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:11.099 P00   INFO: archive-get command begin 2.60.1: [00000002.history, pg_wal/RECOVERYHISTORY] --exec-id=413-d5048034 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:11.100 P00   INFO: found 00000002.history in the repo1: 17-1 archive
+2026-12-06 19:48:11.100 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:11.116 P00   INFO: archive-get command begin 2.60.1: [00000003.history, pg_wal/RECOVERYHISTORY] --exec-id=415-9ea7fee1 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:11.117 P00   INFO: found 00000003.history in the repo1: 17-1 archive
+2026-12-06 19:48:11.117 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:11.134 P00   INFO: archive-get command begin 2.60.1: [00000004.history, pg_wal/RECOVERYHISTORY] --exec-id=417-7a655d54 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:11.135 P00   INFO: found 00000004.history in the repo1: 17-1 archive
+2026-12-06 19:48:11.135 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:11.188 P00   INFO: archive-get command begin 2.60.1: [0000000300000000000000A7, pg_wal/RECOVERYXLOG] --exec-id=419-6a7d2fbc --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:11.236 P00   INFO: found 0000000300000000000000A7 in the repo1: 17-1 archive
+2026-12-06 19:48:11.236 P00   INFO: archive-get command end: completed successfully (50ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:11.318 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000A8, pg_wal/RECOVERYXLOG] --exec-id=421-c4763348 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:11.347 P00   INFO: found 0000000400000000000000A8 in the repo1: 17-1 archive
+2026-12-06 19:48:11.347 P00   INFO: archive-get command end: completed successfully (31ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:11.515 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000A9, pg_wal/RECOVERYXLOG] --exec-id=423-585d5d4d --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:11.548 P00   INFO: found 0000000400000000000000A9 in the repo1: 17-1 archive
+2026-12-06 19:48:11.553 P00   INFO: archive-get command end: completed successfully (40ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:11.650 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000AA, pg_wal/RECOVERYXLOG] --exec-id=429-e806b77c --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:11.690 P00   INFO: found 0000000400000000000000AA in the repo1: 17-1 archive
+2026-12-06 19:48:11.690 P00   INFO: archive-get command end: completed successfully (42ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:11.774 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000AB, pg_wal/RECOVERYXLOG] --exec-id=431-d4456d67 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:11.806 P00   INFO: found 0000000400000000000000AB in the repo1: 17-1 archive
+2026-12-06 19:48:11.806 P00   INFO: archive-get command end: completed successfully (36ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:11.908 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000AC, pg_wal/RECOVERYXLOG] --exec-id=433-77d003da --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:11.942 P00   INFO: found 0000000400000000000000AC in the repo1: 17-1 archive
+2026-12-06 19:48:11.942 P00   INFO: archive-get command end: completed successfully (35ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:12.038 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000AD, pg_wal/RECOVERYXLOG] --exec-id=435-cc6f5ef4 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:12.071 P00   INFO: found 0000000400000000000000AD in the repo1: 17-1 archive
+2026-12-06 19:48:12.071 P00   INFO: archive-get command end: completed successfully (35ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:12.254 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000AE, pg_wal/RECOVERYXLOG] --exec-id=437-0b351074 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:12.311 P00   INFO: found 0000000400000000000000AE in the repo1: 17-1 archive
+2026-12-06 19:48:12.311 P00   INFO: archive-get command end: completed successfully (60ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:12.469 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000AF, pg_wal/RECOVERYXLOG] --exec-id=439-648e79cb --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:12.496 P00   INFO: found 0000000400000000000000AF in the repo1: 17-1 archive
+2026-12-06 19:48:12.496 P00   INFO: archive-get command end: completed successfully (29ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:12.634 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000B0, pg_wal/RECOVERYXLOG] --exec-id=443-278466a6 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:12.658 P00   INFO: found 0000000400000000000000B0 in the repo1: 17-1 archive
+2026-12-06 19:48:12.658 P00   INFO: archive-get command end: completed successfully (26ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:12.785 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000B1, pg_wal/RECOVERYXLOG] --exec-id=445-2fc30a57 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:12.814 P00   INFO: found 0000000400000000000000B1 in the repo1: 17-1 archive
+2026-12-06 19:48:12.814 P00   INFO: archive-get command end: completed successfully (34ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:13.018 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000B2, pg_wal/RECOVERYXLOG] --exec-id=447-814f6a08 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:13.040 P00   INFO: found 0000000400000000000000B2 in the repo1: 17-1 archive
+2026-12-06 19:48:13.040 P00   INFO: archive-get command end: completed successfully (29ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:13.388 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000B3, pg_wal/RECOVERYXLOG] --exec-id=449-9b0df5bd --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:13.413 P00   INFO: found 0000000400000000000000B3 in the repo1: 17-1 archive
+2026-12-06 19:48:13.413 P00   INFO: archive-get command end: completed successfully (27ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:13.515 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000B4, pg_wal/RECOVERYXLOG] --exec-id=451-6b11fe29 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:13.537 P00   INFO: found 0000000400000000000000B4 in the repo1: 17-1 archive
+2026-12-06 19:48:13.537 P00   INFO: archive-get command end: completed successfully (24ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:13.651 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000B5, pg_wal/RECOVERYXLOG] --exec-id=455-ed58e743 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:13.673 P00   INFO: found 0000000400000000000000B5 in the repo1: 17-1 archive
+2026-12-06 19:48:13.673 P00   INFO: archive-get command end: completed successfully (26ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:13.765 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000B6, pg_wal/RECOVERYXLOG] --exec-id=457-d52f5667 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:13.785 P00   INFO: found 0000000400000000000000B6 in the repo1: 17-1 archive
+2026-12-06 19:48:13.785 P00   INFO: archive-get command end: completed successfully (21ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:13.965 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000B7, pg_wal/RECOVERYXLOG] --exec-id=459-b1c53f48 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:13.990 P00   INFO: found 0000000400000000000000B7 in the repo1: 17-1 archive
+2026-12-06 19:48:13.990 P00   INFO: archive-get command end: completed successfully (27ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:14.137 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000B8, pg_wal/RECOVERYXLOG] --exec-id=461-1fec3aad --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:14.164 P00   INFO: found 0000000400000000000000B8 in the repo1: 17-1 archive
+2026-12-06 19:48:14.164 P00   INFO: archive-get command end: completed successfully (29ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:14.373 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000B9, pg_wal/RECOVERYXLOG] --exec-id=463-d3d674ec --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:14.400 P00   INFO: found 0000000400000000000000B9 in the repo1: 17-1 archive
+2026-12-06 19:48:14.400 P00   INFO: archive-get command end: completed successfully (31ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:14.575 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000BA, pg_wal/RECOVERYXLOG] --exec-id=465-6dd89c82 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:14.604 P00   INFO: found 0000000400000000000000BA in the repo1: 17-1 archive
+2026-12-06 19:48:14.604 P00   INFO: archive-get command end: completed successfully (31ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:14.846 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000BB, pg_wal/RECOVERYXLOG] --exec-id=469-5ecace08 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:14.873 P00   INFO: found 0000000400000000000000BB in the repo1: 17-1 archive
+2026-12-06 19:48:14.873 P00   INFO: archive-get command end: completed successfully (29ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:15.077 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000BC, pg_wal/RECOVERYXLOG] --exec-id=471-eb3ba9b4 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:15.103 P00   INFO: found 0000000400000000000000BC in the repo1: 17-1 archive
+2026-12-06 19:48:15.103 P00   INFO: archive-get command end: completed successfully (28ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:15.270 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000BD, pg_wal/RECOVERYXLOG] --exec-id=473-6346aaa6 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:15.297 P00   INFO: found 0000000400000000000000BD in the repo1: 17-1 archive
+2026-12-06 19:48:15.297 P00   INFO: archive-get command end: completed successfully (29ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:15.521 P00   INFO: archive-get command begin 2.60.1: [0000000400000000000000BE, pg_wal/RECOVERYXLOG] --exec-id=475-789a3b9d --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:15.550 P00   INFO: found 0000000400000000000000BE in the repo1: 17-1 archive
+2026-12-06 19:48:15.550 P00   INFO: archive-get command end: completed successfully (31ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:15.891 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000BF, pg_wal/RECOVERYXLOG] --exec-id=479-098b3dee --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:15.928 P00   INFO: found 0000000500000000000000BF in the repo1: 17-1 archive
+2026-12-06 19:48:15.928 P00   INFO: archive-get command end: completed successfully (38ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:15.973 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000C0, pg_wal/RECOVERYXLOG] --exec-id=481-44748309 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:16.009 P00   INFO: found 0000000500000000000000C0 in the repo1: 17-1 archive
+2026-12-06 19:48:16.009 P00   INFO: archive-get command end: completed successfully (37ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:16.067 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000C1, pg_wal/RECOVERYXLOG] --exec-id=483-f66041c8 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:16.087 P00   INFO: found 0000000500000000000000C1 in the repo1: 17-1 archive
+2026-12-06 19:48:16.087 P00   INFO: archive-get command end: completed successfully (21ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:16.159 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000C2, pg_wal/RECOVERYXLOG] --exec-id=485-1e8794d0 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:16.184 P00   INFO: found 0000000500000000000000C2 in the repo1: 17-1 archive
+2026-12-06 19:48:16.184 P00   INFO: archive-get command end: completed successfully (27ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:16.378 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000C3, pg_wal/RECOVERYXLOG] --exec-id=487-5fb1aff9 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:16.406 P00   INFO: found 0000000500000000000000C3 in the repo1: 17-1 archive
+2026-12-06 19:48:16.406 P00   INFO: archive-get command end: completed successfully (30ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:16.624 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000C4, pg_wal/RECOVERYXLOG] --exec-id=491-e30383af --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:16.646 P00   INFO: found 0000000500000000000000C4 in the repo1: 17-1 archive
+2026-12-06 19:48:16.646 P00   INFO: archive-get command end: completed successfully (25ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:16.741 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000C5, pg_wal/RECOVERYXLOG] --exec-id=497-16fc8a5f --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:16.771 P00   INFO: found 0000000500000000000000C5 in the repo1: 17-1 archive
+2026-12-06 19:48:16.771 P00   INFO: archive-get command end: completed successfully (32ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:16.851 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000C6, pg_wal/RECOVERYXLOG] --exec-id=500-4c3f8bf8 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:16.882 P00   INFO: found 0000000500000000000000C6 in the repo1: 17-1 archive
+2026-12-06 19:48:16.882 P00   INFO: archive-get command end: completed successfully (33ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:16.964 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000C7, pg_wal/RECOVERYXLOG] --exec-id=502-02faa434 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:16.990 P00   INFO: found 0000000500000000000000C7 in the repo1: 17-1 archive
+2026-12-06 19:48:16.990 P00   INFO: archive-get command end: completed successfully (28ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:17.122 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000C8, pg_wal/RECOVERYXLOG] --exec-id=504-3763caba --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:17.156 P00   INFO: found 0000000500000000000000C8 in the repo1: 17-1 archive
+2026-12-06 19:48:17.157 P00   INFO: archive-get command end: completed successfully (37ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:17.391 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000C9, pg_wal/RECOVERYXLOG] --exec-id=506-5fd79404 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:17.417 P00   INFO: found 0000000500000000000000C9 in the repo1: 17-1 archive
+2026-12-06 19:48:17.417 P00   INFO: archive-get command end: completed successfully (28ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:17.487 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000CA, pg_wal/RECOVERYXLOG] --exec-id=508-1973fcf9 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:17.509 P00   INFO: found 0000000500000000000000CA in the repo1: 17-1 archive
+2026-12-06 19:48:17.509 P00   INFO: archive-get command end: completed successfully (24ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:17.568 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000CB, pg_wal/RECOVERYXLOG] --exec-id=510-cdc6d047 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:17.590 P00   INFO: found 0000000500000000000000CB in the repo1: 17-1 archive
+2026-12-06 19:48:17.590 P00   INFO: archive-get command end: completed successfully (24ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:17.649 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000CC, pg_wal/RECOVERYXLOG] --exec-id=512-c6702382 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:17.672 P00   INFO: found 0000000500000000000000CC in the repo1: 17-1 archive
+2026-12-06 19:48:17.672 P00   INFO: archive-get command end: completed successfully (25ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:17.784 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000CD, pg_wal/RECOVERYXLOG] --exec-id=514-7ccac2c4 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:17.805 P00   INFO: found 0000000500000000000000CD in the repo1: 17-1 archive
+2026-12-06 19:48:17.805 P00   INFO: archive-get command end: completed successfully (23ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:17.872 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000CE, pg_wal/RECOVERYXLOG] --exec-id=516-917db9fa --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:17.893 P00   INFO: found 0000000500000000000000CE in the repo1: 17-1 archive
+2026-12-06 19:48:17.893 P00   INFO: archive-get command end: completed successfully (23ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:17.953 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000CF, pg_wal/RECOVERYXLOG] --exec-id=518-125a68aa --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:17.974 P00   INFO: found 0000000500000000000000CF in the repo1: 17-1 archive
+2026-12-06 19:48:17.974 P00   INFO: archive-get command end: completed successfully (23ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:18.032 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000D0, pg_wal/RECOVERYXLOG] --exec-id=520-68aaeef0 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:18.066 P00   INFO: found 0000000500000000000000D0 in the repo1: 17-1 archive
+2026-12-06 19:48:18.066 P00   INFO: archive-get command end: completed successfully (36ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:18.161 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000D1, pg_wal/RECOVERYXLOG] --exec-id=522-3d44ce9a --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:18.184 P00   INFO: found 0000000500000000000000D1 in the repo1: 17-1 archive
+2026-12-06 19:48:18.184 P00   INFO: archive-get command end: completed successfully (25ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:18.247 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000D2, pg_wal/RECOVERYXLOG] --exec-id=524-92dd815e --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:18.270 P00   INFO: found 0000000500000000000000D2 in the repo1: 17-1 archive
+2026-12-06 19:48:18.270 P00   INFO: archive-get command end: completed successfully (25ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:18.335 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000D3, pg_wal/RECOVERYXLOG] --exec-id=526-429f1c02 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:18.359 P00   INFO: found 0000000500000000000000D3 in the repo1: 17-1 archive
+2026-12-06 19:48:18.359 P00   INFO: archive-get command end: completed successfully (26ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:18.470 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000D4, pg_wal/RECOVERYXLOG] --exec-id=528-59a43239 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:18.492 P00   INFO: found 0000000500000000000000D4 in the repo1: 17-1 archive
+2026-12-06 19:48:18.492 P00   INFO: archive-get command end: completed successfully (24ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:18.569 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000D5, pg_wal/RECOVERYXLOG] --exec-id=530-373b9ee1 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:18.597 P00   INFO: found 0000000500000000000000D5 in the repo1: 17-1 archive
+2026-12-06 19:48:18.597 P00   INFO: archive-get command end: completed successfully (31ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:18.699 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000D6, pg_wal/RECOVERYXLOG] --exec-id=532-321a4003 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:18.738 P00   INFO: found 0000000500000000000000D6 in the repo1: 17-1 archive
+2026-12-06 19:48:18.738 P00   INFO: archive-get command end: completed successfully (40ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:18.830 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000D7, pg_wal/RECOVERYXLOG] --exec-id=534-c3a163b4 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:18.862 P00   INFO: found 0000000500000000000000D7 in the repo1: 17-1 archive
+2026-12-06 19:48:18.862 P00   INFO: archive-get command end: completed successfully (34ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:19.004 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000D8, pg_wal/RECOVERYXLOG] --exec-id=536-5dd5d41d --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:19.031 P00   INFO: found 0000000500000000000000D8 in the repo1: 17-1 archive
+2026-12-06 19:48:19.031 P00   INFO: archive-get command end: completed successfully (28ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:19.184 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000D9, pg_wal/RECOVERYXLOG] --exec-id=538-0e711d16 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:19.211 P00   INFO: found 0000000500000000000000D9 in the repo1: 17-1 archive
+2026-12-06 19:48:19.211 P00   INFO: archive-get command end: completed successfully (29ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:19.343 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000DA, pg_wal/RECOVERYXLOG] --exec-id=540-d92433de --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:19.366 P00   INFO: found 0000000500000000000000DA in the repo1: 17-1 archive
+2026-12-06 19:48:19.367 P00   INFO: archive-get command end: completed successfully (26ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:19.438 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000DB, pg_wal/RECOVERYXLOG] --exec-id=542-8b6a72a2 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:19.462 P00   INFO: found 0000000500000000000000DB in the repo1: 17-1 archive
+2026-12-06 19:48:19.462 P00   INFO: archive-get command end: completed successfully (26ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:19.527 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000DC, pg_wal/RECOVERYXLOG] --exec-id=544-b84c264a --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:19.551 P00   INFO: found 0000000500000000000000DC in the repo1: 17-1 archive
+2026-12-06 19:48:19.551 P00   INFO: archive-get command end: completed successfully (26ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:19.615 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000DD, pg_wal/RECOVERYXLOG] --exec-id=546-c104180e --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:19.642 P00   INFO: found 0000000500000000000000DD in the repo1: 17-1 archive
+2026-12-06 19:48:19.642 P00   INFO: archive-get command end: completed successfully (29ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:19.807 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000DE, pg_wal/RECOVERYXLOG] --exec-id=548-dbf28323 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:19.831 P00   INFO: found 0000000500000000000000DE in the repo1: 17-1 archive
+2026-12-06 19:48:19.831 P00   INFO: archive-get command end: completed successfully (26ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:19.908 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000DF, pg_wal/RECOVERYXLOG] --exec-id=550-773cd5df --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:19.932 P00   INFO: found 0000000500000000000000DF in the repo1: 17-1 archive
+2026-12-06 19:48:19.932 P00   INFO: archive-get command end: completed successfully (25ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:20.001 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000E0, pg_wal/RECOVERYXLOG] --exec-id=552-0b2f36ff --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:20.035 P00   INFO: found 0000000500000000000000E0 in the repo1: 17-1 archive
+2026-12-06 19:48:20.035 P00   INFO: archive-get command end: completed successfully (36ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:20.080 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000E1, pg_wal/RECOVERYXLOG] --exec-id=554-48e813fc --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:20.100 P00   INFO: found 0000000500000000000000E1 in the repo1: 17-1 archive
+2026-12-06 19:48:20.100 P00   INFO: archive-get command end: completed successfully (22ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:20.157 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000E2, pg_wal/RECOVERYXLOG] --exec-id=556-2feb0d17 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:20.179 P00   INFO: found 0000000500000000000000E2 in the repo1: 17-1 archive
+2026-12-06 19:48:20.179 P00   INFO: archive-get command end: completed successfully (23ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:20.333 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000E3, pg_wal/RECOVERYXLOG] --exec-id=558-15461324 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:20.333 P00   INFO: unable to find 0000000500000000000000E3 in the archive
+2026-12-06 19:48:20.333 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:20.347 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000E2, pg_wal/RECOVERYXLOG] --exec-id=560-ff4290d9 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:20.373 P00   INFO: found 0000000500000000000000E2 in the repo1: 17-1 archive
+2026-12-06 19:48:20.373 P00   INFO: archive-get command end: completed successfully (28ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:20.430 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000E3, pg_wal/RECOVERYXLOG] --exec-id=562-8caffbbe --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:20.454 P00   INFO: found 0000000500000000000000E3 in the repo1: 17-1 archive
+2026-12-06 19:48:20.454 P00   INFO: archive-get command end: completed successfully (27ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:20.513 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000E4, pg_wal/RECOVERYXLOG] --exec-id=564-c82a1b29 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:20.514 P00   INFO: unable to find 0000000500000000000000E4 in the archive
+2026-12-06 19:48:20.514 P00   INFO: archive-get command end: completed successfully (2ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:20.521 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000E3, pg_wal/RECOVERYXLOG] --exec-id=566-1d25fe80 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:20.543 P00   INFO: found 0000000500000000000000E3 in the repo1: 17-1 archive
+2026-12-06 19:48:20.543 P00   INFO: archive-get command end: completed successfully (24ms)
+
+-------------------PROCESS START-------------------
+2026-12-06 19:48:20.592 P00   INFO: archive-get command begin 2.60.1: [0000000500000000000000E4, pg_wal/RECOVERYXLOG] --exec-id=568-3b6bef83 --log-level-file=detail --pg1-path=/home/postgres/data --repo1-path=/var/lib/pgbackrest --stanza=main
+2026-12-06 19:48:20.593 P00   INFO: unable to find 0000000500000000000000E4 in the archive
+2026-12-06 19:48:20.593 P00   INFO: archive-get command end: completed successfully (3ms)
