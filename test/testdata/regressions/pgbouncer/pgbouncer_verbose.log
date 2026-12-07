@@ -1,5 +1,5 @@
 2026-09-20 13:42:33.444 CEST [18145] DEBUG parse_ini_file: 'verbose' = '2' ok:1
-2026-09-20 13:42:33.444 CEST [18145] DEBUG loading auth_file: "/home/alain/pgb-work/userlist.txt"
+2026-09-20 13:42:33.444 CEST [18145] DEBUG loading auth_file: "/home/lab/pgb-work/userlist.txt"
 2026-09-20 13:42:33.444 CEST [18145] NOISE new server_tls_sslmode detected
 2026-09-20 13:42:33.445 CEST [18145] DEBUG pktbuf_dynamic(128): 0x5615be21cc50
 2026-09-20 13:42:33.445 CEST [18145] DEBUG make_room(0x5615be21cc50, 9): realloc newlen=256

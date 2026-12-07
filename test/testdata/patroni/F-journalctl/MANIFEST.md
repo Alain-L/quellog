@@ -1,6 +1,6 @@
 # F-journalctl
 
-`pg1.patroni.log` is run A's `pg1.patroni.log` passed through journald on dalibo-pc
+`pg1.patroni.log` is run A's `pg1.patroni.log` passed through journald on labhost
 (`systemd-cat -t <tag> < pg1.patroni.log`) and read back with
 `journalctl --user -t <tag> -o short`, the way a DBA exports a Patroni running under systemd.
 The journal prefix carries the export time; the Patroni timestamps inside are the original ones.

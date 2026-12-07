@@ -20,9 +20,9 @@ done in 0.48 s (drop tables 0.00 s, create tables 0.01 s, client-side generate 0
 [2026-09-25T09:15:45.651Z] pgb-a steady light traffic loop started (pid 639576)
 [2026-09-25T09:17:45.675Z] STEPA AFTER
 [2026-09-25T09:17:45.676Z] STEPB BEFORE -- rotate pgb-a log: rename then kill -HUP
--rw-rw-r-- 1 alain alain 12230 Sep 25 11:17 /home/alain/pgb-lab/p2/pgb-a.pgbouncer.log
-ls: cannot access '/home/alain/pgb-lab/p2/pgb-a.pgbouncer.log': No such file or directory
--rw-rw-r-- 1 alain alain 12301 Sep 25 11:17 /home/alain/pgb-lab/p2/pgb-a.pgbouncer.log.1
+-rw-rw-r-- 1 alain alain 12230 Sep 25 11:17 /home/lab/pgb-lab/p2/pgb-a.pgbouncer.log
+ls: cannot access '/home/lab/pgb-lab/p2/pgb-a.pgbouncer.log': No such file or directory
+-rw-rw-r-- 1 alain alain 12301 Sep 25 11:17 /home/lab/pgb-lab/p2/pgb-a.pgbouncer.log.1
 [2026-09-25T09:17:47.686Z] STEPB AFTER -- pgb-a.pgbouncer.log.1 (old) + pgb-a.pgbouncer.log (new, reopened)
 [2026-09-25T09:18:47.690Z] STEPC BEFORE -- saturate pgb-b (transaction mode) with 40 clients for ~40s
 RELOAD

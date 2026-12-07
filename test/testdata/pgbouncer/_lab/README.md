@@ -1,7 +1,7 @@
 # pgBouncer test material -- lab scripts
 
 These scripts were used to capture real pgbouncer + PostgreSQL logs on a lab
-machine (`dalibo-pc`, Debian 13, rootless podman). Nothing under
+machine (`labhost`, Debian 13, rootless podman). Nothing under
 `test/testdata/pgbouncer/` was hand-written or hand-edited: every log line
 comes from an actual pgbouncer/PostgreSQL process, driven by real `pgbench`
 traffic and real admin-console commands.
@@ -47,15 +47,15 @@ at the end. It does not remove the container or the podman image.
 ## How to replay
 
 ```sh
-scp run_p1.sh run_p2.sh run_p3.sh dalibo-pc:~/
-ssh dalibo-pc 'nohup bash ~/run_p1.sh > ~/run_p1.out 2>&1 & disown'
+scp run_p1.sh run_p2.sh run_p3.sh labhost:~/
+ssh labhost 'nohup bash ~/run_p1.sh > ~/run_p1.out 2>&1 & disown'
 # wait for "=== RUN P1 DONE ===" in ~/pgb-lab/p1/TIMELINE.log, then:
-ssh dalibo-pc 'bash ~/collect_p1.sh'
-scp dalibo-pc:~/pgb-lab/p1/collected/p1.pgbouncer.log        P1/
-scp dalibo-pc:~/pgb-lab/p1/collected/p1.postgresql.log       P1/
-scp dalibo-pc:~/pgb-lab/p1/collected/p1.pgbouncer.ini.raw    P1/p1.pgbouncer.ini
-scp dalibo-pc:~/pgb-lab/p1/collected/MANIFEST_snapshots.log  P1/
-scp dalibo-pc:~/pgb-lab/p1/collected/TIMELINE.log            P1/MANIFEST_timeline.log
+ssh labhost 'bash ~/collect_p1.sh'
+scp labhost:~/pgb-lab/p1/collected/p1.pgbouncer.log        P1/
+scp labhost:~/pgb-lab/p1/collected/p1.postgresql.log       P1/
+scp labhost:~/pgb-lab/p1/collected/p1.pgbouncer.ini.raw    P1/p1.pgbouncer.ini
+scp labhost:~/pgb-lab/p1/collected/MANIFEST_snapshots.log  P1/
+scp labhost:~/pgb-lab/p1/collected/TIMELINE.log            P1/MANIFEST_timeline.log
 ```
 
 Same pattern for P2 (`pgb-a`/`pgb-b` logs, both ini files) and P3.
@@ -67,8 +67,8 @@ file was the only one needing the `podman unshare chown` ownership fix.
 ## Cleanup
 
 ```sh
-ssh dalibo-pc '
-  pkill -f "pgbouncer -d /home/alain/pgb-lab" 2>/dev/null
+ssh labhost '
+  pkill -f "pgbouncer -d /home/lab/pgb-lab" 2>/dev/null
   podman rm -f quellog-pg-p1 quellog-pg-p2 quellog-pg-p3
   podman unshare rm -rf ~/pgb-lab
 '
