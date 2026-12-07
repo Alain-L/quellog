@@ -1,6 +1,6 @@
 pgbench (17.10 (Debian 17.10-1.pgdg13+1), server 17.9 (Debian 17.9-1.pgdg13+1))
 starting vacuum...end.
-transaction type: /home/alain/pgb-lab/p2/sleep.sql
+transaction type: /home/lab/pgb-lab/p2/sleep.sql
 scaling factor: 1
 query mode: simple
 number of clients: 40
