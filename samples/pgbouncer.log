@@ -1,474 +1,523 @@
-2026-12-06 19:35:16.012 UTC [1] LOG kernel file descriptor limit: 524288 (hard: 524288); max_client_conn: 300, max expected fd use: 372
-2026-12-06 19:35:16.013 UTC [1] LOG listening on 0.0.0.0:6432
-2026-12-06 19:35:16.013 UTC [1] LOG listening on unix:/tmp/.s.PGSQL.6432
-2026-12-06 19:35:16.013 UTC [1] LOG process up: PgBouncer 1.26.1, libevent 2.1.13-stable (epoll), adns: c-ares 1.34.5, tls: OpenSSL 3.5.9 29 Sep 2026
-2026-12-06 19:35:26.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:35:36.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:35:42.426 UTC [1] LOG C-0x558bd807b5b0: bench/app@10.89.2.9:57750 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:35:42.434 UTC [1] LOG S-0x558bd8090f20: bench/app@10.89.2.5:5432 new connection to server (from 10.89.2.8:34652)
-2026-12-06 19:35:42.444 UTC [1] LOG C-0x558bd807b5b0: bench/app@10.89.2.9:57750 closing because: client close request (age=0s)
-2026-12-06 19:35:42.445 UTC [1] LOG C-0x558bd807b5b0: bench/app@10.89.2.9:57760 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:35:42.445 UTC [1] LOG C-0x558bd807bc98: bench/app@10.89.2.9:57762 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:35:42.447 UTC [1] LOG C-0x558bd807c380: bench/app@10.89.2.9:57764 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:35:42.449 UTC [1] LOG C-0x558bd807ca68: bench/app@10.89.2.9:57770 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:35:42.449 UTC [1] LOG C-0x558bd807d150: bench/app@10.89.2.9:57768 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:35:42.451 UTC [1] LOG C-0x558bd807d838: bench/app@10.89.2.9:57784 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:35:42.513 UTC [1] LOG C-0x558bd807df20: bench/app@10.89.2.9:57798 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:35:42.517 UTC [1] LOG C-0x558bd807df20: bench/app@10.89.2.9:57798 closing because: client close request (age=0s)
-2026-12-06 19:35:42.517 UTC [1] LOG C-0x558bd807df20: bench/app@10.89.2.9:57814 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:35:42.520 UTC [1] LOG C-0x558bd807e608: bench/app@10.89.2.9:57830 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:35:42.523 UTC [1] LOG C-0x558bd807ecf0: bench/app@10.89.2.9:57842 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:35:42.604 UTC [1] LOG C-0x558bd807f3d8: bench/app@10.89.2.9:57846 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:35:42.609 UTC [1] LOG C-0x558bd807f3d8: bench/app@10.89.2.9:57846 closing because: client close request (age=0s)
-2026-12-06 19:35:42.610 UTC [1] LOG C-0x558bd807f3d8: bench/app@10.89.2.9:57856 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:35:42.615 UTC [1] LOG C-0x558bd807fac0: bench/app@10.89.2.9:57858 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:35:42.697 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:57874 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:35:42.702 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:57874 closing because: client close request (age=0s)
-2026-12-06 19:35:42.789 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:57884 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:35:42.903 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:57884 closing because: client close request (age=0s)
-2026-12-06 19:35:43.339 UTC [1] LOG S-0x558bd8091608: bench/app@10.89.2.5:5432 new connection to server (from 10.89.2.8:34660)
-2026-12-06 19:35:46.013 UTC [1] LOG stats: 4 xacts/s, 10 queries/s, 0 client parses/s, 0 server parses/s, 1 binds/s, 1 client logins/s, in 1330 B/s, out 465 B/s, xact 4025 us, query 1671 us, wait 169 us
-2026-12-06 19:35:47.725 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:40474 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:35:47.729 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:40474 closing because: client close request (age=0s)
-2026-12-06 19:35:49.132 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.5:5432 new connection to server (from 10.89.2.8:35960)
-2026-12-06 19:35:50.657 UTC [1] LOG S-0x558bd80923d8: bench/app@10.89.2.5:5432 new connection to server (from 10.89.2.8:35972)
-2026-12-06 19:35:52.753 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:40476 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:35:52.759 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:40476 closing because: client close request (age=0s)
-2026-12-06 19:35:56.014 UTC [1] LOG stats: 8 xacts/s, 23 queries/s, 0 client parses/s, 0 server parses/s, 2 binds/s, 0 client logins/s, in 1515 B/s, out 897 B/s, xact 100909 us, query 34446 us, wait 158 us
-2026-12-06 19:35:57.782 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:60456 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:35:57.786 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:60456 closing because: client close request (age=0s)
-2026-12-06 19:36:02.809 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:60462 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:02.813 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:60462 closing because: client close request (age=0s)
-2026-12-06 19:36:02.926 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:60466 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:03.027 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:60466 closing because: client close request (age=0s)
-2026-12-06 19:36:06.013 UTC [1] LOG stats: 8 xacts/s, 26 queries/s, 0 client parses/s, 0 server parses/s, 2 binds/s, 0 client logins/s, in 1736 B/s, out 1032 B/s, xact 3735 us, query 1112 us, wait 0 us
-2026-12-06 19:36:07.838 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:38628 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:07.849 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:38628 closing because: client close request (age=0s)
-2026-12-06 19:36:07.982 UTC [1] LOG S-0x558bd8092ac0: bench/app@10.89.2.5:5432 new connection to server (from 10.89.2.8:45214)
-2026-12-06 19:36:09.127 UTC [1] LOG S-0x558bd80931a8: bench/app@10.89.2.5:5432 new connection to server (from 10.89.2.8:45228)
-2026-12-06 19:36:10.751 UTC [1] LOG S-0x558bd8093890: bench/app@10.89.2.5:5432 new connection to server (from 10.89.2.8:45242)
-2026-12-06 19:36:12.876 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:38634 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:12.881 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:38634 closing because: client close request (age=0s)
-2026-12-06 19:36:16.013 UTC [1] LOG stats: 8 xacts/s, 25 queries/s, 0 client parses/s, 0 server parses/s, 3 binds/s, 0 client logins/s, in 1569 B/s, out 943 B/s, xact 303935 us, query 102009 us, wait 324 us
-2026-12-06 19:36:17.909 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:36828 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:17.917 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:36828 closing because: client close request (age=0s)
-2026-12-06 19:36:22.123 UTC [1] LOG S-0x558bd8093f78: bench/app@10.89.2.5:5432 new connection to server (from 10.89.2.8:35918)
-2026-12-06 19:36:22.943 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:36844 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:22.947 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:36844 closing because: client close request (age=0s)
-2026-12-06 19:36:23.341 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:36850 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:26.013 UTC [1] LOG stats: 10 xacts/s, 27 queries/s, 0 client parses/s, 0 server parses/s, 4 binds/s, 0 client logins/s, in 1790 B/s, out 1084 B/s, xact 318146 us, query 115013 us, wait 67 us
-2026-12-06 19:36:26.359 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:36850 closing because: client close request (age=3s)
-2026-12-06 19:36:27.973 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:42794 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:27.979 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:42794 closing because: client close request (age=0s)
-2026-12-06 19:36:33.004 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:42798 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:33.009 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:42798 closing because: client close request (age=0s)
-2026-12-06 19:36:34.504 UTC [1] LOG C-0x558bd80801a8: pgbouncer/postgres@10.89.2.9:42810 login attempt: db=pgbouncer user=postgres tls=no replication=no
-2026-12-06 19:36:34.511 UTC [1] LOG RELOAD command issued
-2026-12-06 19:36:34.512 UTC [1] LOG C-0x558bd80801a8: pgbouncer/postgres@10.89.2.9:42810 closing because: client close request (age=0s)
-2026-12-06 19:36:34.637 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:42818 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.680 UTC [1] LOG S-0x558bd8091608: bench/app@10.89.2.5:5432 closing because: too many servers in the pool (age=51s)
-2026-12-06 19:36:34.681 UTC [1] LOG S-0x558bd8092ac0: bench/app@10.89.2.5:5432 closing because: too many servers in the pool (age=26s)
-2026-12-06 19:36:34.727 UTC [1] LOG C-0x558bd8080890: bench/app@10.89.2.9:47762 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.731 UTC [1] LOG C-0x558bd8080890: bench/app@10.89.2.9:47762 closing because: client close request (age=0s)
-2026-12-06 19:36:34.732 UTC [1] LOG C-0x558bd8080890: bench/app@10.89.2.9:47766 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.735 UTC [1] LOG C-0x558bd8080f78: bench/app@10.89.2.9:47770 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.738 UTC [1] LOG C-0x558bd8081660: bench/app@10.89.2.9:47772 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.741 UTC [1] LOG C-0x558bd8081d48: bench/app@10.89.2.9:47786 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.743 UTC [1] LOG C-0x558bd8082430: bench/app@10.89.2.9:47788 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.746 UTC [1] LOG C-0x558bd8082b18: bench/app@10.89.2.9:47790 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.749 UTC [1] LOG C-0x558bd8083200: bench/app@10.89.2.9:47798 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.753 UTC [1] LOG C-0x558bd80838e8: bench/app@10.89.2.9:47808 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.755 UTC [1] LOG C-0x558bd8083fd0: bench/app@10.89.2.9:47812 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.758 UTC [1] LOG C-0x558bd80846b8: bench/app@10.89.2.9:47816 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.761 UTC [1] LOG C-0x558bd8084da0: bench/app@10.89.2.9:47824 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.764 UTC [1] LOG C-0x558bd8085488: bench/app@10.89.2.9:47836 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.767 UTC [1] LOG C-0x558bd8085b70: bench/app@10.89.2.9:47842 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.770 UTC [1] LOG C-0x558bd8086258: bench/app@10.89.2.9:47858 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.773 UTC [1] LOG C-0x558bd8086940: bench/app@10.89.2.9:47864 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.776 UTC [1] LOG C-0x558bd8087028: bench/app@10.89.2.9:47874 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.779 UTC [1] LOG C-0x558bd8087710: bench/app@10.89.2.9:47888 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.782 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:47896 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.785 UTC [1] LOG C-0x558bd80884e0: bench/app@10.89.2.9:47900 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.788 UTC [1] LOG C-0x558bd8088bc8: bench/app@10.89.2.9:47914 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.791 UTC [1] LOG C-0x558bd80892b0: bench/app@10.89.2.9:47918 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.794 UTC [1] LOG C-0x558bd8089998: bench/app@10.89.2.9:47920 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.797 UTC [1] LOG C-0x558bd808a080: bench/app@10.89.2.9:47936 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.800 UTC [1] LOG C-0x558bd808a768: bench/app@10.89.2.9:47950 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.803 UTC [1] LOG C-0x558bd808ae50: bench/app@10.89.2.9:47966 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.806 UTC [1] LOG C-0x558bd808b538: bench/app@10.89.2.9:47968 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.809 UTC [1] LOG C-0x558bd808bc20: bench/app@10.89.2.9:47978 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.814 UTC [1] LOG C-0x558bd808c308: bench/app@10.89.2.9:47990 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.817 UTC [1] LOG C-0x558bd808c9f0: bench/app@10.89.2.9:47998 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.820 UTC [1] LOG C-0x558bd808d0d8: bench/app@10.89.2.9:48008 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.823 UTC [1] LOG C-0x558bd808d7c0: bench/app@10.89.2.9:48010 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.826 UTC [1] LOG C-0x558bd808dea8: bench/app@10.89.2.9:48016 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.830 UTC [1] LOG C-0x558bd808e590: bench/app@10.89.2.9:48022 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.832 UTC [1] LOG C-0x558bd808ec78: bench/app@10.89.2.9:48038 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.835 UTC [1] LOG C-0x558bd808f360: bench/app@10.89.2.9:48040 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.838 UTC [1] LOG C-0x558bd808fa48: bench/app@10.89.2.9:48052 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.857 UTC [1] LOG C-0x558bd8090130: bench/app@10.89.2.9:48056 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.860 UTC [1] LOG C-0x558bd8090818: bench/app@10.89.2.9:48068 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.863 UTC [1] LOG C-0x558bd80b92d0: bench/app@10.89.2.9:48082 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:34.866 UTC [1] LOG C-0x558bd80b99b8: bench/app@10.89.2.9:48088 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:36.013 UTC [1] LOG stats: 13 xacts/s, 29 queries/s, 0 client parses/s, 0 server parses/s, 2 binds/s, 4 client logins/s, in 1560 B/s, out 990 B/s, xact 68900 us, query 31037 us, wait 66791 us
-2026-12-06 19:36:38.032 UTC [1] LOG C-0x558bd80ba0a0: bench/app@10.89.2.9:48094 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:40.014 UTC [1] LOG C-0x558bd8090130: bench/app@10.89.2.9:48056 closing because: query_wait_timeout (age=5s)
-2026-12-06 19:36:40.014 UTC [1] WARNING C-0x558bd8090130: bench/app@10.89.2.9:48056 pooler error: query_wait_timeout
-2026-12-06 19:36:40.014 UTC [1] LOG C-0x558bd8090818: bench/app@10.89.2.9:48068 closing because: query_wait_timeout (age=5s)
-2026-12-06 19:36:40.014 UTC [1] WARNING C-0x558bd8090818: bench/app@10.89.2.9:48068 pooler error: query_wait_timeout
-2026-12-06 19:36:40.014 UTC [1] LOG C-0x558bd80b92d0: bench/app@10.89.2.9:48082 closing because: query_wait_timeout (age=5s)
-2026-12-06 19:36:40.014 UTC [1] WARNING C-0x558bd80b92d0: bench/app@10.89.2.9:48082 pooler error: query_wait_timeout
-2026-12-06 19:36:40.014 UTC [1] LOG C-0x558bd80b99b8: bench/app@10.89.2.9:48088 closing because: query_wait_timeout (age=5s)
-2026-12-06 19:36:40.014 UTC [1] WARNING C-0x558bd80b99b8: bench/app@10.89.2.9:48088 pooler error: query_wait_timeout
-2026-12-06 19:36:40.014 UTC [1] LOG C-0x558bd807b5b0: bench/app@10.89.2.9:57760 closing because: query_wait_timeout (age=57s)
-2026-12-06 19:36:40.014 UTC [1] WARNING C-0x558bd807b5b0: bench/app@10.89.2.9:57760 pooler error: query_wait_timeout
-2026-12-06 19:36:40.014 UTC [1] LOG C-0x558bd807c380: bench/app@10.89.2.9:57764 closing because: query_wait_timeout (age=57s)
-2026-12-06 19:36:40.014 UTC [1] WARNING C-0x558bd807c380: bench/app@10.89.2.9:57764 pooler error: query_wait_timeout
-2026-12-06 19:36:40.347 UTC [1] LOG C-0x558bd807f3d8: bench/app@10.89.2.9:57856 closing because: query_wait_timeout (age=57s)
-2026-12-06 19:36:40.347 UTC [1] WARNING C-0x558bd807f3d8: bench/app@10.89.2.9:57856 pooler error: query_wait_timeout
-2026-12-06 19:36:40.678 UTC [1] LOG C-0x558bd807ca68: bench/app@10.89.2.9:57770 closing because: query_wait_timeout (age=58s)
-2026-12-06 19:36:40.678 UTC [1] WARNING C-0x558bd807ca68: bench/app@10.89.2.9:57770 pooler error: query_wait_timeout
-2026-12-06 19:36:40.678 UTC [1] LOG C-0x558bd807bc98: bench/app@10.89.2.9:57762 closing because: query_wait_timeout (age=58s)
-2026-12-06 19:36:40.678 UTC [1] WARNING C-0x558bd807bc98: bench/app@10.89.2.9:57762 pooler error: query_wait_timeout
-2026-12-06 19:36:40.678 UTC [1] LOG C-0x558bd807fac0: bench/app@10.89.2.9:57858 closing because: query_wait_timeout (age=58s)
-2026-12-06 19:36:40.678 UTC [1] WARNING C-0x558bd807fac0: bench/app@10.89.2.9:57858 pooler error: query_wait_timeout
-2026-12-06 19:36:40.678 UTC [1] LOG C-0x558bd807d838: bench/app@10.89.2.9:57784 closing because: query_wait_timeout (age=58s)
-2026-12-06 19:36:40.678 UTC [1] WARNING C-0x558bd807d838: bench/app@10.89.2.9:57784 pooler error: query_wait_timeout
-2026-12-06 19:36:41.013 UTC [1] LOG C-0x558bd807d150: bench/app@10.89.2.9:57768 closing because: query_wait_timeout (age=58s)
-2026-12-06 19:36:41.013 UTC [1] WARNING C-0x558bd807d150: bench/app@10.89.2.9:57768 pooler error: query_wait_timeout
-2026-12-06 19:36:41.345 UTC [1] LOG C-0x558bd807e608: bench/app@10.89.2.9:57830 closing because: query_wait_timeout (age=58s)
-2026-12-06 19:36:41.346 UTC [1] WARNING C-0x558bd807e608: bench/app@10.89.2.9:57830 pooler error: query_wait_timeout
-2026-12-06 19:36:43.014 UTC [1] LOG C-0x558bd807df20: bench/app@10.89.2.9:57814 closing because: query_wait_timeout (age=60s)
-2026-12-06 19:36:43.014 UTC [1] WARNING C-0x558bd807df20: bench/app@10.89.2.9:57814 pooler error: query_wait_timeout
-2026-12-06 19:36:43.346 UTC [1] LOG C-0x558bd80ba0a0: bench/app@10.89.2.9:48094 closing because: query_wait_timeout (age=5s)
-2026-12-06 19:36:43.346 UTC [1] WARNING C-0x558bd80ba0a0: bench/app@10.89.2.9:48094 pooler error: query_wait_timeout
-2026-12-06 19:36:46.013 UTC [1] LOG stats: 6 xacts/s, 6 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 155 B/s, out 399 B/s, xact 4700258 us, query 4700258 us, wait 4417277 us
-2026-12-06 19:36:46.382 UTC [1] LOG C-0x558bd80ba0a0: bench/app@10.89.2.9:49478 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:48.013 UTC [1] LOG C-0x558bd807ecf0: bench/app@10.89.2.9:57842 closing because: query_wait_timeout (age=65s)
-2026-12-06 19:36:48.013 UTC [1] WARNING C-0x558bd807ecf0: bench/app@10.89.2.9:57842 pooler error: query_wait_timeout
-2026-12-06 19:36:48.370 UTC [1] LOG C-0x558bd807ecf0: bench/app@10.89.2.9:49492 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:36:51.678 UTC [1] LOG C-0x558bd80ba0a0: bench/app@10.89.2.9:49478 closing because: query_wait_timeout (age=5s)
-2026-12-06 19:36:51.678 UTC [1] WARNING C-0x558bd80ba0a0: bench/app@10.89.2.9:49478 pooler error: query_wait_timeout
-2026-12-06 19:36:53.678 UTC [1] LOG C-0x558bd807ecf0: bench/app@10.89.2.9:49492 closing because: query_wait_timeout (age=5s)
-2026-12-06 19:36:53.678 UTC [1] WARNING C-0x558bd807ecf0: bench/app@10.89.2.9:49492 pooler error: query_wait_timeout
-2026-12-06 19:36:56.013 UTC [1] LOG stats: 6 xacts/s, 6 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 150 B/s, out 390 B/s, xact 5816533 us, query 5816533 us, wait 5008553 us
-2026-12-06 19:36:58.701 UTC [1] LOG C-0x558bd807ecf0: bench/app@10.89.2.9:33780 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:37:03.914 UTC [1] LOG C-0x558bd807ecf0: bench/app@10.89.2.9:33780 closing because: client close request (age=5s)
-2026-12-06 19:37:04.677 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:42818 closing because: client_idle_timeout (age=30s)
-2026-12-06 19:37:04.677 UTC [1] WARNING C-0x558bd80801a8: bench/app@10.89.2.9:42818 pooler error: client_idle_timeout
-2026-12-06 19:37:06.013 UTC [1] LOG stats: 6 xacts/s, 6 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 156 B/s, out 405 B/s, xact 5995459 us, query 5995459 us, wait 5010525 us
-2026-12-06 19:37:08.940 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:39940 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:37:11.702 UTC [1] LOG C-0x558bd807ecf0: bench/app@10.89.2.9:39946 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:37:14.013 UTC [1] LOG C-0x558bd80801a8: bench/app@10.89.2.9:39940 closing because: query_wait_timeout (age=5s)
-2026-12-06 19:37:14.013 UTC [1] WARNING C-0x558bd80801a8: bench/app@10.89.2.9:39940 pooler error: query_wait_timeout
-2026-12-06 19:37:14.931 UTC [1] LOG C-0x558bd8089998: bench/app@10.89.2.9:47920 closing because: client close request (age=40s)
-2026-12-06 19:37:14.931 UTC [1] LOG C-0x558bd808a768: bench/app@10.89.2.9:47950 closing because: client close request (age=40s)
-2026-12-06 19:37:14.932 UTC [1] LOG C-0x558bd8088bc8: bench/app@10.89.2.9:47914 closing because: client close request (age=40s)
-2026-12-06 19:37:14.932 UTC [1] LOG C-0x558bd80884e0: bench/app@10.89.2.9:47900 closing because: client close request (age=40s)
-2026-12-06 19:37:14.932 UTC [1] LOG C-0x558bd80892b0: bench/app@10.89.2.9:47918 closing because: client close request (age=40s)
-2026-12-06 19:37:14.932 UTC [1] LOG C-0x558bd808a080: bench/app@10.89.2.9:47936 closing because: client close request (age=40s)
-2026-12-06 19:37:15.933 UTC [1] LOG C-0x558bd808bc20: bench/app@10.89.2.9:47978 closing because: client close request (age=41s)
-2026-12-06 19:37:15.933 UTC [1] LOG C-0x558bd808b538: bench/app@10.89.2.9:47968 closing because: client close request (age=41s)
-2026-12-06 19:37:15.933 UTC [1] LOG C-0x558bd808c9f0: bench/app@10.89.2.9:47998 closing because: client close request (age=41s)
-2026-12-06 19:37:15.933 UTC [1] LOG C-0x558bd808ae50: bench/app@10.89.2.9:47966 closing because: client close request (age=41s)
-2026-12-06 19:37:15.933 UTC [1] LOG C-0x558bd808c308: bench/app@10.89.2.9:47990 closing because: client close request (age=41s)
-2026-12-06 19:37:15.934 UTC [1] LOG C-0x558bd808d0d8: bench/app@10.89.2.9:48008 closing because: client close request (age=41s)
-2026-12-06 19:37:16.013 UTC [1] LOG stats: 4 xacts/s, 4 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 149 B/s, out 389 B/s, xact 7210438 us, query 7210438 us, wait 5007161 us
-2026-12-06 19:37:16.935 UTC [1] LOG C-0x558bd808fa48: bench/app@10.89.2.9:48052 closing because: client close request (age=42s)
-2026-12-06 19:37:16.935 UTC [1] LOG C-0x558bd808dea8: bench/app@10.89.2.9:48016 closing because: client close request (age=42s)
-2026-12-06 19:37:16.935 UTC [1] LOG C-0x558bd808e590: bench/app@10.89.2.9:48022 closing because: client close request (age=42s)
-2026-12-06 19:37:16.935 UTC [1] LOG C-0x558bd808ec78: bench/app@10.89.2.9:48038 closing because: client close request (age=42s)
-2026-12-06 19:37:16.935 UTC [1] LOG C-0x558bd808f360: bench/app@10.89.2.9:48040 closing because: client close request (age=42s)
-2026-12-06 19:37:16.936 UTC [1] LOG C-0x558bd808d7c0: bench/app@10.89.2.9:48010 closing because: client close request (age=42s)
-2026-12-06 19:37:17.013 UTC [1] LOG C-0x558bd8081660: bench/app@10.89.2.9:47772 closing because: query_wait_timeout (age=42s)
-2026-12-06 19:37:17.014 UTC [1] WARNING C-0x558bd8081660: bench/app@10.89.2.9:47772 pooler error: query_wait_timeout
-2026-12-06 19:37:17.056 UTC [1] LOG C-0x558bd807ecf0: bench/app@10.89.2.9:39946 closing because: client close request (age=5s)
-2026-12-06 19:37:17.936 UTC [1] LOG C-0x558bd8081d48: bench/app@10.89.2.9:47786 closing because: client close request (age=43s)
-2026-12-06 19:37:17.936 UTC [1] LOG C-0x558bd8080f78: bench/app@10.89.2.9:47770 closing because: client close request (age=43s)
-2026-12-06 19:37:17.936 UTC [1] LOG C-0x558bd8080890: bench/app@10.89.2.9:47766 closing because: client close request (age=43s)
-2026-12-06 19:37:17.937 UTC [1] LOG C-0x558bd8082b18: bench/app@10.89.2.9:47790 closing because: client close request (age=43s)
-2026-12-06 19:37:17.937 UTC [1] LOG C-0x558bd8082430: bench/app@10.89.2.9:47788 closing because: client close request (age=43s)
-2026-12-06 19:37:18.057 UTC [1] LOG C-0x558bd8084da0: bench/app@10.89.2.9:47824 closing because: client close request (age=43s)
-2026-12-06 19:37:18.938 UTC [1] LOG C-0x558bd80838e8: bench/app@10.89.2.9:47808 closing because: client close request (age=44s)
-2026-12-06 19:37:18.938 UTC [1] LOG C-0x558bd80846b8: bench/app@10.89.2.9:47816 closing because: client close request (age=44s)
-2026-12-06 19:37:18.938 UTC [1] LOG C-0x558bd8085488: bench/app@10.89.2.9:47836 closing because: client close request (age=44s)
-2026-12-06 19:37:18.938 UTC [1] LOG C-0x558bd8083fd0: bench/app@10.89.2.9:47812 closing because: client close request (age=44s)
-2026-12-06 19:37:18.938 UTC [1] LOG C-0x558bd8083200: bench/app@10.89.2.9:47798 closing because: client close request (age=44s)
-2026-12-06 19:37:19.037 UTC [1] LOG C-0x558bd8083200: bench/app@10.89.2.9:45162 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:37:19.058 UTC [1] LOG C-0x558bd8087028: bench/app@10.89.2.9:47874 closing because: client close request (age=44s)
-2026-12-06 19:37:19.059 UTC [1] LOG C-0x558bd8083200: bench/app@10.89.2.9:45162 closing because: client close request (age=0s)
-2026-12-06 19:37:19.939 UTC [1] LOG C-0x558bd8086258: bench/app@10.89.2.9:47858 closing because: client close request (age=45s)
-2026-12-06 19:37:19.940 UTC [1] LOG C-0x558bd8085b70: bench/app@10.89.2.9:47842 closing because: client close request (age=45s)
-2026-12-06 19:37:19.940 UTC [1] LOG C-0x558bd8086940: bench/app@10.89.2.9:47864 closing because: client close request (age=45s)
-2026-12-06 19:37:19.940 UTC [1] LOG C-0x558bd8087710: bench/app@10.89.2.9:47888 closing because: client close request (age=45s)
-2026-12-06 19:37:19.940 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:47896 closing because: client close request (age=45s)
-2026-12-06 19:37:20.108 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:45172 login attempt: db=pgbouncer user=postgres tls=no replication=no
-2026-12-06 19:37:20.116 UTC [1] LOG PAUSE command issued
-2026-12-06 19:37:20.116 UTC [1] LOG S-0x558bd80923d8: bench/app@10.89.2.5:5432 closing because: pause mode (age=89s)
-2026-12-06 19:37:20.116 UTC [1] LOG S-0x558bd8093f78: bench/app@10.89.2.5:5432 closing because: pause mode (age=57s)
-2026-12-06 19:37:20.116 UTC [1] LOG S-0x558bd8090f20: bench/app@10.89.2.5:5432 closing because: pause mode (age=97s)
-2026-12-06 19:37:20.116 UTC [1] LOG S-0x558bd80931a8: bench/app@10.89.2.5:5432 closing because: pause mode (age=70s)
-2026-12-06 19:37:20.116 UTC [1] LOG S-0x558bd8093890: bench/app@10.89.2.5:5432 closing because: pause mode (age=69s)
-2026-12-06 19:37:20.116 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.5:5432 closing because: pause mode (age=90s)
-2026-12-06 19:37:20.117 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:45172 closing because: client close request (age=0s)
-2026-12-06 19:37:24.082 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:45176 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:37:26.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 64 B/s, out 237 B/s, xact 47267668 us, query 47267668 us, wait 4663433 us
-2026-12-06 19:37:26.323 UTC [1] LOG C-0x558bd8087710: pgbouncer/postgres@10.89.2.9:41270 login attempt: db=pgbouncer user=postgres tls=no replication=no
-2026-12-06 19:37:26.327 UTC [1] LOG RESUME command issued
-2026-12-06 19:37:26.327 UTC [1] LOG C-0x558bd8087710: pgbouncer/postgres@10.89.2.9:41270 closing because: client close request (age=0s)
-2026-12-06 19:37:26.327 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.5:5432 new connection to server (from 10.89.2.8:55800)
-2026-12-06 19:37:26.335 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:45176 closing because: client close request (age=2s)
-2026-12-06 19:37:26.447 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:41284 login attempt: db=pgbouncer user=postgres tls=no replication=no
-2026-12-06 19:37:26.451 UTC [1] LOG DISABLE 'bench' command issued
-2026-12-06 19:37:26.451 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:41284 closing because: client close request (age=0s)
-2026-12-06 19:37:26.567 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41296 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:37:26.571 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41296 closing because: database "bench" is disabled (age=0s)
-2026-12-06 19:37:26.571 UTC [1] WARNING C-0x558bd8087df8: bench/app@10.89.2.9:41296 pooler error: database "bench" is disabled
-2026-12-06 19:37:26.748 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:41310 login attempt: db=pgbouncer user=postgres tls=no replication=no
-2026-12-06 19:37:26.752 UTC [1] LOG ENABLE 'bench' command issued
-2026-12-06 19:37:26.752 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:41310 closing because: client close request (age=0s)
-2026-12-06 19:37:26.888 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:41318 login attempt: db=pgbouncer user=postgres tls=no replication=no
-2026-12-06 19:37:26.893 UTC [1] LOG KILL 'bench' command issued
-2026-12-06 19:37:26.893 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.5:5432 closing because: database removed (age=0s)
-2026-12-06 19:37:26.893 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:41318 closing because: client close request (age=0s)
-2026-12-06 19:37:29.046 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:41326 login attempt: db=pgbouncer user=postgres tls=no replication=no
-2026-12-06 19:37:29.051 UTC [1] LOG RESUME 'bench' command issued
-2026-12-06 19:37:29.051 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:41326 closing because: client close request (age=0s)
-2026-12-06 19:37:29.189 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41332 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:37:29.192 UTC [1] ERROR C-0x558bd8087df8: bench/app@10.89.2.9:41332 password authentication failed
-2026-12-06 19:37:29.192 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41332 closing because: SASL authentication failed (age=0s)
-2026-12-06 19:37:29.192 UTC [1] WARNING C-0x558bd8087df8: bench/app@10.89.2.9:41332 pooler error: SASL authentication failed
-2026-12-06 19:37:29.328 UTC [1] LOG C-0x558bd8087df8: (nodb)/app@10.89.2.9:41344 login attempt: db=nosuchdb user=app tls=no replication=no
-2026-12-06 19:37:29.331 UTC [1] LOG C-0x558bd8087df8: (nodb)/app@10.89.2.9:41344 login failed: db=nosuchdb user=app
-2026-12-06 19:37:29.331 UTC [1] LOG C-0x558bd8087df8: (nodb)/app@10.89.2.9:41344 closing because: no such database: nosuchdb (age=0s)
-2026-12-06 19:37:29.331 UTC [1] WARNING C-0x558bd8087df8: (nodb)/app@10.89.2.9:41344 pooler error: no such database: nosuchdb
-2026-12-06 19:37:29.464 UTC [1] LOG C-0x558bd8087df8: (nodb)/(nouser)@10.89.2.9:41350 no such user: nobody
-2026-12-06 19:37:29.464 UTC [1] LOG C-0x558bd8087df8: (nodb)/nobody@10.89.2.9:41350 login attempt: db=bench user=nobody tls=no replication=no
-2026-12-06 19:37:29.468 UTC [1] ERROR C-0x558bd8087df8: (nodb)/nobody@10.89.2.9:41350 password authentication failed
-2026-12-06 19:37:29.468 UTC [1] LOG C-0x558bd8087df8: (nodb)/nobody@10.89.2.9:41350 closing because: SASL authentication failed (age=0s)
-2026-12-06 19:37:29.468 UTC [1] WARNING C-0x558bd8087df8: (nodb)/nobody@10.89.2.9:41350 pooler error: SASL authentication failed
-2026-12-06 19:37:31.359 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41364 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:37:31.363 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.5:5432 new connection to server (from 10.89.2.8:55810)
-2026-12-06 19:37:31.370 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41364 closing because: client close request (age=0s)
-2026-12-06 19:37:36.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 6 B/s, out 10 B/s, xact 119 us, query 119 us, wait 5793 us
-2026-12-06 19:37:36.393 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:57440 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:37:36.397 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:57440 closing because: client close request (age=0s)
-2026-12-06 19:37:37.080 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:57454 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:37:37.205 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:57454 closing because: client close request (age=0s)
-2026-12-06 19:37:41.420 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:57466 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:37:41.425 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:57466 closing because: client close request (age=0s)
-2026-12-06 19:37:46.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 28 B/s, out 81 B/s, xact 40445 us, query 40445 us, wait 0 us
-2026-12-06 19:37:46.448 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:46472 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:37:46.452 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:46472 closing because: client close request (age=0s)
-2026-12-06 19:37:49.631 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:46476 login attempt: db=pgbouncer user=postgres tls=no replication=no
-2026-12-06 19:37:49.635 UTC [1] LOG RELOAD command issued
-2026-12-06 19:37:49.635 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:46476 closing because: client close request (age=0s)
-2026-12-06 19:37:51.475 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:46486 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:37:51.483 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:46486 closing because: client close request (age=0s)
-2026-12-06 19:37:56.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 12 B/s, out 12 B/s, xact 189 us, query 189 us, wait 0 us
-2026-12-06 19:37:56.507 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:39014 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:37:56.511 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:39014 closing because: client close request (age=0s)
-2026-12-06 19:37:57.233 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:39026 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:37:57.362 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:39026 closing because: client close request (age=0s)
-2026-12-06 19:38:01.535 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:39032 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:38:01.539 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:39032 closing because: client close request (age=0s)
-2026-12-06 19:38:06.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 28 B/s, out 81 B/s, xact 40315 us, query 40315 us, wait 0 us
-2026-12-06 19:38:06.564 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:58372 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:38:06.569 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:58372 closing because: client close request (age=0s)
-2026-12-06 19:38:11.592 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:58384 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:38:11.596 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:58384 closing because: client close request (age=0s)
-2026-12-06 19:38:16.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 12 B/s, out 12 B/s, xact 308 us, query 308 us, wait 0 us
-2026-12-06 19:38:16.619 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41488 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:38:16.624 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41488 closing because: client close request (age=0s)
-2026-12-06 19:38:17.385 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41496 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:38:17.504 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41496 closing because: client close request (age=0s)
-2026-12-06 19:38:21.648 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41510 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:38:21.652 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:41510 closing because: client close request (age=0s)
-2026-12-06 19:38:26.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 28 B/s, out 81 B/s, xact 38381 us, query 38381 us, wait 0 us
-2026-12-06 19:38:26.675 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:53698 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:38:26.679 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:53698 closing because: client close request (age=0s)
-2026-12-06 19:38:31.703 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:53712 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:38:31.709 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:53712 closing because: client close request (age=0s)
-2026-12-06 19:38:36.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 12 B/s, out 12 B/s, xact 307 us, query 307 us, wait 0 us
-2026-12-06 19:38:36.734 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:38322 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:38:36.738 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:38322 closing because: client close request (age=0s)
-2026-12-06 19:38:37.532 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:38338 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:38:37.669 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:38338 closing because: client close request (age=0s)
-2026-12-06 19:38:41.762 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:38346 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:38:41.766 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:38346 closing because: client close request (age=0s)
-2026-12-06 19:38:46.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 28 B/s, out 81 B/s, xact 44028 us, query 44028 us, wait 0 us
-2026-12-06 19:38:46.788 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:57334 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:38:46.794 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:57334 closing because: client close request (age=0s)
-2026-12-06 19:38:51.817 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:57342 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:38:51.821 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:57342 closing because: client close request (age=0s)
-2026-12-06 19:38:56.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 12 B/s, out 12 B/s, xact 321 us, query 321 us, wait 0 us
-2026-12-06 19:38:56.844 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:54310 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:38:56.848 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:54310 closing because: client close request (age=0s)
-2026-12-06 19:38:57.692 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:54324 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:38:57.812 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:54324 closing because: client close request (age=0s)
-2026-12-06 19:39:01.871 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:54334 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:39:01.876 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:54334 closing because: client close request (age=0s)
-2026-12-06 19:39:06.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 28 B/s, out 81 B/s, xact 38324 us, query 38324 us, wait 0 us
-2026-12-06 19:39:06.899 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:44870 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:39:06.903 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:44870 closing because: client close request (age=0s)
-2026-12-06 19:39:11.925 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:44876 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:39:11.930 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:44876 closing because: client close request (age=0s)
-2026-12-06 19:39:16.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 12 B/s, out 12 B/s, xact 281 us, query 281 us, wait 0 us
-2026-12-06 19:39:16.955 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:55094 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:39:16.959 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:55094 closing because: client close request (age=0s)
-2026-12-06 19:39:17.836 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:55106 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:39:18.168 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:55106 closing because: client close request (age=0s)
-2026-12-06 19:39:21.982 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:55118 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:39:21.987 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:55118 closing because: client close request (age=0s)
-2026-12-06 19:39:26.012 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 28 B/s, out 81 B/s, xact 109017 us, query 109017 us, wait 0 us
-2026-12-06 19:39:36.012 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:39:38.191 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:59634 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:39:38.310 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:59634 closing because: client close request (age=0s)
-2026-12-06 19:39:46.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 15 B/s, out 68 B/s, xact 115066 us, query 115066 us, wait 0 us
-2026-12-06 19:39:56.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:40:06.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:40:16.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:40:26.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:40:36.011 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:40:46.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:40:56.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:41:06.012 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:41:16.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:41:26.011 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:41:36.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:41:46.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:41:56.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:42:06.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:42:16.012 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:42:26.011 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:42:36.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:42:46.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:42:50.465 UTC [1] WARNING S-0x558bd8091cf0: bench/app@10.89.2.5:5432 got packet 'N' from server when not linked
-2026-12-06 19:42:50.466 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.5:5432 closing because: server conn crashed? (age=319s)
-2026-12-06 19:42:56.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 39 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:43:06.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:43:16.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:43:25.987 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:39226 login attempt: db=pgbouncer user=postgres tls=no replication=no
-2026-12-06 19:43:25.994 UTC [1] LOG PAUSE command issued
-2026-12-06 19:43:25.994 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:39226 closing because: client close request (age=0s)
-2026-12-06 19:43:26.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:43:26.107 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:39242 login attempt: db=pgbouncer user=postgres tls=no replication=no
-2026-12-06 19:43:26.111 UTC [1] LOG RELOAD command issued
-2026-12-06 19:43:26.112 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:39242 closing because: client close request (age=0s)
-2026-12-06 19:43:26.244 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:39256 login attempt: db=pgbouncer user=postgres tls=no replication=no
-2026-12-06 19:43:26.252 UTC [1] LOG RESUME command issued
-2026-12-06 19:43:26.252 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:39256 closing because: client close request (age=0s)
-2026-12-06 19:43:36.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:43:46.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:43:56.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:44:06.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:44:16.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:44:25.951 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:58526 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:44:25.959 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.6:5432 new connection to server (from 10.89.2.8:35564)
-2026-12-06 19:44:25.968 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:58526 closing because: client close request (age=0s)
-2026-12-06 19:44:25.968 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:58540 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:44:25.972 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.6:5432 closing because: server conn crashed? (age=0s)
-2026-12-06 19:44:25.973 UTC [1] LOG C-0x558bd8087710: bench/app@10.89.2.9:58554 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:44:25.986 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.6:5432 closing because: connect failed (age=0s)
-2026-12-06 19:44:26.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 53 B/s, out 22 B/s, xact 876 us, query 876 us, wait 3220 us
-2026-12-06 19:44:26.043 UTC [1] LOG C-0x558bd8087710: bench/app@10.89.2.9:58554 closing because: server login has been failing, cached error: connect failed (server_login_retry) (age=0s)
-2026-12-06 19:44:26.043 UTC [1] WARNING C-0x558bd8087710: bench/app@10.89.2.9:58554 pooler error: server login has been failing, cached error: connect failed (server_login_retry)
-2026-12-06 19:44:36.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:44:41.014 UTC [1] WARNING DNS lookup failed: pg2: result=0
-2026-12-06 19:44:41.014 UTC [1] LOG S-0x558bd8091cf0: bench/app@(bad-af):0 closing because: server DNS lookup failed (age=0s)
-2026-12-06 19:44:46.013 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:58540 closing because: query_wait_timeout (age=20s)
-2026-12-06 19:44:46.014 UTC [1] WARNING C-0x558bd8087df8: bench/app@10.89.2.9:58540 pooler error: query_wait_timeout
-2026-12-06 19:44:46.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:44:56.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:44:56.761 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:56652 login attempt: db=pgbouncer user=postgres tls=no replication=no
-2026-12-06 19:44:56.765 UTC [1] LOG PAUSE command issued
-2026-12-06 19:44:56.765 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:56652 closing because: client close request (age=0s)
-2026-12-06 19:44:56.888 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:56666 login attempt: db=pgbouncer user=postgres tls=no replication=no
-2026-12-06 19:44:56.892 UTC [1] LOG RELOAD command issued
-2026-12-06 19:44:56.892 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:56666 closing because: client close request (age=0s)
-2026-12-06 19:44:57.005 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:56678 login attempt: db=pgbouncer user=postgres tls=no replication=no
-2026-12-06 19:44:57.012 UTC [1] LOG RESUME command issued
-2026-12-06 19:44:57.012 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:56678 closing because: client close request (age=0s)
-2026-12-06 19:45:06.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:45:16.014 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:45:26.013 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:45:31.662 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:53288 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:45:31.670 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.7:5432 new connection to server (from 10.89.2.8:57924)
-2026-12-06 19:45:31.700 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:53288 closing because: client close request (age=0s)
-2026-12-06 19:45:31.702 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:53300 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:45:31.705 UTC [1] LOG C-0x558bd8087710: bench/app@10.89.2.9:53304 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:45:32.610 UTC [1] LOG S-0x558bd8093890: bench/app@10.89.2.7:5432 new connection to server (from 10.89.2.8:57926)
-2026-12-06 19:45:36.013 UTC [1] LOG stats: 5 xacts/s, 35 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 2193 B/s, out 958 B/s, xact 4130 us, query 566 us, wait 285 us
-2026-12-06 19:45:46.014 UTC [1] LOG stats: 9 xacts/s, 69 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 4279 B/s, out 1863 B/s, xact 10480 us, query 1442 us, wait 0 us
-2026-12-06 19:45:52.206 UTC [1] WARNING S-0x558bd8093890: bench/app@10.89.2.7:5432 got packet 'E' from server when not linked
-2026-12-06 19:45:52.206 UTC [1] WARNING S-0x558bd8091cf0: bench/app@10.89.2.7:5432 got packet 'E' from server when not linked
-2026-12-06 19:45:52.206 UTC [1] LOG S-0x558bd8093890: bench/app@10.89.2.7:5432 closing because: server conn crashed? (age=19s)
-2026-12-06 19:45:52.206 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.7:5432 closing because: server conn crashed? (age=20s)
-2026-12-06 19:45:52.264 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.7:5432 new connection to server (from 10.89.2.8:44984)
-2026-12-06 19:45:52.265 UTC [1] WARNING server login failed: FATAL the database system is shutting down
-2026-12-06 19:45:52.265 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.7:5432 closing because: the database system is shutting down (age=0s)
-2026-12-06 19:45:52.303 UTC [1] LOG C-0x558bd8087710: bench/app@10.89.2.9:53304 closing because: server login has been failing, cached error: the database system is shutting down (server_login_retry) (age=20s)
-2026-12-06 19:45:52.303 UTC [1] WARNING C-0x558bd8087710: bench/app@10.89.2.9:53304 pooler error: server login has been failing, cached error: the database system is shutting down (server_login_retry)
-2026-12-06 19:45:56.013 UTC [1] LOG stats: 5 xacts/s, 38 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 2308 B/s, out 1028 B/s, xact 4346 us, query 592 us, wait 0 us
-2026-12-06 19:46:06.009 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:46:07.342 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.7:5432 new connection to server (from 10.89.2.8:48750)
-2026-12-06 19:46:07.352 UTC [1] LOG C-0x558bd8087df8: bench/app@10.89.2.9:53300 closing because: client close request (age=35s)
-2026-12-06 19:46:07.352 UTC [1] LOG S-0x558bd8091cf0: bench/app@10.89.2.7:5432 closing because: client disconnect while server was not ready (age=0s)
-2026-12-06 19:46:16.009 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 9 B/s, out 18 B/s, xact 0 us, query 15088331 us, wait 15086869 us
-2026-12-06 19:46:26.009 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:46:36.009 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:46:45.547 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:49372 login attempt: db=pgbouncer user=postgres tls=no replication=no
-2026-12-06 19:46:45.551 UTC [1] LOG PAUSE command issued
-2026-12-06 19:46:45.551 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:49372 closing because: client close request (age=0s)
-2026-12-06 19:46:45.711 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:49386 login attempt: db=pgbouncer user=postgres tls=no replication=no
-2026-12-06 19:46:45.715 UTC [1] LOG RELOAD command issued
-2026-12-06 19:46:45.716 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:49386 closing because: client close request (age=0s)
-2026-12-06 19:46:45.856 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:49402 login attempt: db=pgbouncer user=postgres tls=no replication=no
-2026-12-06 19:46:45.863 UTC [1] LOG RESUME command issued
-2026-12-06 19:46:45.863 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:49402 closing because: client close request (age=0s)
-2026-12-06 19:46:46.009 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:46:56.011 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:47:06.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:47:16.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:47:26.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:47:36.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:47:46.011 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:47:55.511 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:35052 login attempt: db=pgbouncer user=postgres tls=no replication=no
-2026-12-06 19:47:55.515 UTC [1] LOG PAUSE command issued
-2026-12-06 19:47:55.515 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:35052 closing because: client close request (age=0s)
-2026-12-06 19:47:55.640 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:35060 login attempt: db=pgbouncer user=postgres tls=no replication=no
-2026-12-06 19:47:55.644 UTC [1] LOG RELOAD command issued
-2026-12-06 19:47:55.645 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:35060 closing because: client close request (age=0s)
-2026-12-06 19:47:55.791 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:35066 login attempt: db=pgbouncer user=postgres tls=no replication=no
-2026-12-06 19:47:55.798 UTC [1] LOG RESUME command issued
-2026-12-06 19:47:55.798 UTC [1] LOG C-0x558bd8087df8: pgbouncer/postgres@10.89.2.9:35066 closing because: client close request (age=0s)
-2026-12-06 19:47:56.011 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:48:06.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:48:16.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:48:26.009 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:48:36.011 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:48:46.011 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:48:56.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:49:06.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:49:16.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:49:26.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:49:36.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:49:46.010 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
-2026-12-06 19:49:53.935 UTC [1] LOG got SIGINT, shutting down, waiting for all servers connections to be released
-2026-12-06 19:49:54.009 UTC [1] LOG server connections dropped, exiting
-2026-12-06 19:49:59.079 UTC [1] LOG kernel file descriptor limit: 524288 (hard: 524288); max_client_conn: 300, max expected fd use: 372
-2026-12-06 19:49:59.080 UTC [1] LOG listening on 0.0.0.0:6432
-2026-12-06 19:49:59.080 UTC [1] LOG listening on unix:/tmp/.s.PGSQL.6432
-2026-12-06 19:49:59.080 UTC [1] LOG process up: PgBouncer 1.26.1, libevent 2.1.13-stable (epoll), adns: c-ares 1.34.5, tls: OpenSSL 3.5.9 29 Sep 2026
-2026-12-06 19:50:02.191 UTC [1] LOG C-0x562afae1d500: bench/app@10.89.2.9:48918 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:50:02.199 UTC [1] LOG S-0x562afae32e70: bench/app@10.89.2.14:5432 new connection to server (from 10.89.2.15:59594)
-2026-12-06 19:50:02.208 UTC [1] LOG C-0x562afae1d500: bench/app@10.89.2.9:48918 closing because: client close request (age=0s)
-2026-12-06 19:50:02.208 UTC [1] LOG C-0x562afae1d500: bench/app@10.89.2.9:48926 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:50:02.212 UTC [1] LOG C-0x562afae1dbe8: bench/app@10.89.2.9:48930 login attempt: db=bench user=app tls=no replication=no
-2026-12-06 19:50:02.956 UTC [1] LOG S-0x562afae33558: bench/app@10.89.2.14:5432 new connection to server (from 10.89.2.15:59610)
-2026-12-06 19:50:09.082 UTC [1] LOG stats: 5 xacts/s, 34 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 2149 B/s, out 940 B/s, xact 4309 us, query 586 us, wait 243 us
-2026-12-06 19:50:19.081 UTC [1] LOG stats: 8 xacts/s, 56 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 3465 B/s, out 1508 B/s, xact 21320 us, query 2995 us, wait 0 us
-2026-12-06 19:50:22.182 UTC [1] LOG C-0x562afae1d500: bench/app@10.89.2.9:48926 closing because: client close request (age=19s)
-2026-12-06 19:50:22.206 UTC [1] LOG C-0x562afae1dbe8: bench/app@10.89.2.9:48930 closing because: client close request (age=19s)
-2026-12-06 19:50:22.319 UTC [1] LOG C-0x562afae1dbe8: pgbouncer/postgres@10.89.2.9:47132 login attempt: db=pgbouncer user=postgres tls=no replication=no
-2026-12-06 19:50:22.326 UTC [1] LOG SHUTDOWN command issued
+2026-12-07 01:11:15.448 UTC [1] LOG kernel file descriptor limit: 524288 (hard: 524288); max_client_conn: 300, max expected fd use: 344
+2026-12-07 01:11:15.448 UTC [1] LOG listening on 0.0.0.0:6432
+2026-12-07 01:11:15.448 UTC [1] LOG listening on unix:/tmp/.s.PGSQL.6432
+2026-12-07 01:11:15.448 UTC [1] LOG process up: PgBouncer 1.26.1, libevent 2.1.13-stable (epoll), adns: c-ares 1.34.5, tls: OpenSSL 3.5.9 29 Sep 2026
+2026-12-07 01:11:20.991 UTC [1] LOG C-0x5616794e5a78: shop/shop_web@10.89.50.41:36898 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:11:20.993 UTC [1] LOG C-0x5616794e6848: shop/shop_web@10.89.50.41:36858 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:11:20.993 UTC [1] LOG C-0x5616794e6160: shop/shop_web@10.89.50.41:36882 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:11:20.997 UTC [1] LOG C-0x5616794e5390: shop/shop_web@10.89.50.41:36866 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:11:20.997 UTC [1] LOG C-0x5616794e6f30: shop/shop_web@10.89.50.41:36928 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:11:20.997 UTC [1] LOG C-0x5616794e7618: shop/shop_web@10.89.50.41:36934 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:11:20.997 UTC [1] LOG C-0x5616794e91b8: shop/shop_web@10.89.50.41:36958 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:11:20.998 UTC [1] LOG C-0x5616794e8ad0: shop/shop_web@10.89.50.41:36912 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:11:20.998 UTC [1] LOG C-0x5616794e7d00: shop/shop_web@10.89.50.41:36908 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:11:20.998 UTC [1] LOG C-0x5616794e98a0: shop/shop_web@10.89.50.41:36964 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:11:21.009 UTC [1] LOG C-0x5616794e83e8: shop/shop_web@10.89.50.41:36942 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:11:21.009 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:36978 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:11:21.009 UTC [1] LOG C-0x5616794ea670: shop/shop_web@10.89.50.41:36984 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:11:21.009 UTC [1] LOG C-0x5616794ead58: shop/shop_web@10.89.50.41:36948 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:11:21.009 UTC [1] LOG S-0x5616794fb5e0: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:43924)
+2026-12-07 01:11:21.025 UTC [1] LOG S-0x5616794fbcc8: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:43938)
+2026-12-07 01:11:21.034 UTC [1] LOG S-0x5616794fc3b0: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:43940)
+2026-12-07 01:11:21.042 UTC [1] LOG S-0x5616794fca98: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:43946)
+2026-12-07 01:11:21.053 UTC [1] LOG S-0x5616794fd180: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:43962)
+2026-12-07 01:11:21.068 UTC [1] LOG S-0x5616794fd868: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:43972)
+2026-12-07 01:11:21.292 UTC [1] LOG C-0x5616794eb440: shop/shop_worker@10.89.50.42:54564 login attempt: db=shop user=shop_worker tls=no replication=no
+2026-12-07 01:11:21.297 UTC [1] LOG C-0x5616794ebb28: shop/shop_worker@10.89.50.42:54556 login attempt: db=shop user=shop_worker tls=no replication=no
+2026-12-07 01:11:21.299 UTC [1] LOG S-0x5616794fdf50: shop/shop_worker@10.89.50.30:5000 new connection to server (from 10.89.50.31:43974)
+2026-12-07 01:11:21.306 UTC [1] LOG S-0x5616794fe638: shop/shop_worker@10.89.50.30:5000 new connection to server (from 10.89.50.31:43982)
+2026-12-07 01:11:45.445 UTC [1] LOG stats: 1 xacts/s, 1 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 221 B/s, out 432 B/s, xact 43935 us, query 19709 us, wait 17317 us
+2026-12-07 01:12:15.445 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 52 B/s, out 108 B/s, xact 4281 us, query 1951 us, wait 0 us
+2026-12-07 01:12:45.445 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 28 B/s, out 57 B/s, xact 1831 us, query 533 us, wait 0 us
+2026-12-07 01:13:15.446 UTC [1] LOG stats: 0 xacts/s, 1 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 70 B/s, out 83 B/s, xact 28478 us, query 727 us, wait 45 us
+2026-12-07 01:13:45.445 UTC [1] LOG stats: 0 xacts/s, 1 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 128 B/s, out 120 B/s, xact 27831 us, query 924 us, wait 0 us
+2026-12-07 01:14:15.446 UTC [1] LOG stats: 0 xacts/s, 1 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 90 B/s, out 142 B/s, xact 18125 us, query 1357 us, wait 0 us
+2026-12-07 01:14:45.446 UTC [1] LOG stats: 0 xacts/s, 1 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 137 B/s, out 104 B/s, xact 30912 us, query 1644 us, wait 0 us
+2026-12-07 01:15:15.445 UTC [1] LOG stats: 0 xacts/s, 1 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 111 B/s, out 59 B/s, xact 71656 us, query 614 us, wait 0 us
+2026-12-07 01:15:45.446 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 50 B/s, out 67 B/s, xact 3906 us, query 2185 us, wait 0 us
+2026-12-07 01:16:15.445 UTC [1] LOG stats: 0 xacts/s, 1 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 84 B/s, out 98 B/s, xact 19336 us, query 743 us, wait 0 us
+2026-12-07 01:16:45.446 UTC [1] LOG stats: 0 xacts/s, 1 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 94 B/s, out 89 B/s, xact 47832 us, query 838 us, wait 0 us
+2026-12-07 01:17:15.445 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 11 B/s, out 22 B/s, xact 869 us, query 213 us, wait 0 us
+2026-12-07 01:17:45.445 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 16 B/s, out 34 B/s, xact 748 us, query 209 us, wait 31 us
+2026-12-07 01:18:15.445 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 10 B/s, out 22 B/s, xact 829 us, query 194 us, wait 0 us
+2026-12-07 01:18:45.445 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 37 B/s, out 92 B/s, xact 961 us, query 419 us, wait 20 us
+2026-12-07 01:19:03.640 UTC [1] WARNING S-0x5616794fd180: shop/shop_web@10.89.50.30:5000 got packet 'E' from server when not linked
+2026-12-07 01:19:03.640 UTC [1] WARNING S-0x5616794fd868: shop/shop_web@10.89.50.30:5000 got packet 'E' from server when not linked
+2026-12-07 01:19:03.641 UTC [1] WARNING S-0x5616794fe638: shop/shop_worker@10.89.50.30:5000 got packet 'E' from server when not linked
+2026-12-07 01:19:03.641 UTC [1] LOG S-0x5616794fd868: shop/shop_web@10.89.50.30:5000 closing because: server conn crashed? (age=462s)
+2026-12-07 01:19:03.641 UTC [1] WARNING S-0x5616794fca98: shop/shop_web@10.89.50.30:5000 got packet 'E' from server when not linked
+2026-12-07 01:19:03.643 UTC [1] WARNING S-0x5616794fc3b0: shop/shop_web@10.89.50.30:5000 got packet 'E' from server when not linked
+2026-12-07 01:19:03.643 UTC [1] LOG S-0x5616794fd180: shop/shop_web@10.89.50.30:5000 closing because: server conn crashed? (age=462s)
+2026-12-07 01:19:03.644 UTC [1] LOG S-0x5616794fe638: shop/shop_worker@10.89.50.30:5000 closing because: server conn crashed? (age=462s)
+2026-12-07 01:19:03.645 UTC [1] LOG S-0x5616794fc3b0: shop/shop_web@10.89.50.30:5000 closing because: server conn crashed? (age=462s)
+2026-12-07 01:19:03.645 UTC [1] WARNING S-0x5616794fdf50: shop/shop_worker@10.89.50.30:5000 got packet 'E' from server when not linked
+2026-12-07 01:19:03.645 UTC [1] WARNING S-0x5616794fbcc8: shop/shop_web@10.89.50.30:5000 got packet 'E' from server when not linked
+2026-12-07 01:19:03.646 UTC [1] WARNING S-0x5616794fb5e0: shop/shop_web@10.89.50.30:5000 got packet 'E' from server when not linked
+2026-12-07 01:19:03.647 UTC [1] LOG S-0x5616794fb5e0: shop/shop_web@10.89.50.30:5000 closing because: server conn crashed? (age=462s)
+2026-12-07 01:19:03.648 UTC [1] LOG S-0x5616794fca98: shop/shop_web@10.89.50.30:5000 closing because: server conn crashed? (age=462s)
+2026-12-07 01:19:03.649 UTC [1] LOG S-0x5616794fbcc8: shop/shop_web@10.89.50.30:5000 closing because: server conn crashed? (age=462s)
+2026-12-07 01:19:03.650 UTC [1] LOG S-0x5616794fdf50: shop/shop_worker@10.89.50.30:5000 closing because: server conn crashed? (age=462s)
+2026-12-07 01:19:06.911 UTC [1] LOG S-0x5616794fdf50: shop/shop_worker@10.89.50.30:5000 new connection to server (from 10.89.50.31:59156)
+2026-12-07 01:19:08.613 UTC [1] LOG S-0x5616794fbcc8: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:59172)
+2026-12-07 01:19:15.445 UTC [1] LOG stats: 0 xacts/s, 1 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 101 B/s, out 177 B/s, xact 34958 us, query 2074 us, wait 1356 us
+2026-12-07 01:19:45.445 UTC [1] LOG stats: 0 xacts/s, 1 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 77 B/s, out 104 B/s, xact 10576 us, query 660 us, wait 0 us
+2026-12-07 01:20:15.445 UTC [1] LOG stats: 0 xacts/s, 1 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 94 B/s, out 247 B/s, xact 2015 us, query 1431 us, wait 0 us
+2026-12-07 01:20:33.163 UTC [1] LOG S-0x5616794fca98: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:44540)
+2026-12-07 01:20:45.445 UTC [1] LOG stats: 1 xacts/s, 4 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 384 B/s, out 321 B/s, xact 58117 us, query 663 us, wait 260 us
+2026-12-07 01:21:15.446 UTC [1] LOG stats: 0 xacts/s, 1 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 169 B/s, out 255 B/s, xact 15049 us, query 1997 us, wait 0 us
+2026-12-07 01:21:45.446 UTC [1] LOG stats: 0 xacts/s, 1 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 119 B/s, out 231 B/s, xact 8623 us, query 2077 us, wait 0 us
+2026-12-07 01:22:15.445 UTC [1] LOG stats: 1 xacts/s, 3 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 315 B/s, out 613 B/s, xact 13180 us, query 878 us, wait 4 us
+2026-12-07 01:22:37.492 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:36978 closing because: client unexpected eof (age=676s)
+2026-12-07 01:22:37.492 UTC [1] LOG C-0x5616794ea670: shop/shop_web@10.89.50.41:36984 closing because: client unexpected eof (age=676s)
+2026-12-07 01:22:37.492 UTC [1] LOG C-0x5616794e98a0: shop/shop_web@10.89.50.41:36964 closing because: client unexpected eof (age=676s)
+2026-12-07 01:22:37.492 UTC [1] LOG C-0x5616794e91b8: shop/shop_web@10.89.50.41:36958 closing because: client unexpected eof (age=676s)
+2026-12-07 01:22:37.492 UTC [1] LOG C-0x5616794ead58: shop/shop_web@10.89.50.41:36948 closing because: client unexpected eof (age=676s)
+2026-12-07 01:22:37.492 UTC [1] LOG C-0x5616794e83e8: shop/shop_web@10.89.50.41:36942 closing because: client unexpected eof (age=676s)
+2026-12-07 01:22:37.492 UTC [1] LOG C-0x5616794e6f30: shop/shop_web@10.89.50.41:36928 closing because: client unexpected eof (age=676s)
+2026-12-07 01:22:37.492 UTC [1] LOG C-0x5616794e7618: shop/shop_web@10.89.50.41:36934 closing because: client unexpected eof (age=676s)
+2026-12-07 01:22:37.492 UTC [1] LOG C-0x5616794e8ad0: shop/shop_web@10.89.50.41:36912 closing because: client unexpected eof (age=676s)
+2026-12-07 01:22:37.492 UTC [1] LOG C-0x5616794e7d00: shop/shop_web@10.89.50.41:36908 closing because: client unexpected eof (age=676s)
+2026-12-07 01:22:37.492 UTC [1] LOG C-0x5616794e5a78: shop/shop_web@10.89.50.41:36898 closing because: client unexpected eof (age=676s)
+2026-12-07 01:22:37.492 UTC [1] LOG C-0x5616794e6160: shop/shop_web@10.89.50.41:36882 closing because: client unexpected eof (age=676s)
+2026-12-07 01:22:37.492 UTC [1] LOG C-0x5616794e6848: shop/shop_web@10.89.50.41:36858 closing because: client unexpected eof (age=676s)
+2026-12-07 01:22:37.492 UTC [1] LOG C-0x5616794e5390: shop/shop_web@10.89.50.41:36866 closing because: client unexpected eof (age=676s)
+2026-12-07 01:22:37.862 UTC [1] LOG C-0x5616794e6848: shop/shop_web@10.89.50.41:50954 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:22:37.862 UTC [1] LOG C-0x5616794e6160: shop/shop_web@10.89.50.41:50956 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:22:37.862 UTC [1] LOG C-0x5616794e7d00: shop/shop_web@10.89.50.41:50976 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:22:37.862 UTC [1] LOG C-0x5616794e5390: shop/shop_web@10.89.50.41:50942 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:22:37.862 UTC [1] LOG C-0x5616794e5a78: shop/shop_web@10.89.50.41:50970 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:22:37.863 UTC [1] LOG C-0x5616794e8ad0: shop/shop_web@10.89.50.41:50978 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:22:37.867 UTC [1] LOG C-0x5616794e7618: shop/shop_web@10.89.50.41:50988 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:22:37.868 UTC [1] LOG C-0x5616794e83e8: shop/shop_web@10.89.50.41:51000 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:22:37.871 UTC [1] LOG C-0x5616794ead58: shop/shop_web@10.89.50.41:51004 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:22:37.874 UTC [1] LOG C-0x5616794e6f30: shop/shop_web@10.89.50.41:50996 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:22:37.874 UTC [1] LOG C-0x5616794e91b8: shop/shop_web@10.89.50.41:51012 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:22:37.874 UTC [1] LOG S-0x5616794fb5e0: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:47880)
+2026-12-07 01:22:37.886 UTC [1] LOG S-0x5616794fc3b0: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:47886)
+2026-12-07 01:22:37.887 UTC [1] LOG C-0x5616794e98a0: shop/shop_web@10.89.50.41:51026 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:22:37.888 UTC [1] LOG C-0x5616794ea670: shop/shop_web@10.89.50.41:51042 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:22:37.896 UTC [1] LOG S-0x5616794fe638: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:47900)
+2026-12-07 01:22:37.909 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:51056 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:22:45.445 UTC [1] LOG stats: 2 xacts/s, 5 queries/s, 0 client parses/s, 0 server parses/s, 1 binds/s, 0 client logins/s, in 545 B/s, out 727 B/s, xact 38566 us, query 3463 us, wait 2725 us
+2026-12-07 01:23:15.445 UTC [1] LOG stats: 2 xacts/s, 6 queries/s, 0 client parses/s, 0 server parses/s, 1 binds/s, 0 client logins/s, in 698 B/s, out 660 B/s, xact 38699 us, query 2292 us, wait 0 us
+2026-12-07 01:23:45.445 UTC [1] LOG stats: 2 xacts/s, 4 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 536 B/s, out 817 B/s, xact 36717 us, query 11329 us, wait 3 us
+2026-12-07 01:24:15.446 UTC [1] LOG stats: 2 xacts/s, 4 queries/s, 0 client parses/s, 0 server parses/s, 1 binds/s, 0 client logins/s, in 475 B/s, out 721 B/s, xact 23422 us, query 2390 us, wait 0 us
+2026-12-07 01:24:45.446 UTC [1] LOG stats: 3 xacts/s, 6 queries/s, 0 client parses/s, 0 server parses/s, 1 binds/s, 0 client logins/s, in 624 B/s, out 937 B/s, xact 21645 us, query 2421 us, wait 2 us
+2026-12-07 01:25:13.401 UTC [1] LOG S-0x5616794fd180: shop/shop_worker@10.89.50.30:5000 new connection to server (from 10.89.50.31:38914)
+2026-12-07 01:25:15.446 UTC [1] LOG stats: 2 xacts/s, 5 queries/s, 0 client parses/s, 0 server parses/s, 1 binds/s, 0 client logins/s, in 580 B/s, out 752 B/s, xact 32201 us, query 2178 us, wait 108 us
+2026-12-07 01:25:45.445 UTC [1] LOG stats: 2 xacts/s, 3 queries/s, 0 client parses/s, 0 server parses/s, 1 binds/s, 0 client logins/s, in 391 B/s, out 825 B/s, xact 13602 us, query 3225 us, wait 0 us
+2026-12-07 01:25:56.074 UTC [1] LOG S-0x5616794fdf50: shop/shop_worker@10.89.50.30:5000 closing because: server conn crashed? (age=409s)
+2026-12-07 01:25:56.074 UTC [1] LOG C-0x5616794ebb28: shop/shop_worker@10.89.50.42:54556 closing because: server conn crashed? (age=874s)
+2026-12-07 01:25:56.074 UTC [1] WARNING C-0x5616794ebb28: shop/shop_worker@10.89.50.42:54556 pooler error: server conn crashed?
+2026-12-07 01:26:15.446 UTC [1] LOG stats: 4 xacts/s, 9 queries/s, 0 client parses/s, 0 server parses/s, 3 binds/s, 0 client logins/s, in 944 B/s, out 1326 B/s, xact 27961 us, query 2005 us, wait 2 us
+2026-12-07 01:26:38.619 UTC [1] LOG S-0x5616794fdf50: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:36318)
+2026-12-07 01:26:45.446 UTC [1] LOG stats: 4 xacts/s, 15 queries/s, 0 client parses/s, 0 server parses/s, 8 binds/s, 0 client logins/s, in 1182 B/s, out 1690 B/s, xact 246424 us, query 33200 us, wait 69 us
+2026-12-07 01:26:45.703 UTC [1] LOG C-0x5616794ebb28: pgbouncer/postgres@10.89.50.46:49476 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-07 01:26:45.711 UTC [1] LOG RELOAD command issued
+2026-12-07 01:26:45.712 UTC [1] LOG C-0x5616794ebb28: pgbouncer/postgres@10.89.50.46:49476 closing because: client close request (age=0s)
+2026-12-07 01:26:54.363 UTC [1] LOG C-0x5616794eb440: shop/shop_worker@10.89.50.42:54564 closing because: client close request (age=933s)
+2026-12-07 01:26:55.685 UTC [1] LOG C-0x5616794eb440: shop/shop_worker@10.89.50.42:58610 login attempt: db=shop user=shop_worker tls=no replication=no
+2026-12-07 01:27:15.446 UTC [1] LOG stats: 5 xacts/s, 15 queries/s, 0 client parses/s, 0 server parses/s, 10 binds/s, 0 client logins/s, in 1128 B/s, out 1531 B/s, xact 158709 us, query 6822 us, wait 0 us
+2026-12-07 01:27:23.539 UTC [1] LOG C-0x5616794ead58: shop/shop_web@10.89.50.41:51004 closing because: client close request (age=285s)
+2026-12-07 01:27:28.004 UTC [1] LOG C-0x5616794ead58: shop/shop_web@10.89.50.41:40126 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:27:45.447 UTC [1] LOG stats: 4 xacts/s, 14 queries/s, 0 client parses/s, 0 server parses/s, 8 binds/s, 0 client logins/s, in 1118 B/s, out 1486 B/s, xact 267781 us, query 42846 us, wait 4 us
+2026-12-07 01:28:15.446 UTC [1] LOG stats: 4 xacts/s, 9 queries/s, 0 client parses/s, 0 server parses/s, 4 binds/s, 0 client logins/s, in 811 B/s, out 1360 B/s, xact 22200 us, query 2258 us, wait 0 us
+2026-12-07 01:28:45.447 UTC [1] LOG stats: 2 xacts/s, 6 queries/s, 0 client parses/s, 0 server parses/s, 3 binds/s, 0 client logins/s, in 477 B/s, out 1046 B/s, xact 19787 us, query 2296 us, wait 0 us
+2026-12-07 01:28:51.019 UTC [1] LOG C-0x5616794ebb28: pgbouncer/postgres@10.89.50.46:57142 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-07 01:28:51.023 UTC [1] LOG PAUSE 'shop' command issued
+2026-12-07 01:28:51.023 UTC [1] LOG S-0x5616794fc3b0: shop/shop_web@10.89.50.30:5000 closing because: pause mode (age=373s)
+2026-12-07 01:28:51.023 UTC [1] LOG S-0x5616794fca98: shop/shop_web@10.89.50.30:5000 closing because: pause mode (age=497s)
+2026-12-07 01:28:51.023 UTC [1] LOG S-0x5616794fbcc8: shop/shop_web@10.89.50.30:5000 closing because: pause mode (age=582s)
+2026-12-07 01:28:51.023 UTC [1] LOG S-0x5616794fe638: shop/shop_web@10.89.50.30:5000 closing because: pause mode (age=373s)
+2026-12-07 01:28:51.023 UTC [1] LOG S-0x5616794fb5e0: shop/shop_web@10.89.50.30:5000 closing because: pause mode (age=373s)
+2026-12-07 01:28:51.025 UTC [1] LOG S-0x5616794fdf50: shop/shop_web@10.89.50.30:5000 closing because: pause mode (age=132s)
+2026-12-07 01:28:51.025 UTC [1] LOG S-0x5616794fd180: shop/shop_worker@10.89.50.30:5000 closing because: pause mode (age=217s)
+2026-12-07 01:28:51.026 UTC [1] LOG C-0x5616794ebb28: pgbouncer/postgres@10.89.50.46:57142 closing because: client close request (age=0s)
+2026-12-07 01:28:58.008 UTC [1] LOG C-0x5616794ebb28: pgbouncer/postgres@10.89.50.46:56642 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-07 01:28:58.011 UTC [1] LOG RESUME 'shop' command issued
+2026-12-07 01:28:58.012 UTC [1] LOG C-0x5616794ebb28: pgbouncer/postgres@10.89.50.46:56642 closing because: client close request (age=0s)
+2026-12-07 01:28:58.012 UTC [1] LOG S-0x5616794fd180: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:59240)
+2026-12-07 01:28:58.012 UTC [1] LOG S-0x5616794fdf50: shop/shop_worker@10.89.50.30:5000 new connection to server (from 10.89.50.31:59256)
+2026-12-07 01:28:58.022 UTC [1] LOG S-0x5616794fb5e0: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:59258)
+2026-12-07 01:28:58.031 UTC [1] LOG S-0x5616794fe638: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:59274)
+2026-12-07 01:28:58.038 UTC [1] LOG S-0x5616794fbcc8: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:59284)
+2026-12-07 01:28:58.046 UTC [1] LOG S-0x5616794fca98: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:59294)
+2026-12-07 01:29:00.918 UTC [1] LOG S-0x5616794fe638: shop/shop_web@10.89.50.30:5000 closing because: server conn crashed? (age=2s)
+2026-12-07 01:29:00.918 UTC [1] LOG S-0x5616794fdf50: shop/shop_worker@10.89.50.30:5000 closing because: server conn crashed? (age=2s)
+2026-12-07 01:29:00.918 UTC [1] LOG S-0x5616794fca98: shop/shop_web@10.89.50.30:5000 closing because: server conn crashed? (age=2s)
+2026-12-07 01:29:00.918 UTC [1] LOG S-0x5616794fb5e0: shop/shop_web@10.89.50.30:5000 closing because: server conn crashed? (age=2s)
+2026-12-07 01:29:00.918 UTC [1] LOG S-0x5616794fd180: shop/shop_web@10.89.50.30:5000 closing because: server conn crashed? (age=2s)
+2026-12-07 01:29:00.919 UTC [1] LOG S-0x5616794fbcc8: shop/shop_web@10.89.50.30:5000 closing because: server conn crashed? (age=2s)
+2026-12-07 01:29:01.948 UTC [1] LOG S-0x5616794fbcc8: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:59304)
+2026-12-07 01:29:05.527 UTC [1] LOG S-0x5616794fd180: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:37724)
+2026-12-07 01:29:09.026 UTC [1] LOG S-0x5616794fb5e0: shop/shop_worker@10.89.50.30:5000 new connection to server (from 10.89.50.31:37726)
+2026-12-07 01:29:15.447 UTC [1] LOG stats: 3 xacts/s, 6 queries/s, 0 client parses/s, 0 server parses/s, 2 binds/s, 0 client logins/s, in 531 B/s, out 902 B/s, xact 289063 us, query 136985 us, wait 280914 us
+2026-12-07 01:29:45.445 UTC [1] LOG stats: 2 xacts/s, 5 queries/s, 0 client parses/s, 0 server parses/s, 3 binds/s, 0 client logins/s, in 404 B/s, out 710 B/s, xact 27226 us, query 8727 us, wait 0 us
+2026-12-07 01:30:05.307 UTC [1] LOG C-0x5616794ebb28: pgbouncer/postgres@10.89.50.46:48070 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-07 01:30:05.311 UTC [1] LOG RECONNECT 'shop' command issued
+2026-12-07 01:30:05.311 UTC [1] LOG C-0x5616794ebb28: pgbouncer/postgres@10.89.50.46:48070 closing because: client close request (age=0s)
+2026-12-07 01:30:05.446 UTC [1] LOG S-0x5616794fbcc8: shop/shop_web@10.89.50.30:5000 closing because: database configuration changed (age=63s)
+2026-12-07 01:30:05.446 UTC [1] LOG S-0x5616794fd180: shop/shop_web@10.89.50.30:5000 closing because: database configuration changed (age=59s)
+2026-12-07 01:30:05.446 UTC [1] LOG S-0x5616794fb5e0: shop/shop_worker@10.89.50.30:5000 closing because: database configuration changed (age=56s)
+2026-12-07 01:30:05.885 UTC [1] LOG S-0x5616794fb5e0: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:49812)
+2026-12-07 01:30:10.346 UTC [1] LOG S-0x5616794fd180: shop/shop_worker@10.89.50.30:5000 new connection to server (from 10.89.50.31:49822)
+2026-12-07 01:30:10.352 UTC [1] WARNING server login failed: FATAL password authentication failed for user "shop_worker"
+2026-12-07 01:30:10.352 UTC [1] LOG C-0x5616794eb440: shop/shop_worker@10.89.50.42:58610 closing because: password authentication failed for user "shop_worker" (age=194s)
+2026-12-07 01:30:10.352 UTC [1] WARNING C-0x5616794eb440: shop/shop_worker@10.89.50.42:58610 pooler error: password authentication failed for user "shop_worker"
+2026-12-07 01:30:10.352 UTC [1] LOG S-0x5616794fd180: shop/shop_worker@10.89.50.30:5000 closing because: password authentication failed for user "shop_worker" (age=0s)
+2026-12-07 01:30:15.446 UTC [1] LOG stats: 2 xacts/s, 7 queries/s, 0 client parses/s, 0 server parses/s, 4 binds/s, 0 client logins/s, in 484 B/s, out 996 B/s, xact 32258 us, query 2107 us, wait 84 us
+2026-12-07 01:30:20.976 UTC [1] LOG C-0x5616794eb440: shop/shop_worker@10.89.50.42:33908 login attempt: db=shop user=shop_worker tls=no replication=no
+2026-12-07 01:30:22.405 UTC [1] LOG S-0x5616794fd180: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:34756)
+2026-12-07 01:30:25.447 UTC [1] LOG S-0x5616794fbcc8: shop/shop_worker@10.89.50.30:5000 new connection to server (from 10.89.50.31:47080)
+2026-12-07 01:30:25.453 UTC [1] WARNING server login failed: FATAL password authentication failed for user "shop_worker"
+2026-12-07 01:30:25.453 UTC [1] LOG C-0x5616794eb440: shop/shop_worker@10.89.50.42:33908 closing because: password authentication failed for user "shop_worker" (age=4s)
+2026-12-07 01:30:25.453 UTC [1] WARNING C-0x5616794eb440: shop/shop_worker@10.89.50.42:33908 pooler error: password authentication failed for user "shop_worker"
+2026-12-07 01:30:25.453 UTC [1] LOG S-0x5616794fbcc8: shop/shop_worker@10.89.50.30:5000 closing because: password authentication failed for user "shop_worker" (age=0s)
+2026-12-07 01:30:25.454 UTC [1] LOG C-0x5616794eb440: shop/shop_worker@10.89.50.42:51292 login attempt: db=shop user=shop_worker tls=no replication=no
+2026-12-07 01:30:30.443 UTC [1] LOG C-0x5616794ebb28: pgbouncer/postgres@10.89.50.46:37624 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-07 01:30:30.447 UTC [1] LOG RELOAD command issued
+2026-12-07 01:30:30.447 UTC [1] LOG C-0x5616794ebb28: pgbouncer/postgres@10.89.50.46:37624 closing because: client close request (age=0s)
+2026-12-07 01:30:40.780 UTC [1] LOG S-0x5616794fbcc8: shop/shop_worker@10.89.50.30:5000 new connection to server (from 10.89.50.31:46852)
+2026-12-07 01:30:45.446 UTC [1] LOG stats: 3 xacts/s, 6 queries/s, 0 client parses/s, 0 server parses/s, 4 binds/s, 0 client logins/s, in 438 B/s, out 1110 B/s, xact 30013 us, query 4644 us, wait 163155 us
+2026-12-07 01:30:46.407 UTC [1] LOG C-0x5616794ebb28: shop/shop_worker@10.89.50.42:59924 login attempt: db=shop user=shop_worker tls=no replication=no
+2026-12-07 01:31:15.446 UTC [1] LOG stats: 3 xacts/s, 7 queries/s, 0 client parses/s, 0 server parses/s, 3 binds/s, 0 client logins/s, in 525 B/s, out 995 B/s, xact 12462 us, query 2226 us, wait 0 us
+2026-12-07 01:31:38.606 UTC [1] LOG S-0x5616794fca98: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:59040)
+2026-12-07 01:31:38.840 UTC [1] LOG S-0x5616794fdf50: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:59054)
+2026-12-07 01:31:45.446 UTC [1] LOG stats: 2 xacts/s, 5 queries/s, 0 client parses/s, 0 server parses/s, 4 binds/s, 0 client logins/s, in 386 B/s, out 850 B/s, xact 43646 us, query 10580 us, wait 163 us
+2026-12-07 01:32:15.447 UTC [1] LOG stats: 2 xacts/s, 5 queries/s, 0 client parses/s, 0 server parses/s, 4 binds/s, 0 client logins/s, in 371 B/s, out 854 B/s, xact 22145 us, query 2580 us, wait 3 us
+2026-12-07 01:32:45.447 UTC [1] LOG stats: 2 xacts/s, 4 queries/s, 0 client parses/s, 0 server parses/s, 2 binds/s, 0 client logins/s, in 274 B/s, out 697 B/s, xact 20316 us, query 2904 us, wait 0 us
+2026-12-07 01:33:15.447 UTC [1] LOG stats: 2 xacts/s, 4 queries/s, 0 client parses/s, 0 server parses/s, 3 binds/s, 0 client logins/s, in 331 B/s, out 758 B/s, xact 25262 us, query 2554 us, wait 0 us
+2026-12-07 01:33:45.445 UTC [1] LOG stats: 1 xacts/s, 3 queries/s, 0 client parses/s, 0 server parses/s, 2 binds/s, 0 client logins/s, in 246 B/s, out 557 B/s, xact 23193 us, query 2557 us, wait 0 us
+2026-12-07 01:34:15.445 UTC [1] LOG stats: 1 xacts/s, 3 queries/s, 0 client parses/s, 0 server parses/s, 2 binds/s, 0 client logins/s, in 206 B/s, out 847 B/s, xact 16533 us, query 3501 us, wait 0 us
+2026-12-07 01:34:45.444 UTC [1] LOG stats: 1 xacts/s, 4 queries/s, 0 client parses/s, 0 server parses/s, 3 binds/s, 0 client logins/s, in 243 B/s, out 637 B/s, xact 33273 us, query 1767 us, wait 0 us
+2026-12-07 01:35:06.606 UTC [1] LOG S-0x5616794fb5e0: shop/shop_web@10.89.50.30:5000 closing because: server conn crashed? (age=300s)
+2026-12-07 01:35:06.607 UTC [1] WARNING S-0x5616794fdf50: shop/shop_web@10.89.50.30:5000 got packet 'N' from server when not linked
+2026-12-07 01:35:06.608 UTC [1] WARNING S-0x5616794fca98: shop/shop_web@10.89.50.30:5000 got packet 'N' from server when not linked
+2026-12-07 01:35:06.608 UTC [1] LOG S-0x5616794fca98: shop/shop_web@10.89.50.30:5000 closing because: server conn crashed? (age=208s)
+2026-12-07 01:35:06.608 UTC [1] WARNING S-0x5616794fbcc8: shop/shop_worker@10.89.50.30:5000 got packet 'N' from server when not linked
+2026-12-07 01:35:06.608 UTC [1] LOG S-0x5616794fdf50: shop/shop_web@10.89.50.30:5000 closing because: server conn crashed? (age=207s)
+2026-12-07 01:35:06.608 UTC [1] WARNING S-0x5616794fd180: shop/shop_web@10.89.50.30:5000 got packet 'N' from server when not linked
+2026-12-07 01:35:06.613 UTC [1] LOG S-0x5616794fbcc8: shop/shop_worker@10.89.50.30:5000 closing because: server conn crashed? (age=265s)
+2026-12-07 01:35:06.617 UTC [1] LOG S-0x5616794fd180: shop/shop_web@10.89.50.30:5000 closing because: server conn crashed? (age=284s)
+2026-12-07 01:35:06.851 UTC [1] LOG S-0x5616794fd180: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:57084)
+2026-12-07 01:35:06.852 UTC [1] WARNING server login failed: FATAL the database system is not yet accepting connections
+2026-12-07 01:35:06.852 UTC [1] LOG S-0x5616794fd180: shop/shop_web@10.89.50.30:5000 closing because: the database system is not yet accepting connections (age=0s)
+2026-12-07 01:35:09.146 UTC [1] LOG C-0x5616794e6f30: shop/shop_web@10.89.50.41:50996 closing because: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry) (age=751s)
+2026-12-07 01:35:09.146 UTC [1] WARNING C-0x5616794e6f30: shop/shop_web@10.89.50.41:50996 pooler error: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry)
+2026-12-07 01:35:12.810 UTC [1] LOG C-0x5616794e6848: shop/shop_web@10.89.50.41:50954 closing because: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry) (age=754s)
+2026-12-07 01:35:12.810 UTC [1] WARNING C-0x5616794e6848: shop/shop_web@10.89.50.41:50954 pooler error: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry)
+2026-12-07 01:35:13.193 UTC [1] LOG C-0x5616794e83e8: shop/shop_web@10.89.50.41:51000 closing because: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry) (age=755s)
+2026-12-07 01:35:13.193 UTC [1] WARNING C-0x5616794e83e8: shop/shop_web@10.89.50.41:51000 pooler error: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry)
+2026-12-07 01:35:14.589 UTC [1] LOG C-0x5616794ead58: shop/shop_web@10.89.50.41:40126 closing because: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry) (age=466s)
+2026-12-07 01:35:14.589 UTC [1] WARNING C-0x5616794ead58: shop/shop_web@10.89.50.41:40126 pooler error: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry)
+2026-12-07 01:35:15.445 UTC [1] LOG stats: 1 xacts/s, 3 queries/s, 0 client parses/s, 0 server parses/s, 2 binds/s, 0 client logins/s, in 182 B/s, out 489 B/s, xact 18689 us, query 2101 us, wait 0 us
+2026-12-07 01:35:16.269 UTC [1] LOG C-0x5616794ead58: shop/shop_web@10.89.50.41:57262 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:35:16.276 UTC [1] LOG C-0x5616794ead58: shop/shop_web@10.89.50.41:57262 closing because: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry) (age=0s)
+2026-12-07 01:35:16.276 UTC [1] WARNING C-0x5616794ead58: shop/shop_web@10.89.50.41:57262 pooler error: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry)
+2026-12-07 01:35:16.653 UTC [1] LOG C-0x5616794ead58: shop/shop_web@10.89.50.41:57266 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:35:16.657 UTC [1] LOG C-0x5616794ead58: shop/shop_web@10.89.50.41:57266 closing because: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry) (age=0s)
+2026-12-07 01:35:16.657 UTC [1] WARNING C-0x5616794ead58: shop/shop_web@10.89.50.41:57266 pooler error: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry)
+2026-12-07 01:35:16.836 UTC [1] LOG C-0x5616794e6160: shop/shop_web@10.89.50.41:50956 closing because: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry) (age=758s)
+2026-12-07 01:35:16.836 UTC [1] WARNING C-0x5616794e6160: shop/shop_web@10.89.50.41:50956 pooler error: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry)
+2026-12-07 01:35:17.127 UTC [1] LOG C-0x5616794e98a0: shop/shop_web@10.89.50.41:51026 closing because: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry) (age=759s)
+2026-12-07 01:35:17.127 UTC [1] WARNING C-0x5616794e98a0: shop/shop_web@10.89.50.41:51026 pooler error: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry)
+2026-12-07 01:35:17.149 UTC [1] LOG S-0x5616794fd180: shop/shop_worker@10.89.50.30:5000 new connection to server (from 10.89.50.31:47548)
+2026-12-07 01:35:18.476 UTC [1] LOG C-0x5616794e7d00: shop/shop_web@10.89.50.41:50976 closing because: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry) (age=760s)
+2026-12-07 01:35:18.476 UTC [1] WARNING C-0x5616794e7d00: shop/shop_web@10.89.50.41:50976 pooler error: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry)
+2026-12-07 01:35:19.268 UTC [1] LOG C-0x5616794e91b8: shop/shop_web@10.89.50.41:51012 closing because: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry) (age=761s)
+2026-12-07 01:35:19.268 UTC [1] WARNING C-0x5616794e91b8: shop/shop_web@10.89.50.41:51012 pooler error: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry)
+2026-12-07 01:35:19.758 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:51056 closing because: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry) (age=761s)
+2026-12-07 01:35:19.758 UTC [1] WARNING C-0x5616794e9f88: shop/shop_web@10.89.50.41:51056 pooler error: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry)
+2026-12-07 01:35:21.089 UTC [1] LOG C-0x5616794ea670: shop/shop_web@10.89.50.41:51042 closing because: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry) (age=763s)
+2026-12-07 01:35:21.089 UTC [1] WARNING C-0x5616794ea670: shop/shop_web@10.89.50.41:51042 pooler error: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry)
+2026-12-07 01:35:21.935 UTC [1] LOG C-0x5616794ea670: shop/shop_web@10.89.50.41:57278 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:35:21.935 UTC [1] LOG S-0x5616794fbcc8: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:47554)
+2026-12-07 01:35:21.941 UTC [1] LOG C-0x5616794ea670: shop/shop_web@10.89.50.41:57278 closing because: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry) (age=0s)
+2026-12-07 01:35:21.941 UTC [1] WARNING C-0x5616794ea670: shop/shop_web@10.89.50.41:57278 pooler error: server login has been failing, cached error: the database system is not yet accepting connections (server_login_retry)
+2026-12-07 01:35:23.716 UTC [1] LOG C-0x5616794ea670: shop/shop_web@10.89.50.41:57288 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:35:23.785 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:57300 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:35:28.692 UTC [1] LOG C-0x5616794e91b8: shop/shop_web@10.89.50.41:55850 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:35:30.973 UTC [1] LOG C-0x5616794e7d00: shop/shop_web@10.89.50.41:55864 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:35:31.793 UTC [1] LOG C-0x5616794e98a0: shop/shop_web@10.89.50.41:55876 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:35:36.808 UTC [1] LOG C-0x5616794e6160: shop/shop_web@10.89.50.41:50770 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:35:45.446 UTC [1] LOG stats: 2 xacts/s, 3 queries/s, 0 client parses/s, 0 server parses/s, 1 binds/s, 0 client logins/s, in 310 B/s, out 664 B/s, xact 188645 us, query 132737 us, wait 196106 us
+2026-12-07 01:35:46.372 UTC [1] LOG C-0x5616794ead58: shop/shop_web@10.89.50.41:37882 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:35:54.874 UTC [1] LOG C-0x5616794e83e8: shop/shop_web@10.89.50.41:59528 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:36:03.084 UTC [1] LOG C-0x5616794e6848: shop/shop_web@10.89.50.41:59532 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:36:15.447 UTC [1] LOG stats: 1 xacts/s, 3 queries/s, 0 client parses/s, 0 server parses/s, 1 binds/s, 0 client logins/s, in 301 B/s, out 664 B/s, xact 15372 us, query 3049 us, wait 0 us
+2026-12-07 01:36:17.574 UTC [1] LOG C-0x5616794e6f30: shop/shop_web@10.89.50.41:56746 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:36:21.078 UTC [1] LOG S-0x5616794fd180: shop/shop_worker@10.89.50.30:5000 closing because: server conn crashed? (age=63s)
+2026-12-07 01:36:21.078 UTC [1] LOG S-0x5616794fbcc8: shop/shop_web@10.89.50.30:5000 closing because: server conn crashed? (age=59s)
+2026-12-07 01:36:21.151 UTC [1] LOG S-0x5616794fbcc8: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:59700)
+2026-12-07 01:36:27.051 UTC [1] LOG S-0x5616794fd180: shop/shop_worker@10.89.50.30:5000 new connection to server (from 10.89.50.31:33548)
+2026-12-07 01:36:36.445 UTC [1] LOG S-0x5616794fbcc8: shop/shop_web@10.89.50.30:5000 closing because: connect timeout (age=15s)
+2026-12-07 01:36:36.446 UTC [1] LOG S-0x5616794fdf50: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:48906)
+2026-12-07 01:36:36.446 UTC [1] LOG S-0x5616794fdf50: shop/shop_web@10.89.50.30:5000 closing because: server conn crashed? (age=0s)
+2026-12-07 01:36:42.113 UTC [1] LOG S-0x5616794fd180: shop/shop_worker@10.89.50.30:5000 closing because: connect timeout (age=15s)
+2026-12-07 01:36:42.113 UTC [1] LOG S-0x5616794fdf50: shop/shop_worker@10.89.50.30:5000 new connection to server (from 10.89.50.31:48910)
+2026-12-07 01:36:42.113 UTC [1] LOG S-0x5616794fdf50: shop/shop_worker@10.89.50.30:5000 closing because: server conn crashed? (age=0s)
+2026-12-07 01:36:45.445 UTC [1] LOG stats: 0 xacts/s, 1 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 66 B/s, out 121 B/s, xact 11076 us, query 1405 us, wait 0 us
+2026-12-07 01:36:50.643 UTC [1] LOG C-0x5616794e8ad0: shop/shop_web@10.89.50.41:50978 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=852s)
+2026-12-07 01:36:50.643 UTC [1] WARNING C-0x5616794e8ad0: shop/shop_web@10.89.50.41:50978 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:36:51.446 UTC [1] LOG C-0x5616794e7618: shop/shop_web@10.89.50.41:50988 closing because: query_wait_timeout (age=853s)
+2026-12-07 01:36:51.446 UTC [1] WARNING C-0x5616794e7618: shop/shop_web@10.89.50.41:50988 pooler error: query_wait_timeout
+2026-12-07 01:36:51.446 UTC [1] LOG S-0x5616794fdf50: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:57330)
+2026-12-07 01:36:51.446 UTC [1] LOG S-0x5616794fdf50: shop/shop_web@10.89.50.30:5000 closing because: server conn crashed? (age=0s)
+2026-12-07 01:36:51.778 UTC [1] LOG C-0x5616794e5390: shop/shop_web@10.89.50.41:50942 closing because: query_wait_timeout (age=853s)
+2026-12-07 01:36:51.778 UTC [1] WARNING C-0x5616794e5390: shop/shop_web@10.89.50.41:50942 pooler error: query_wait_timeout
+2026-12-07 01:36:52.777 UTC [1] LOG C-0x5616794e5a78: shop/shop_web@10.89.50.41:50970 closing because: query_wait_timeout (age=854s)
+2026-12-07 01:36:52.777 UTC [1] WARNING C-0x5616794e5a78: shop/shop_web@10.89.50.41:50970 pooler error: query_wait_timeout
+2026-12-07 01:36:52.777 UTC [1] LOG C-0x5616794e6848: shop/shop_web@10.89.50.41:59532 closing because: query_wait_timeout (age=49s)
+2026-12-07 01:36:52.777 UTC [1] WARNING C-0x5616794e6848: shop/shop_web@10.89.50.41:59532 pooler error: query_wait_timeout
+2026-12-07 01:36:53.113 UTC [1] LOG C-0x5616794e6f30: shop/shop_web@10.89.50.41:56746 closing because: query_wait_timeout (age=35s)
+2026-12-07 01:36:53.113 UTC [1] WARNING C-0x5616794e6f30: shop/shop_web@10.89.50.41:56746 pooler error: query_wait_timeout
+2026-12-07 01:36:56.568 UTC [1] LOG C-0x5616794e6f30: shop/shop_web@10.89.50.41:45796 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:36:56.571 UTC [1] LOG C-0x5616794e6f30: shop/shop_web@10.89.50.41:45796 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:36:56.571 UTC [1] WARNING C-0x5616794e6f30: shop/shop_web@10.89.50.41:45796 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:36:57.112 UTC [1] LOG C-0x5616794e83e8: shop/shop_web@10.89.50.41:59528 closing because: query_wait_timeout (age=62s)
+2026-12-07 01:36:57.112 UTC [1] WARNING C-0x5616794e83e8: shop/shop_web@10.89.50.41:59528 pooler error: query_wait_timeout
+2026-12-07 01:36:57.112 UTC [1] LOG C-0x5616794ebb28: shop/shop_worker@10.89.50.42:59924 closing because: query_wait_timeout (age=370s)
+2026-12-07 01:36:57.112 UTC [1] WARNING C-0x5616794ebb28: shop/shop_worker@10.89.50.42:59924 pooler error: query_wait_timeout
+2026-12-07 01:36:58.113 UTC [1] LOG C-0x5616794e6160: shop/shop_web@10.89.50.41:50770 closing because: query_wait_timeout (age=81s)
+2026-12-07 01:36:58.113 UTC [1] WARNING C-0x5616794e6160: shop/shop_web@10.89.50.41:50770 pooler error: query_wait_timeout
+2026-12-07 01:36:58.584 UTC [1] LOG C-0x5616794e6160: shop/shop_web@10.89.50.41:45808 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:36:58.587 UTC [1] LOG C-0x5616794e6160: shop/shop_web@10.89.50.41:45808 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:36:58.587 UTC [1] WARNING C-0x5616794e6160: shop/shop_web@10.89.50.41:45808 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:36:59.444 UTC [1] LOG C-0x5616794e91b8: shop/shop_web@10.89.50.41:55850 closing because: query_wait_timeout (age=90s)
+2026-12-07 01:36:59.444 UTC [1] WARNING C-0x5616794e91b8: shop/shop_web@10.89.50.41:55850 pooler error: query_wait_timeout
+2026-12-07 01:37:02.446 UTC [1] LOG C-0x5616794ead58: shop/shop_web@10.89.50.41:37882 closing because: query_wait_timeout (age=76s)
+2026-12-07 01:37:02.446 UTC [1] WARNING C-0x5616794ead58: shop/shop_web@10.89.50.41:37882 pooler error: query_wait_timeout
+2026-12-07 01:37:02.462 UTC [1] LOG C-0x5616794ead58: shop/shop_web@10.89.50.41:45822 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:37:02.465 UTC [1] LOG C-0x5616794ead58: shop/shop_web@10.89.50.41:45822 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:37:02.465 UTC [1] WARNING C-0x5616794ead58: shop/shop_web@10.89.50.41:45822 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:37:02.770 UTC [1] LOG C-0x5616794ead58: shop/shop_web@10.89.50.41:45838 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:37:02.773 UTC [1] LOG C-0x5616794ead58: shop/shop_web@10.89.50.41:45838 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:37:02.773 UTC [1] WARNING C-0x5616794ead58: shop/shop_web@10.89.50.41:45838 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:37:04.795 UTC [1] LOG C-0x5616794ead58: shop/shop_web@10.89.50.41:43786 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:37:04.798 UTC [1] LOG C-0x5616794ead58: shop/shop_web@10.89.50.41:43786 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:37:04.798 UTC [1] WARNING C-0x5616794ead58: shop/shop_web@10.89.50.41:43786 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:37:05.446 UTC [1] LOG C-0x5616794ea670: shop/shop_web@10.89.50.41:57288 closing because: query_wait_timeout (age=101s)
+2026-12-07 01:37:05.446 UTC [1] WARNING C-0x5616794ea670: shop/shop_web@10.89.50.41:57288 pooler error: query_wait_timeout
+2026-12-07 01:37:05.777 UTC [1] LOG C-0x5616794e98a0: shop/shop_web@10.89.50.41:55876 closing because: query_wait_timeout (age=93s)
+2026-12-07 01:37:05.777 UTC [1] WARNING C-0x5616794e98a0: shop/shop_web@10.89.50.41:55876 pooler error: query_wait_timeout
+2026-12-07 01:37:05.777 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:57300 closing because: query_wait_timeout (age=101s)
+2026-12-07 01:37:05.777 UTC [1] WARNING C-0x5616794e9f88: shop/shop_web@10.89.50.41:57300 pooler error: query_wait_timeout
+2026-12-07 01:37:06.786 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:43788 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:37:06.791 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:43788 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:37:06.791 UTC [1] WARNING C-0x5616794e9f88: shop/shop_web@10.89.50.41:43788 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:37:06.791 UTC [1] LOG S-0x5616794fdf50: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:36596)
+2026-12-07 01:37:07.337 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:43794 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:37:07.366 UTC [1] LOG C-0x5616794e98a0: shop/shop_web@10.89.50.41:43810 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:37:07.910 UTC [1] LOG C-0x5616794ea670: shop/shop_web@10.89.50.41:43824 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:37:08.537 UTC [1] LOG C-0x5616794ead58: shop/shop_web@10.89.50.41:43826 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:37:08.634 UTC [1] LOG C-0x5616794e91b8: shop/shop_worker@10.89.50.42:60544 login attempt: db=shop user=shop_worker tls=no replication=no
+2026-12-07 01:37:08.636 UTC [1] LOG C-0x5616794e91b8: shop/shop_worker@10.89.50.42:60544 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:37:08.636 UTC [1] WARNING C-0x5616794e91b8: shop/shop_worker@10.89.50.42:60544 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:37:08.637 UTC [1] LOG S-0x5616794fd180: shop/shop_worker@10.89.50.30:5000 new connection to server (from 10.89.50.31:36600)
+2026-12-07 01:37:09.643 UTC [1] LOG C-0x5616794e91b8: shop/shop_web@10.89.50.41:43828 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:37:09.882 UTC [1] LOG C-0x5616794e6160: shop/shop_web@10.89.50.41:43844 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:37:10.059 UTC [1] LOG C-0x5616794ebb28: shop/shop_web@10.89.50.41:43856 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:37:13.246 UTC [1] LOG C-0x5616794e83e8: shop/shop_web@10.89.50.41:43866 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:37:15.447 UTC [1] LOG stats: 0 xacts/s, 1 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 221 B/s, out 314 B/s, xact 33963 us, query 3138 us, wait 0 us
+2026-12-07 01:37:15.747 UTC [1] LOG C-0x5616794e6f30: shop/shop_web@10.89.50.41:51314 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:37:17.385 UTC [1] LOG C-0x5616794e6848: shop/shop_web@10.89.50.41:51330 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:37:20.849 UTC [1] LOG C-0x5616794e5a78: shop/shop_web@10.89.50.41:51336 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:37:25.562 UTC [1] LOG C-0x5616794e5390: shop/shop_worker@10.89.50.42:34908 login attempt: db=shop user=shop_worker tls=no replication=no
+2026-12-07 01:37:25.888 UTC [1] LOG C-0x5616794e7618: shop/shop_web@10.89.50.41:58646 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:37:36.296 UTC [1] LOG C-0x5616794e8ad0: shop/shop_web@10.89.50.41:35006 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:37:45.446 UTC [1] LOG stats: 2 xacts/s, 4 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 549 B/s, out 917 B/s, xact 14857 us, query 3204 us, wait 0 us
+2026-12-07 01:37:49.522 UTC [1] WARNING S-0x5616794fd180: shop/shop_worker@10.89.50.30:5000 got packet 'E' from server when not linked
+2026-12-07 01:37:49.524 UTC [1] WARNING S-0x5616794fdf50: shop/shop_web@10.89.50.30:5000 got packet 'E' from server when not linked
+2026-12-07 01:37:49.525 UTC [1] LOG S-0x5616794fd180: shop/shop_worker@10.89.50.30:5000 closing because: server conn crashed? (age=40s)
+2026-12-07 01:37:49.526 UTC [1] LOG S-0x5616794fdf50: shop/shop_web@10.89.50.30:5000 closing because: server conn crashed? (age=42s)
+2026-12-07 01:37:49.622 UTC [1] LOG S-0x5616794fdf50: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:51190)
+2026-12-07 01:37:49.624 UTC [1] WARNING server login failed: FATAL the database system is shutting down
+2026-12-07 01:37:49.624 UTC [1] LOG S-0x5616794fdf50: shop/shop_web@10.89.50.30:5000 closing because: the database system is shutting down (age=0s)
+2026-12-07 01:37:49.981 UTC [1] LOG C-0x5616794ebb28: shop/shop_web@10.89.50.41:43856 closing because: server login has been failing, cached error: the database system is shutting down (server_login_retry) (age=39s)
+2026-12-07 01:37:49.981 UTC [1] WARNING C-0x5616794ebb28: shop/shop_web@10.89.50.41:43856 pooler error: server login has been failing, cached error: the database system is shutting down (server_login_retry)
+2026-12-07 01:37:50.467 UTC [1] LOG C-0x5616794ead58: shop/shop_web@10.89.50.41:43826 closing because: server login has been failing, cached error: the database system is shutting down (server_login_retry) (age=41s)
+2026-12-07 01:37:50.467 UTC [1] WARNING C-0x5616794ead58: shop/shop_web@10.89.50.41:43826 pooler error: server login has been failing, cached error: the database system is shutting down (server_login_retry)
+2026-12-07 01:37:50.507 UTC [1] LOG C-0x5616794e8ad0: shop/shop_web@10.89.50.41:35006 closing because: server login has been failing, cached error: the database system is shutting down (server_login_retry) (age=14s)
+2026-12-07 01:37:50.507 UTC [1] WARNING C-0x5616794e8ad0: shop/shop_web@10.89.50.41:35006 pooler error: server login has been failing, cached error: the database system is shutting down (server_login_retry)
+2026-12-07 01:37:51.137 UTC [1] LOG C-0x5616794e6160: shop/shop_web@10.89.50.41:43844 closing because: server login has been failing, cached error: the database system is shutting down (server_login_retry) (age=41s)
+2026-12-07 01:37:51.137 UTC [1] WARNING C-0x5616794e6160: shop/shop_web@10.89.50.41:43844 pooler error: server login has been failing, cached error: the database system is shutting down (server_login_retry)
+2026-12-07 01:37:52.045 UTC [1] LOG C-0x5616794e6160: shop/shop_worker@10.89.50.42:40676 login attempt: db=shop user=shop_worker tls=no replication=no
+2026-12-07 01:37:57.401 UTC [1] LOG C-0x5616794e7618: shop/shop_web@10.89.50.41:58646 closing because: server login has been failing, cached error: the database system is shutting down (server_login_retry) (age=31s)
+2026-12-07 01:37:57.401 UTC [1] WARNING C-0x5616794e7618: shop/shop_web@10.89.50.41:58646 pooler error: server login has been failing, cached error: the database system is shutting down (server_login_retry)
+2026-12-07 01:37:57.451 UTC [1] LOG C-0x5616794e6f30: shop/shop_web@10.89.50.41:51314 closing because: server login has been failing, cached error: the database system is shutting down (server_login_retry) (age=41s)
+2026-12-07 01:37:57.451 UTC [1] WARNING C-0x5616794e6f30: shop/shop_web@10.89.50.41:51314 pooler error: server login has been failing, cached error: the database system is shutting down (server_login_retry)
+2026-12-07 01:37:58.356 UTC [1] LOG C-0x5616794e83e8: shop/shop_web@10.89.50.41:43866 closing because: server login has been failing, cached error: the database system is shutting down (server_login_retry) (age=45s)
+2026-12-07 01:37:58.356 UTC [1] WARNING C-0x5616794e83e8: shop/shop_web@10.89.50.41:43866 pooler error: server login has been failing, cached error: the database system is shutting down (server_login_retry)
+2026-12-07 01:37:59.004 UTC [1] LOG S-0x5616794fdf50: shop/shop_worker@10.89.50.30:5000 new connection to server (from 10.89.50.31:34894)
+2026-12-07 01:37:59.004 UTC [1] LOG S-0x5616794fdf50: shop/shop_worker@10.89.50.30:5000 closing because: server conn crashed? (age=0s)
+2026-12-07 01:37:59.261 UTC [1] LOG C-0x5616794ea670: shop/shop_web@10.89.50.41:43824 closing because: server login has been failing, cached error: the database system is shutting down (server_login_retry) (age=51s)
+2026-12-07 01:37:59.261 UTC [1] WARNING C-0x5616794ea670: shop/shop_web@10.89.50.41:43824 pooler error: server login has been failing, cached error: the database system is shutting down (server_login_retry)
+2026-12-07 01:38:00.507 UTC [1] LOG C-0x5616794ea670: shop/shop_web@10.89.50.41:59178 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:00.510 UTC [1] LOG C-0x5616794ea670: shop/shop_web@10.89.50.41:59178 closing because: server login has been failing, cached error: the database system is shutting down (server_login_retry) (age=0s)
+2026-12-07 01:38:00.510 UTC [1] WARNING C-0x5616794ea670: shop/shop_web@10.89.50.41:59178 pooler error: server login has been failing, cached error: the database system is shutting down (server_login_retry)
+2026-12-07 01:38:01.164 UTC [1] LOG C-0x5616794e5a78: shop/shop_web@10.89.50.41:51336 closing because: server login has been failing, cached error: the database system is shutting down (server_login_retry) (age=40s)
+2026-12-07 01:38:01.164 UTC [1] WARNING C-0x5616794e5a78: shop/shop_web@10.89.50.41:51336 pooler error: server login has been failing, cached error: the database system is shutting down (server_login_retry)
+2026-12-07 01:38:01.218 UTC [1] LOG C-0x5616794e7d00: shop/shop_web@10.89.50.41:55864 closing because: server login has been failing, cached error: the database system is shutting down (server_login_retry) (age=150s)
+2026-12-07 01:38:01.218 UTC [1] WARNING C-0x5616794e7d00: shop/shop_web@10.89.50.41:55864 pooler error: server login has been failing, cached error: the database system is shutting down (server_login_retry)
+2026-12-07 01:38:01.422 UTC [1] LOG C-0x5616794e7d00: shop/shop_web@10.89.50.41:59194 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:01.425 UTC [1] LOG C-0x5616794e7d00: shop/shop_web@10.89.50.41:59194 closing because: server login has been failing, cached error: the database system is shutting down (server_login_retry) (age=0s)
+2026-12-07 01:38:01.425 UTC [1] WARNING C-0x5616794e7d00: shop/shop_web@10.89.50.41:59194 pooler error: server login has been failing, cached error: the database system is shutting down (server_login_retry)
+2026-12-07 01:38:01.936 UTC [1] LOG C-0x5616794e7d00: shop/shop_web@10.89.50.41:59202 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:01.940 UTC [1] LOG C-0x5616794e7d00: shop/shop_web@10.89.50.41:59202 closing because: server login has been failing, cached error: the database system is shutting down (server_login_retry) (age=0s)
+2026-12-07 01:38:01.940 UTC [1] WARNING C-0x5616794e7d00: shop/shop_web@10.89.50.41:59202 pooler error: server login has been failing, cached error: the database system is shutting down (server_login_retry)
+2026-12-07 01:38:04.726 UTC [1] LOG C-0x5616794e6160: shop/shop_worker@10.89.50.42:40676 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=12s)
+2026-12-07 01:38:04.726 UTC [1] WARNING C-0x5616794e6160: shop/shop_worker@10.89.50.42:40676 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:04.726 UTC [1] LOG S-0x5616794fdf50: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:45578)
+2026-12-07 01:38:04.726 UTC [1] LOG S-0x5616794fdf50: shop/shop_web@10.89.50.30:5000 closing because: server conn crashed? (age=0s)
+2026-12-07 01:38:08.747 UTC [1] LOG C-0x5616794e6160: shop/shop_web@10.89.50.41:49468 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:08.750 UTC [1] LOG C-0x5616794e6160: shop/shop_web@10.89.50.41:49468 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:08.750 UTC [1] WARNING C-0x5616794e6160: shop/shop_web@10.89.50.41:49468 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:09.070 UTC [1] LOG C-0x5616794e6160: shop/shop_web@10.89.50.41:49478 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:09.073 UTC [1] LOG C-0x5616794e6160: shop/shop_web@10.89.50.41:49478 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:09.073 UTC [1] WARNING C-0x5616794e6160: shop/shop_web@10.89.50.41:49478 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:09.085 UTC [1] LOG C-0x5616794e6160: shop/shop_web@10.89.50.41:49480 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:09.088 UTC [1] LOG C-0x5616794e6160: shop/shop_web@10.89.50.41:49480 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:09.088 UTC [1] WARNING C-0x5616794e6160: shop/shop_web@10.89.50.41:49480 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:09.115 UTC [1] LOG C-0x5616794e6160: shop/shop_web@10.89.50.41:49488 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:09.118 UTC [1] LOG C-0x5616794e6160: shop/shop_web@10.89.50.41:49488 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:09.118 UTC [1] WARNING C-0x5616794e6160: shop/shop_web@10.89.50.41:49488 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:13.115 UTC [1] LOG C-0x5616794e6160: shop/shop_web@10.89.50.41:49500 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:13.120 UTC [1] LOG C-0x5616794e6160: shop/shop_web@10.89.50.41:49500 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:13.120 UTC [1] WARNING C-0x5616794e6160: shop/shop_web@10.89.50.41:49500 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:13.146 UTC [1] LOG C-0x5616794e6160: shop/shop_web@10.89.50.41:49512 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:13.149 UTC [1] LOG C-0x5616794e6160: shop/shop_web@10.89.50.41:49512 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:13.149 UTC [1] WARNING C-0x5616794e6160: shop/shop_web@10.89.50.41:49512 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:13.729 UTC [1] LOG C-0x5616794e98a0: shop/shop_web@10.89.50.41:43810 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=66s)
+2026-12-07 01:38:13.730 UTC [1] WARNING C-0x5616794e98a0: shop/shop_web@10.89.50.41:43810 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:14.110 UTC [1] LOG S-0x5616794fdf50: shop/shop_worker@10.89.50.30:5000 new connection to server (from 10.89.50.31:45594)
+2026-12-07 01:38:14.110 UTC [1] LOG S-0x5616794fdf50: shop/shop_worker@10.89.50.30:5000 closing because: server conn crashed? (age=0s)
+2026-12-07 01:38:14.870 UTC [1] LOG C-0x5616794e98a0: shop/shop_web@10.89.50.41:47092 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:14.873 UTC [1] LOG C-0x5616794e98a0: shop/shop_web@10.89.50.41:47092 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:14.873 UTC [1] WARNING C-0x5616794e98a0: shop/shop_web@10.89.50.41:47092 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:15.447 UTC [1] LOG stats: 0 xacts/s, 1 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 24 B/s, out 33 B/s, xact 1465 us, query 1144 us, wait 0 us
+2026-12-07 01:38:15.649 UTC [1] LOG C-0x5616794e98a0: shop/shop_web@10.89.50.41:47102 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:15.652 UTC [1] LOG C-0x5616794e98a0: shop/shop_web@10.89.50.41:47102 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:15.652 UTC [1] WARNING C-0x5616794e98a0: shop/shop_web@10.89.50.41:47102 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:18.901 UTC [1] LOG C-0x5616794e98a0: shop/shop_web@10.89.50.41:47118 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:18.904 UTC [1] LOG C-0x5616794e98a0: shop/shop_web@10.89.50.41:47118 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:18.904 UTC [1] WARNING C-0x5616794e98a0: shop/shop_web@10.89.50.41:47118 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:19.594 UTC [1] LOG C-0x5616794e98a0: shop/shop_worker@10.89.50.42:59490 login attempt: db=shop user=shop_worker tls=no replication=no
+2026-12-07 01:38:19.597 UTC [1] LOG C-0x5616794e98a0: shop/shop_worker@10.89.50.42:59490 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:19.597 UTC [1] WARNING C-0x5616794e98a0: shop/shop_worker@10.89.50.42:59490 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:19.776 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:43794 closing because: query_wait_timeout (age=72s)
+2026-12-07 01:38:19.776 UTC [1] WARNING C-0x5616794e9f88: shop/shop_web@10.89.50.41:43794 pooler error: query_wait_timeout
+2026-12-07 01:38:20.829 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:47120 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:20.832 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:47120 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:20.832 UTC [1] WARNING C-0x5616794e9f88: shop/shop_web@10.89.50.41:47120 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:20.832 UTC [1] LOG S-0x5616794fdf50: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:50032)
+2026-12-07 01:38:20.832 UTC [1] LOG S-0x5616794fdf50: shop/shop_web@10.89.50.30:5000 closing because: server conn crashed? (age=0s)
+2026-12-07 01:38:23.444 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:47124 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:23.448 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:47124 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:23.448 UTC [1] WARNING C-0x5616794e9f88: shop/shop_web@10.89.50.41:47124 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:24.854 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:51284 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:24.857 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:51284 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:24.857 UTC [1] WARNING C-0x5616794e9f88: shop/shop_web@10.89.50.41:51284 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:26.406 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:51300 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:26.409 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:51300 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:26.409 UTC [1] WARNING C-0x5616794e9f88: shop/shop_web@10.89.50.41:51300 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:26.675 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:51308 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:26.678 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:51308 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:26.678 UTC [1] WARNING C-0x5616794e9f88: shop/shop_web@10.89.50.41:51308 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:26.961 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:51322 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:26.964 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:51322 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:26.964 UTC [1] WARNING C-0x5616794e9f88: shop/shop_web@10.89.50.41:51322 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:27.408 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:51328 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:27.411 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:51328 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:27.411 UTC [1] WARNING C-0x5616794e9f88: shop/shop_web@10.89.50.41:51328 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:29.113 UTC [1] LOG C-0x5616794e5390: shop/shop_worker@10.89.50.42:34908 closing because: query_wait_timeout (age=63s)
+2026-12-07 01:38:29.113 UTC [1] WARNING C-0x5616794e5390: shop/shop_worker@10.89.50.42:34908 pooler error: query_wait_timeout
+2026-12-07 01:38:29.832 UTC [1] LOG C-0x5616794e5390: shop/shop_web@10.89.50.41:51336 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:29.835 UTC [1] LOG C-0x5616794e5390: shop/shop_web@10.89.50.41:51336 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:29.835 UTC [1] WARNING C-0x5616794e5390: shop/shop_web@10.89.50.41:51336 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:30.054 UTC [1] LOG C-0x5616794e5390: shop/shop_web@10.89.50.41:51340 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:30.058 UTC [1] LOG C-0x5616794e5390: shop/shop_web@10.89.50.41:51340 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:30.059 UTC [1] WARNING C-0x5616794e5390: shop/shop_web@10.89.50.41:51340 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:32.926 UTC [1] LOG C-0x5616794e5390: shop/shop_web@10.89.50.41:51354 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:32.929 UTC [1] LOG C-0x5616794e5390: shop/shop_web@10.89.50.41:51354 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:32.929 UTC [1] WARNING C-0x5616794e5390: shop/shop_web@10.89.50.41:51354 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:33.825 UTC [1] LOG C-0x5616794e5390: shop/shop_worker@10.89.50.42:35444 login attempt: db=shop user=shop_worker tls=no replication=no
+2026-12-07 01:38:33.829 UTC [1] LOG C-0x5616794e5390: shop/shop_worker@10.89.50.42:35444 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:33.829 UTC [1] WARNING C-0x5616794e5390: shop/shop_worker@10.89.50.42:35444 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:33.829 UTC [1] LOG S-0x5616794fdf50: shop/shop_worker@10.89.50.30:5000 new connection to server (from 10.89.50.31:34908)
+2026-12-07 01:38:33.829 UTC [1] LOG S-0x5616794fdf50: shop/shop_worker@10.89.50.30:5000 closing because: server conn crashed? (age=0s)
+2026-12-07 01:38:40.014 UTC [1] LOG C-0x5616794e5390: shop/shop_web@10.89.50.41:34686 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:40.017 UTC [1] LOG C-0x5616794e5390: shop/shop_web@10.89.50.41:34686 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:40.017 UTC [1] WARNING C-0x5616794e5390: shop/shop_web@10.89.50.41:34686 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:40.017 UTC [1] LOG S-0x5616794fdf50: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:34600)
+2026-12-07 01:38:40.017 UTC [1] LOG S-0x5616794fdf50: shop/shop_web@10.89.50.30:5000 closing because: server conn crashed? (age=0s)
+2026-12-07 01:38:40.127 UTC [1] LOG C-0x5616794e5390: shop/shop_worker@10.89.50.42:43292 login attempt: db=shop user=shop_worker tls=no replication=no
+2026-12-07 01:38:40.130 UTC [1] LOG C-0x5616794e5390: shop/shop_worker@10.89.50.42:43292 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:40.130 UTC [1] WARNING C-0x5616794e5390: shop/shop_worker@10.89.50.42:43292 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:40.580 UTC [1] LOG C-0x5616794e5390: shop/shop_web@10.89.50.41:34688 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:40.583 UTC [1] LOG C-0x5616794e5390: shop/shop_web@10.89.50.41:34688 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:40.583 UTC [1] WARNING C-0x5616794e5390: shop/shop_web@10.89.50.41:34688 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:41.069 UTC [1] LOG C-0x5616794e6848: shop/shop_web@10.89.50.41:51330 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=83s)
+2026-12-07 01:38:41.069 UTC [1] WARNING C-0x5616794e6848: shop/shop_web@10.89.50.41:51330 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:41.923 UTC [1] LOG C-0x5616794e6848: shop/shop_web@10.89.50.41:34698 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:41.926 UTC [1] LOG C-0x5616794e6848: shop/shop_web@10.89.50.41:34698 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:41.926 UTC [1] WARNING C-0x5616794e6848: shop/shop_web@10.89.50.41:34698 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:45.265 UTC [1] LOG C-0x5616794e6848: shop/shop_web@10.89.50.41:57518 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:45.269 UTC [1] LOG C-0x5616794e6848: shop/shop_web@10.89.50.41:57518 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:45.269 UTC [1] WARNING C-0x5616794e6848: shop/shop_web@10.89.50.41:57518 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:45.444 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 0 B/s, out 0 B/s, xact 0 us, query 0 us, wait 0 us
+2026-12-07 01:38:47.710 UTC [1] LOG C-0x5616794e91b8: shop/shop_web@10.89.50.41:43828 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=98s)
+2026-12-07 01:38:47.710 UTC [1] WARNING C-0x5616794e91b8: shop/shop_web@10.89.50.41:43828 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:50.851 UTC [1] LOG C-0x5616794e91b8: shop/shop_worker@10.89.50.42:37104 login attempt: db=shop user=shop_worker tls=no replication=no
+2026-12-07 01:38:50.855 UTC [1] LOG C-0x5616794e91b8: shop/shop_worker@10.89.50.42:37104 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:50.855 UTC [1] WARNING C-0x5616794e91b8: shop/shop_worker@10.89.50.42:37104 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:50.855 UTC [1] LOG S-0x5616794fdf50: shop/shop_worker@10.89.50.30:5000 new connection to server (from 10.89.50.31:41254)
+2026-12-07 01:38:50.855 UTC [1] LOG S-0x5616794fdf50: shop/shop_worker@10.89.50.30:5000 closing because: server conn crashed? (age=0s)
+2026-12-07 01:38:54.354 UTC [1] LOG C-0x5616794e91b8: shop/shop_web@10.89.50.41:57520 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:54.358 UTC [1] LOG C-0x5616794e91b8: shop/shop_web@10.89.50.41:57520 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:54.358 UTC [1] WARNING C-0x5616794e91b8: shop/shop_web@10.89.50.41:57520 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:56.886 UTC [1] LOG C-0x5616794e91b8: shop/shop_web@10.89.50.41:43404 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:56.889 UTC [1] LOG C-0x5616794e91b8: shop/shop_web@10.89.50.41:43404 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:56.889 UTC [1] WARNING C-0x5616794e91b8: shop/shop_web@10.89.50.41:43404 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:56.889 UTC [1] LOG S-0x5616794fdf50: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:50396)
+2026-12-07 01:38:57.435 UTC [1] LOG C-0x5616794e91b8: shop/shop_web@10.89.50.41:43414 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:38:57.601 UTC [1] LOG C-0x5616794e6848: shop/shop_worker@10.89.50.42:40974 login attempt: db=shop user=shop_worker tls=no replication=no
+2026-12-07 01:38:57.603 UTC [1] LOG C-0x5616794e6848: shop/shop_worker@10.89.50.42:40974 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:38:57.603 UTC [1] WARNING C-0x5616794e6848: shop/shop_worker@10.89.50.42:40974 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:38:57.982 UTC [1] LOG C-0x5616794e6848: shop/shop_web@10.89.50.41:43428 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:39:04.762 UTC [1] LOG C-0x5616794e5390: shop/shop_worker@10.89.50.42:55376 login attempt: db=shop user=shop_worker tls=no replication=no
+2026-12-07 01:39:04.766 UTC [1] LOG C-0x5616794e5390: shop/shop_worker@10.89.50.42:55376 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:39:04.766 UTC [1] WARNING C-0x5616794e5390: shop/shop_worker@10.89.50.42:55376 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:39:07.291 UTC [1] LOG C-0x5616794e5390: shop/shop_web@10.89.50.41:37710 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:39:11.215 UTC [1] LOG C-0x5616794e9f88: shop/shop_worker@10.89.50.42:55386 login attempt: db=shop user=shop_worker tls=no replication=no
+2026-12-07 01:39:11.218 UTC [1] LOG C-0x5616794e9f88: shop/shop_worker@10.89.50.42:55386 closing because: server login has been failing, cached error: server conn crashed? (server_login_retry) (age=0s)
+2026-12-07 01:39:11.218 UTC [1] WARNING C-0x5616794e9f88: shop/shop_worker@10.89.50.42:55386 pooler error: server login has been failing, cached error: server conn crashed? (server_login_retry)
+2026-12-07 01:39:11.218 UTC [1] LOG S-0x5616794fd180: shop/shop_worker@10.89.50.30:5000 new connection to server (from 10.89.50.31:51090)
+2026-12-07 01:39:13.145 UTC [1] LOG C-0x5616794e9f88: shop/shop_web@10.89.50.41:37724 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:39:15.444 UTC [1] LOG stats: 0 xacts/s, 1 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 121 B/s, out 111 B/s, xact 28127 us, query 2005 us, wait 0 us
+2026-12-07 01:39:15.859 UTC [1] LOG C-0x5616794e98a0: shop/shop_web@10.89.50.41:43788 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:39:17.791 UTC [1] LOG C-0x5616794e6160: shop/shop_web@10.89.50.41:43800 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:39:20.481 UTC [1] LOG C-0x5616794e7d00: shop/shop_worker@10.89.50.42:55992 login attempt: db=shop user=shop_worker tls=no replication=no
+2026-12-07 01:39:21.234 UTC [1] LOG C-0x5616794e5a78: shop/shop_web@10.89.50.41:43802 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:39:21.351 UTC [1] LOG C-0x5616794ea670: shop/shop_web@10.89.50.41:43814 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:39:21.417 UTC [1] LOG C-0x5616794e83e8: shop/shop_web@10.89.50.41:43818 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:39:21.420 UTC [1] LOG S-0x5616794fbcc8: shop/shop_web@10.89.50.30:5000 new connection to server (from 10.89.50.31:57696)
+2026-12-07 01:39:22.512 UTC [1] LOG C-0x5616794e6f30: shop/shop_worker@10.89.50.42:55998 login attempt: db=shop user=shop_worker tls=no replication=no
+2026-12-07 01:39:25.038 UTC [1] LOG C-0x5616794e7618: shop/shop_web@10.89.50.41:53630 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:39:40.122 UTC [1] LOG C-0x5616794e8ad0: shop/shop_web@10.89.50.41:46788 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:39:45.446 UTC [1] LOG stats: 0 xacts/s, 2 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 305 B/s, out 265 B/s, xact 32372 us, query 1200 us, wait 293 us
+2026-12-07 01:40:15.445 UTC [1] LOG stats: 0 xacts/s, 0 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 36 B/s, out 86 B/s, xact 2600 us, query 1019 us, wait 0 us
+2026-12-07 01:40:20.177 UTC [1] LOG C-0x5616794ead58: shop/shop_web@10.89.50.41:46230 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:40:35.018 UTC [1] LOG C-0x5616794ebb28: shop/shop_web@10.89.50.41:34912 login attempt: db=shop user=shop_web tls=no replication=no
+2026-12-07 01:40:45.445 UTC [1] LOG stats: 0 xacts/s, 1 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 101 B/s, out 94 B/s, xact 20840 us, query 676 us, wait 0 us
+2026-12-07 01:41:15.445 UTC [1] LOG stats: 0 xacts/s, 1 queries/s, 0 client parses/s, 0 server parses/s, 0 binds/s, 0 client logins/s, in 104 B/s, out 87 B/s, xact 20676 us, query 2210 us, wait 0 us
+2026-12-07 01:41:18.447 UTC [1] LOG got SIGINT, shutting down, waiting for all servers connections to be released
+2026-12-07 01:41:18.447 UTC [1] LOG S-0x5616794fdf50: shop/shop_web@10.89.50.30:5000 closing because: pause mode (age=141s)
+2026-12-07 01:41:18.447 UTC [1] LOG S-0x5616794fbcc8: shop/shop_web@10.89.50.30:5000 closing because: pause mode (age=117s)
+2026-12-07 01:41:18.447 UTC [1] LOG S-0x5616794fd180: shop/shop_worker@10.89.50.30:5000 closing because: pause mode (age=127s)
+2026-12-07 01:41:18.779 UTC [1] LOG server connections dropped, exiting
+2026-12-07 01:41:21.587 UTC [1] LOG kernel file descriptor limit: 524288 (hard: 524288); max_client_conn: 300, max expected fd use: 376
+2026-12-07 01:41:21.587 UTC [1] LOG listening on 0.0.0.0:6432
+2026-12-07 01:41:21.587 UTC [1] LOG listening on unix:/tmp/.s.PGSQL.6432
+2026-12-07 01:41:21.587 UTC [1] LOG process up: PgBouncer 1.26.1, libevent 2.1.13-stable (epoll), adns: c-ares 1.34.5, tls: OpenSSL 3.5.9 29 Sep 2026
+2026-12-07 01:41:34.038 UTC [1] LOG C-0x55d880fb2390: pgbouncer/postgres@10.89.50.46:59630 login attempt: db=pgbouncer user=postgres tls=no replication=no
+2026-12-07 01:41:34.045 UTC [1] LOG SHUTDOWN command issued
