@@ -1,85 +1,24 @@
-2026-12-06 19:48:32.774 UTC [1142] 00000: db=,user=,app=,client= LOG:  starting PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
-2026-12-06 19:48:32.774 UTC [1142] 00000: db=,user=,app=,client= LOG:  listening on IPv4 address "0.0.0.0", port 5499
-2026-12-06 19:48:32.780 UTC [1142] 00000: db=,user=,app=,client= LOG:  listening on Unix socket "/tmp/.s.PGSQL.5499"
-2026-12-06 19:48:32.788 UTC [1145] 00000: db=,user=,app=,client= LOG:  database system was interrupted; last known up at 2026-12-06 19:47:56 UTC
-2026-12-06 19:48:32.862 UTC [1145] 00000: db=,user=,app=,client= LOG:  starting backup recovery with redo LSN 0/C0000028, checkpoint LSN 0/C0000080, on timeline ID 5
-2026-12-06 19:48:32.868 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "00000005.history" from archive
-2026-12-06 19:48:32.916 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000C0" from archive
-2026-12-06 19:48:32.945 UTC [1145] 00000: db=,user=,app=,client= LOG:  starting point-in-time recovery to 2026-12-06 19:48:24+00
-2026-12-06 19:48:32.952 UTC [1145] 00000: db=,user=,app=,client= LOG:  redo starts at 0/C0000028
-2026-12-06 19:48:32.978 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000C1" from archive
-2026-12-06 19:48:33.013 UTC [1145] 00000: db=,user=,app=,client= LOG:  completed backup recovery with redo LSN 0/C0000028 and end LSN 0/C0000158
-2026-12-06 19:48:33.013 UTC [1145] 00000: db=,user=,app=,client= LOG:  consistent recovery state reached at 0/C0000158
-2026-12-06 19:48:33.013 UTC [1142] 00000: db=,user=,app=,client= LOG:  database system is ready to accept read-only connections
-2026-12-06 19:48:33.079 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000C2" from archive
-2026-12-06 19:48:33.188 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000C3" from archive
-2026-12-06 19:48:33.287 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000C4" from archive
-2026-12-06 19:48:33.379 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000C5" from archive
-2026-12-06 19:48:33.486 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000C6" from archive
-2026-12-06 19:48:33.598 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000C7" from archive
-2026-12-06 19:48:33.712 UTC [1143] 00000: db=,user=,app=,client= LOG:  restartpoint starting: wal
-2026-12-06 19:48:33.753 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000C8" from archive
-2026-12-06 19:48:33.861 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000C9" from archive
-2026-12-06 19:48:33.946 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000CA" from archive
-2026-12-06 19:48:34.029 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000CB" from archive
-2026-12-06 19:48:34.191 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000CC" from archive
-2026-12-06 19:48:34.300 UTC [1143] 00000: db=,user=,app=,client= LOG:  restartpoint complete: wrote 2959 buffers (36.1%); 0 WAL file(s) added, 3 removed, 0 recycled; write=0.275 s, sync=0.276 s, total=0.588 s; sync files=4, longest=0.172 s, average=0.069 s; distance=51200 kB, estimate=51200 kB; lsn=0/C7325C48, redo lsn=0/C3200408
-2026-12-06 19:48:34.300 UTC [1143] 00000: db=,user=,app=,client= LOG:  recovery restart point at 0/C3200408
-2026-12-06 19:48:34.300 UTC [1143] 00000: db=,user=,app=,client= LOG:  restartpoint starting: wal
-2026-12-06 19:48:34.337 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000CD" from archive
-2026-12-06 19:48:34.447 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000CE" from archive
-2026-12-06 19:48:34.534 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000CF" from archive
-2026-12-06 19:48:34.627 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000D0" from archive
-2026-12-06 19:48:34.771 UTC [1143] 00000: db=,user=,app=,client= LOG:  restartpoint complete: wrote 5247 buffers (64.1%); 0 WAL file(s) added, 5 removed, 0 recycled; write=0.269 s, sync=0.146 s, total=0.472 s; sync files=4, longest=0.118 s, average=0.037 s; distance=80317 kB, estimate=80317 kB; lsn=0/CB352740, redo lsn=0/C806FB88
-2026-12-06 19:48:34.771 UTC [1143] 00000: db=,user=,app=,client= LOG:  recovery restart point at 0/C806FB88
-2026-12-06 19:48:34.778 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000D1" from archive
-2026-12-06 19:48:34.834 UTC [1143] 00000: db=,user=,app=,client= LOG:  restartpoint starting: wal
-2026-12-06 19:48:34.864 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000D2" from archive
-2026-12-06 19:48:34.954 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000D3" from archive
-2026-12-06 19:48:35.042 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000D4" from archive
-2026-12-06 19:48:35.133 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000D5" from archive
-2026-12-06 19:48:35.255 UTC [1143] 00000: db=,user=,app=,client= LOG:  restartpoint complete: wrote 2684 buffers (32.8%); 0 WAL file(s) added, 5 removed, 0 recycled; write=0.255 s, sync=0.116 s, total=0.422 s; sync files=5, longest=0.103 s, average=0.024 s; distance=82383 kB, estimate=82383 kB; lsn=0/D023DFC0, redo lsn=0/CD0E38B8
-2026-12-06 19:48:35.255 UTC [1143] 00000: db=,user=,app=,client= LOG:  recovery restart point at 0/CD0E38B8
-2026-12-06 19:48:35.255 UTC [1143] 00000: db=,user=,app=,client= DETAIL:  Last completed transaction was at log time 2026-12-06 19:48:10.542052+00.
-2026-12-06 19:48:35.255 UTC [1143] 00000: db=,user=,app=,client= LOG:  restartpoint starting: wal
-2026-12-06 19:48:35.290 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000D6" from archive
-2026-12-06 19:48:35.407 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000D7" from archive
-2026-12-06 19:48:35.536 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000D8" from archive
-2026-12-06 19:48:35.716 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000D9" from archive
-2026-12-06 19:48:35.879 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000DA" from archive
-2026-12-06 19:48:35.929 UTC [1143] 00000: db=,user=,app=,client= LOG:  restartpoint complete: wrote 646 buffers (7.9%); 0 WAL file(s) added, 4 removed, 0 recycled; write=0.413 s, sync=0.196 s, total=0.674 s; sync files=4, longest=0.122 s, average=0.049 s; distance=64625 kB, estimate=80607 kB; lsn=0/D41FE128, redo lsn=0/D1000028
-2026-12-06 19:48:35.929 UTC [1143] 00000: db=,user=,app=,client= LOG:  recovery restart point at 0/D1000028
-2026-12-06 19:48:35.929 UTC [1143] 00000: db=,user=,app=,client= DETAIL:  Last completed transaction was at log time 2026-12-06 19:48:10.542052+00.
-2026-12-06 19:48:35.929 UTC [1143] 00000: db=,user=,app=,client= LOG:  restartpoint starting: wal
-2026-12-06 19:48:35.978 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000DB" from archive
-2026-12-06 19:48:36.061 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000DC" from archive
-2026-12-06 19:48:36.147 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000DD" from archive
-2026-12-06 19:48:36.232 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000DE" from archive
-2026-12-06 19:48:36.363 UTC [1143] 00000: db=,user=,app=,client= LOG:  restartpoint complete: wrote 5650 buffers (69.0%); 0 WAL file(s) added, 4 removed, 0 recycled; write=0.253 s, sync=0.143 s, total=0.435 s; sync files=4, longest=0.084 s, average=0.036 s; distance=71076 kB, estimate=79654 kB; lsn=0/D89D8838, redo lsn=0/D5569418
-2026-12-06 19:48:36.364 UTC [1143] 00000: db=,user=,app=,client= LOG:  recovery restart point at 0/D5569418
-2026-12-06 19:48:36.364 UTC [1143] 00000: db=,user=,app=,client= DETAIL:  Last completed transaction was at log time 2026-12-06 19:48:10.542052+00.
-2026-12-06 19:48:36.364 UTC [1143] 00000: db=,user=,app=,client= LOG:  restartpoint starting: wal
-2026-12-06 19:48:36.372 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000DF" from archive
-2026-12-06 19:48:36.470 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000E0" from archive
-2026-12-06 19:48:36.538 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000E1" from archive
-2026-12-06 19:48:36.618 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000E2" from archive
-2026-12-06 19:48:36.739 UTC [1143] 00000: db=,user=,app=,client= LOG:  restartpoint complete: wrote 5451 buffers (66.5%); 0 WAL file(s) added, 3 removed, 0 recycled; write=0.206 s, sync=0.110 s, total=0.376 s; sync files=4, longest=0.098 s, average=0.028 s; distance=59953 kB, estimate=77684 kB; lsn=0/DC3A4578, redo lsn=0/D8FF5AA8
-2026-12-06 19:48:36.739 UTC [1143] 00000: db=,user=,app=,client= LOG:  recovery restart point at 0/D8FF5AA8
-2026-12-06 19:48:36.739 UTC [1143] 00000: db=,user=,app=,client= DETAIL:  Last completed transaction was at log time 2026-12-06 19:48:13.83753+00.
-2026-12-06 19:48:36.739 UTC [1143] 00000: db=,user=,app=,client= LOG:  restartpoint starting: wal
-2026-12-06 19:48:36.767 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000E3" from archive
-2026-12-06 19:48:36.838 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000E4" from archive
-2026-12-06 19:48:36.915 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000E5" from archive
-2026-12-06 19:48:36.993 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000E6" from archive
-2026-12-06 19:48:37.099 UTC [1143] 00000: db=,user=,app=,client= LOG:  restartpoint complete: wrote 4290 buffers (52.4%); 0 WAL file(s) added, 6 removed, 0 recycled; write=0.215 s, sync=0.089 s, total=0.361 s; sync files=5, longest=0.081 s, average=0.018 s; distance=84014 kB, estimate=84014 kB; lsn=0/E1000060, redo lsn=0/DE201380
-2026-12-06 19:48:37.099 UTC [1143] 00000: db=,user=,app=,client= LOG:  recovery restart point at 0/DE201380
-2026-12-06 19:48:37.099 UTC [1143] 00000: db=,user=,app=,client= DETAIL:  Last completed transaction was at log time 2026-12-06 19:48:13.83753+00.
-2026-12-06 19:48:37.099 UTC [1143] 00000: db=,user=,app=,client= LOG:  restartpoint starting: wal
-2026-12-06 19:48:37.120 UTC [1145] 00000: db=,user=,app=,client= LOG:  restored log file "0000000500000000000000E6" from archive
-2026-12-06 19:48:37.166 UTC [1145] 00000: db=,user=,app=,client= LOG:  redo done at 0/E6FFF810 system usage: CPU: user: 0.59 s, system: 0.56 s, elapsed: 4.21 s
-2026-12-06 19:48:37.166 UTC [1145] 00000: db=,user=,app=,client= LOG:  last completed transaction was at log time 2026-12-06 19:48:13.83753+00
-2026-12-06 19:48:37.166 UTC [1145] XX000: db=,user=,app=,client= FATAL:  recovery ended before configured recovery target was reached
-2026-12-06 19:48:37.168 UTC [1142] 00000: db=,user=,app=,client= LOG:  startup process (PID 1145) exited with exit code 1
-2026-12-06 19:48:37.168 UTC [1142] 00000: db=,user=,app=,client= LOG:  terminating any other active server processes
-2026-12-06 19:48:37.170 UTC [1142] 00000: db=,user=,app=,client= LOG:  shutting down due to startup process failure
-2026-12-06 19:48:37.179 UTC [1142] 00000: db=,user=,app=,client= LOG:  database system is shut down
+2026-12-07 01:40:47.656 UTC [129] 00000: db=,user=,app=,client= LOG:  starting PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-07 01:40:47.656 UTC [129] 00000: db=,user=,app=,client= LOG:  listening on IPv4 address "0.0.0.0", port 5499
+2026-12-07 01:40:47.663 UTC [129] 00000: db=,user=,app=,client= LOG:  listening on Unix socket "/tmp/.s.PGSQL.5499"
+2026-12-07 01:40:47.671 UTC [132] 00000: db=,user=,app=,client= LOG:  database system was interrupted; last known up at 2026-12-07 01:31:21 UTC
+2026-12-07 01:40:47.751 UTC [132] 00000: db=,user=,app=,client= LOG:  restored log file "00000003.history" from archive
+2026-12-07 01:40:47.757 UTC [132] 00000: db=,user=,app=,client= LOG:  restored log file "00000004.history" from archive
+2026-12-07 01:40:47.764 UTC [132] 00000: db=,user=,app=,client= LOG:  starting backup recovery with redo LSN 0/3D000028, checkpoint LSN 0/3D000080, on timeline ID 2
+2026-12-07 01:40:47.770 UTC [132] 00000: db=,user=,app=,client= LOG:  restored log file "00000004.history" from archive
+2026-12-07 01:40:48.085 UTC [132] 00000: db=,user=,app=,client= LOG:  restored log file "00000002000000000000003D" from archive
+2026-12-07 01:40:48.115 UTC [132] 00000: db=,user=,app=,client= LOG:  starting point-in-time recovery to 2026-12-07 01:33:50+00
+2026-12-07 01:40:48.123 UTC [132] 00000: db=,user=,app=,client= LOG:  restored log file "00000002.history" from archive
+2026-12-07 01:40:48.135 UTC [132] 00000: db=,user=,app=,client= LOG:  restored log file "00000003.history" from archive
+2026-12-07 01:40:48.148 UTC [132] 00000: db=,user=,app=,client= LOG:  redo starts at 0/3D000028
+2026-12-07 01:40:48.156 UTC [132] 00000: db=,user=,app=,client= LOG:  restored log file "00000002000000000000003E" from archive
+2026-12-07 01:40:48.195 UTC [132] 00000: db=,user=,app=,client= LOG:  completed backup recovery with redo LSN 0/3D000028 and end LSN 0/3D003EF8
+2026-12-07 01:40:48.195 UTC [132] 00000: db=,user=,app=,client= LOG:  consistent recovery state reached at 0/3D003EF8
+2026-12-07 01:40:48.195 UTC [129] 00000: db=,user=,app=,client= LOG:  database system is ready to accept read-only connections
+2026-12-07 01:40:48.417 UTC [132] 00000: db=,user=,app=,client= LOG:  redo done at 0/3E069250 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.26 s
+2026-12-07 01:40:48.417 UTC [132] 00000: db=,user=,app=,client= LOG:  last completed transaction was at log time 2026-12-07 01:31:50.592293+00
+2026-12-07 01:40:48.417 UTC [132] XX000: db=,user=,app=,client= FATAL:  recovery ended before configured recovery target was reached
+2026-12-07 01:40:48.419 UTC [129] 00000: db=,user=,app=,client= LOG:  startup process (PID 132) exited with exit code 1
+2026-12-07 01:40:48.419 UTC [129] 00000: db=,user=,app=,client= LOG:  terminating any other active server processes
+2026-12-07 01:40:48.419 UTC [129] 00000: db=,user=,app=,client= LOG:  shutting down due to startup process failure
+2026-12-07 01:40:48.421 UTC [129] 00000: db=,user=,app=,client= LOG:  database system is shut down
