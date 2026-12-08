@@ -1044,6 +1044,9 @@ func extractPrefixFields(message string) (database, user, host, app string) {
 			app = extractPrefixValueAt(prefix, i+1, commaSep)
 		}
 	}
+	// csvlog's connection_from and a %r prefix carry the client port: keep
+	// the host alone, as the global host tables do.
+	host = normalizeHost(host)
 	return
 }
 
