@@ -238,8 +238,8 @@ func TestRegression_CNPGKubectlLogs(t *testing.T) {
 	if got := numberAt(doc, "summary", "total_logs"); got != 1337 {
 		t.Errorf("total_logs = %v, want 1337", got)
 	}
-	if got := numberAt(doc, "sql_performance", "total_queries_parsed"); got != 1289 {
-		t.Errorf("queries = %v, want 1289", got)
+	if got := numberAt(doc, "sql_performance", "total_queries_parsed"); got != 1291 {
+		t.Errorf("queries = %v, want 1291", got)
 	}
 	if got := eventCounts(doc)["ERROR"]; got != 2 {
 		t.Errorf("errors = %v, want 2", got)

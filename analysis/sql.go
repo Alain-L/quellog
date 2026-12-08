@@ -821,8 +821,9 @@ func (a *SQLAnalyzer) Process(entry *parser.LogEntry) {
 
 	// Preserve the original predicate order: a "DETAIL: parameters:"
 	// continuation wins over the execution path even in the unlikely
-	// case a parameter value embeds "duration:".
-	if isParamsMessage(msg) {
+	// case a parameter value embeds "duration:". A csvlog or jsonlog
+	// execution carries its DETAIL after the duration instead.
+	if isParamsMessage(msg) && strings.Index(msg, "DETAIL") < durIdx {
 		a.handleParamsMessage(entry, msg)
 		return
 	}
@@ -830,7 +831,19 @@ func (a *SQLAnalyzer) Process(entry *parser.LogEntry) {
 	// Extract duration, query, and optional prepared-statement name.
 	duration, query, preparedName, ok := extractDurationAndQueryAt(msg, durIdx)
 	if !ok {
+		// A timed parse or bind is no execution: the parameters that
+		// follow a bind are not the pending execution's.
+		delete(a.pendingExecByPID, entry.PID)
 		return
+	}
+
+	// csvlog and jsonlog records carry their DETAIL in the same message
+	// (" DETAIL: ..."), where a stderr log writes it on a line of its own:
+	// keep it out of the query text, and read the parameters it may hold
+	// as the stderr continuation gives them (below).
+	var detail string
+	if i := strings.Index(query, " DETAIL: "); i != -1 {
+		query, detail = query[:i], query[i+1:]
 	}
 
 	// Update global execution metrics
@@ -917,6 +930,9 @@ func (a *SQLAnalyzer) Process(entry *parser.LogEntry) {
 			user:      user,
 			app:       app,
 			host:      host,
+		}
+		if detail != "" && isParamsMessage(detail) {
+			a.handleParamsMessage(entry, detail)
 		}
 	}
 
@@ -1372,17 +1388,26 @@ func isParamsMessage(message string) bool {
 	if len(message) > 512 {
 		message = message[:512]
 	}
-	if !strings.Contains(message, "parameters:") {
+	if paramsIndex(message) == -1 {
 		return false
 	}
 	return strings.Contains(message, "DETAIL")
+}
+
+// paramsIndex returns the index of the parameters marker: PostgreSQL 17
+// writes "Parameters:"; the lowercase "parameters:" is still read.
+func paramsIndex(message string) int {
+	if idx := strings.Index(message, "Parameters:"); idx != -1 {
+		return idx
+	}
+	return strings.Index(message, "parameters:")
 }
 
 // extractParameters returns the payload after "parameters:" in a DETAIL line.
 // Example input  : "... DETAIL:  parameters: $1 = '393', $2 = '5'"
 // Example output : "$1 = '393', $2 = '5'"
 func extractParameters(message string) string {
-	idx := strings.Index(message, "parameters:")
+	idx := paramsIndex(message)
 	if idx == -1 {
 		return ""
 	}

@@ -55,21 +55,10 @@ func TestSamples_ReadmeCommands(t *testing.T) {
 	}
 }
 
-// totalQueries sums the counts of doc's SQL report.
-func totalQueries(doc map[string]any) (n float64) {
-	for _, c := range syslogQueries(doc) {
-		n += c
-	}
-	return n
-}
-
 // TestSamples_EveryFormOfTheSameLog pins that pg1's log gives the same
-// report whatever its format or packaging. Packaged stderr gives the same
-// queries and events. The rsyslog file gives the same queries; its events
-// also count the point-in-time restore instance, run on the same host. CSV
-// and JSON give as many queries and events, but their parsers still add a
-// statement's DETAIL (parameters, prepare) to its text, so their query IDs
-// differ: compare the IDs too once that is fixed.
+// report whatever its format or packaging: the same queries, and the same
+// events except in the rsyslog file, whose events also count the
+// point-in-time restore instance run on the same host.
 func TestSamples_EveryFormOfTheSameLog(t *testing.T) {
 	ref := runJSON(t, "../samples/postgresql.log")
 	queries, events := jsonOf(syslogQueries(ref)), jsonOf(eventCounts(ref))
@@ -80,15 +69,8 @@ func TestSamples_EveryFormOfTheSameLog(t *testing.T) {
 		"syslog-rsyslog-debian.log", "postgresql.csv", "postgresql.json"} {
 		t.Run(f, func(t *testing.T) {
 			doc := runJSON(t, filepath.Join("../samples", f))
-			switch f {
-			case "postgresql.csv", "postgresql.json":
-				if got, want := totalQueries(doc), totalQueries(ref); got != want {
-					t.Errorf("%v queries, want %v as in postgresql.log", got, want)
-				}
-			default:
-				if jsonOf(syslogQueries(doc)) != queries {
-					t.Error("queries differ from postgresql.log")
-				}
+			if jsonOf(syslogQueries(doc)) != queries {
+				t.Error("queries differ from postgresql.log")
 			}
 			if f != "syslog-rsyslog-debian.log" {
 				if got := jsonOf(eventCounts(doc)); got != events {
