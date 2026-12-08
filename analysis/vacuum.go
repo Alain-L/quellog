@@ -249,7 +249,7 @@ func (a *VacuumAnalyzer) Process(entry *parser.LogEntry) {
 	}
 
 	// Check what follows "automatic ". Handle three variants:
-	//   "automatic vacuum of table ..."
+	//   "automatic vacuum [to prevent wraparound] of table ..."
 	//   "automatic aggressive vacuum [to prevent wraparound] of table ..."
 	//   "automatic analyze of table ..."
 	rest := msg[idx+10:]
@@ -280,6 +280,11 @@ func (a *VacuumAnalyzer) Process(entry *parser.LogEntry) {
 	if strings.HasPrefix(rest, "vacuum") {
 		tableName := extractTableName(msg)
 		a.vacuumCount++
+		// A forced anti-wraparound vacuum need not be aggressive: PostgreSQL
+		// then writes "automatic vacuum to prevent wraparound of table ...".
+		if strings.HasPrefix(rest, "vacuum to prevent wraparound") {
+			a.antiWraparoundVacuumCount++
+		}
 		a.vacuumTableCounts[tableName]++
 		removedPages := extractRemovedPages(msg)
 		// Guard the byte conversion against int64 overflow: a corrupt or

@@ -238,8 +238,8 @@ func TestRegression_CNPGKubectlLogs(t *testing.T) {
 	if got := numberAt(doc, "summary", "total_logs"); got != 1337 {
 		t.Errorf("total_logs = %v, want 1337", got)
 	}
-	if got := numberAt(doc, "sql_performance", "total_queries_parsed"); got != 1289 {
-		t.Errorf("queries = %v, want 1289", got)
+	if got := numberAt(doc, "sql_performance", "total_queries_parsed"); got != 1291 {
+		t.Errorf("queries = %v, want 1291", got)
 	}
 	if got := eventCounts(doc)["ERROR"]; got != 2 {
 		t.Errorf("errors = %v, want 2", got)
@@ -265,8 +265,8 @@ func errorPatterns(doc map[string]any) (patterns string, perClass map[string]int
 // TestRegression_ErrorClassesWhateverTheFormat runs the same nine errors
 // logged by a real PostgreSQL as CSV, JSON, stderr with %e in the prefix
 // and stderr with log_error_verbosity = verbose: each gives the same
-// SQLSTATE classes. The verbose log keeps the SQLSTATE ahead of the
-// message, so its patterns get other IDs: only the classes are compared.
+// SQLSTATE classes and the same pattern IDs. The verbose log writes the
+// SQLSTATE ahead of the message; it must not leak into the pattern.
 func TestRegression_ErrorClassesWhateverTheFormat(t *testing.T) {
 	ref, refClasses := errorPatterns(mustJSON(t, runHarness(t, false, "testdata/error_classes/error_classes.csv", "--errors", "--json")))
 	if len(refClasses) == 0 {
@@ -277,7 +277,7 @@ func TestRegression_ErrorClassesWhateverTheFormat(t *testing.T) {
 		if jsonOf(classes) != jsonOf(refClasses) {
 			t.Errorf("%s: classes %v, want %v as in the CSV log", f, classes, refClasses)
 		}
-		if f != "error_classes_verbose.log" && got != ref {
+		if got != ref {
 			t.Errorf("%s: patterns %s, want %s as in the CSV log", f, got, ref)
 		}
 	}

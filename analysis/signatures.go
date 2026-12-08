@@ -499,6 +499,18 @@ func NormalizeEvent(msg string) string {
 
 	}
 
+	// log_error_verbosity = verbose puts the SQLSTATE right after the marker
+
+	// ("ERROR:  42P01: relation ..."): drop it so the pattern matches the default mode.
+
+	if len(msg) >= 7 && msg[5] == ':' && msg[6] == ' ' && isValidSQLSTATEClass(msg[0]) &&
+
+		isSQLSTATEChar(msg[1]) && isSQLSTATEChar(msg[2]) && isSQLSTATEChar(msg[3]) && isSQLSTATEChar(msg[4]) {
+
+		msg = msg[7:]
+
+	}
+
 	if len(msg) == 0 {
 
 		return ""
