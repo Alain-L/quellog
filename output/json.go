@@ -2342,9 +2342,10 @@ func buildJSONData(m analysis.AggregatedMetrics, sections []string, full bool) m
 			ConnectionCount:       m.Connections.ConnectionReceivedCount,
 			AvgConnectionsPerHour: fmt.Sprintf("%.2f", float64(m.Connections.ConnectionReceivedCount)/durationHours),
 			DisconnectionCount:    m.Connections.DisconnectionCount,
+			// Over the sessions that carried a session time, as session_stats.
 			AvgSessionTime: func() string {
-				if m.Connections.DisconnectionCount > 0 {
-					return (m.Connections.TotalSessionTime / time.Duration(m.Connections.DisconnectionCount)).String()
+				if n := m.Connections.SessionStats.Count; n > 0 {
+					return (m.Connections.TotalSessionTime / time.Duration(n)).String()
 				}
 				return ""
 			}(),

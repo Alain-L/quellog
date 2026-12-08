@@ -550,7 +550,7 @@ func PrintMetrics(m analysis.AggregatedMetrics, sections []string, full bool) {
 		}
 		if m.Connections.SessionStats.Count > 0 {
 			// Average
-			avgSessionTime := time.Duration(float64(m.Connections.TotalSessionTime) / float64(m.Connections.DisconnectionCount))
+			avgSessionTime := time.Duration(float64(m.Connections.TotalSessionTime) / float64(m.Connections.SessionStats.Count))
 			fmt.Printf("  %-25s : %s\n", "Avg session time", formatSessionDuration(avgSessionTime))
 			// Median (P²-estimated; <5% error after 50 samples)
 			fmt.Printf("  %-25s : %s\n", "Median session time", formatSessionDuration(m.Connections.SessionStats.Median))

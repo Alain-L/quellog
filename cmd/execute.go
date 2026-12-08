@@ -1238,25 +1238,103 @@ func PrintProcessingSummary(numEntries int, duration time.Duration, fileSize int
 // Close (catching deferred errors on networked filesystems). Without this,
 // a report written to a full disk would silently truncate and quellog
 // would still exit 0.
+//
+// A regular file is written to a temporary file of the same directory that
+// the closer renames over path (over a symbolic link's target): a reader (a
+// web server serving the report, the next --follow cycle) never sees it
+// empty or half written, and a run stopped while writing leaves the
+// previous report whole. A device or a pipe (/dev/stdout, a FIFO), and a
+// report in a directory where no file can be created, are written in place
+// as before. The closer acts once; callers that defer it and also call it
+// get nil the second time.
 func createOutputWriter(path string) (io.Writer, func() error, error) {
 	if path == "" {
 		return os.Stdout, func() error { return nil }, nil
 	}
-	f, err := os.Create(path)
+	// A symbolic link keeps pointing at the report: write next to its target.
+	target := path
+	if real, err := filepath.EvalSymlinks(path); err == nil {
+		target = real
+	}
+	fi, statErr := os.Stat(target)
+	inPlace := func() (io.Writer, func() error, error) {
+		f, err := os.Create(path)
+		if err != nil {
+			return nil, nil, fmt.Errorf("failed to create output file %q: %w", path, err)
+		}
+		return bufferedCloser(f, path, nil)
+	}
+	if statErr == nil && !fi.Mode().IsRegular() {
+		return inPlace()
+	}
+	f, err := createTempBeside(target)
 	if err != nil {
+		if statErr == nil {
+			// A report the directory does not let us replace, but that we
+			// may still overwrite: write it in place, as before.
+			return inPlace()
+		}
 		return nil, nil, fmt.Errorf("failed to create output file %q: %w", path, err)
 	}
+	if statErr == nil {
+		// Keep the replaced report's permissions, as os.Create would.
+		f.Chmod(fi.Mode().Perm())
+	}
+	return bufferedCloser(f, path, func() error { return os.Rename(f.Name(), target) })
+}
+
+// bufferedCloser wraps f in a bufio.Writer and returns the closer of
+// createOutputWriter: flush, sync and close f, then publish it (rename a
+// temporary file over path) when publish is set. On failure a temporary
+// file is removed.
+func bufferedCloser(f *os.File, path string, publish func() error) (io.Writer, func() error, error) {
 	bw := bufio.NewWriter(f)
+	done := false
 	return bw, func() error {
-		if ferr := bw.Flush(); ferr != nil {
-			f.Close()
-			return fmt.Errorf("failed to write output file %q: %w", path, ferr)
+		if done {
+			return nil
 		}
-		if cerr := f.Close(); cerr != nil {
-			return fmt.Errorf("failed to close output file %q: %w", path, cerr)
+		done = true
+		fail := func(what string, err error) error {
+			if publish != nil {
+				os.Remove(f.Name())
+			}
+			return fmt.Errorf("failed to %s output file %q: %w", what, path, err)
+		}
+		if err := bw.Flush(); err != nil {
+			f.Close()
+			return fail("write", err)
+		}
+		if publish != nil {
+			if err := f.Sync(); err != nil {
+				f.Close()
+				return fail("write", err)
+			}
+		}
+		if err := f.Close(); err != nil {
+			return fail("close", err)
+		}
+		if publish != nil {
+			if err := publish(); err != nil {
+				return fail("write", err)
+			}
 		}
 		return nil
 	}, nil
+}
+
+// createTempBeside creates a new file next to path under a name no other
+// file has, with the mode os.Create would give it (0666 less the umask):
+// a web server running under another account keeps reading the report.
+func createTempBeside(path string) (*os.File, error) {
+	dir, base := filepath.Split(path)
+	for i := 0; ; i++ {
+		name := filepath.Join(dir, "."+base+".tmp-"+strconv.Itoa(os.Getpid())+"-"+strconv.Itoa(i))
+		f, err := os.OpenFile(name, os.O_RDWR|os.O_CREATE|os.O_EXCL, 0o666)
+		if err == nil || !errors.Is(err, os.ErrExist) || i == 99 {
+			return f, err
+		}
+	}
 }
 
 // shardWorkers picks the analysis PID-shard count for an input set. It
