@@ -104,7 +104,10 @@ func (s *splitFollow) observe(in <-chan []parser.LogEntry, out chan<- []parser.L
 
 // periods puts this cycle's periods, from the running one on, after the kept
 // ones, leaving out those that end before the window, and keeps all but the
-// newest, the running one, for the next cycle.
+// newest, the running one, for the next cycle. A period before the running
+// one is a kept day read again in part: the file read again from the running
+// period's start holds entries of that day written in another zone (UTC lines
+// before a new log_timezone), and the kept one already holds them all.
 func (s *splitFollow) periods(buckets []analysis.SplitBucket, fresh []output.SplitPeriod) []output.SplitPeriod {
 	var kept []keptPeriod
 	for _, k := range s.closed {
@@ -114,7 +117,7 @@ func (s *splitFollow) periods(buckets []analysis.SplitBucket, fresh []output.Spl
 	}
 	closed := len(kept)
 	for i, b := range buckets {
-		if !b.End.After(s.begin) {
+		if !b.End.After(s.begin) || (!s.open.IsZero() && wallDay(b.Start).Before(wallDay(s.open))) {
 			continue
 		}
 		kept = append(kept, keptPeriod{start: b.Start, end: b.End, period: fresh[i]})
@@ -130,4 +133,10 @@ func (s *splitFollow) periods(buckets []analysis.SplitBucket, fresh []output.Spl
 		out[i] = k.period
 	}
 	return out
+}
+
+// wallDay is t on its own wall clock, read as UTC, so that periods written in
+// two zones compare by the day they show.
+func wallDay(t time.Time) time.Time {
+	return parser.WallClock(t).UTC()
 }
