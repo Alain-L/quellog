@@ -124,7 +124,7 @@ func reportFormat(inputArgs []string) string {
 // An archive the PostgreSQL track reads too (pgFiles) reports here only
 // its pooler members' read errors: that track prints the rest, once.
 func computePgBouncerMetrics(ctx context.Context, files, pgFiles []string, beginT, endT time.Time, parsedAny *atomic.Bool) []analysis.PgBouncerMetrics {
-	bounds := parser.LogFilters{BeginT: parser.WallClock(beginT), EndT: parser.WallClock(endT)}
+	bounds := timeBounds(beginT, endT)
 	var parts []*analysis.PgBouncerAnalyzer
 	for _, f := range files {
 		read := func() {

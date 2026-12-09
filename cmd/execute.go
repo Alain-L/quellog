@@ -531,19 +531,27 @@ func fanInWindow(files []string, numWorkers int) int {
 
 // buildLogFilters creates a LogFilters struct from command-line flags.
 //
-// Time bounds are projected onto the wall-clock timeline so a naive
-// --begin/--end ("2026-02-04 09:00:00", no zone) and the now-relative
-// --last/--window bounds (machine-local) compare consistently against log
-// entries in any timezone. See parser.WallClock and PassesFilters.
+// See timeBounds for the time bounds.
 func buildLogFilters(beginT, endT time.Time) parser.LogFilters {
-	return parser.LogFilters{
-		BeginT:      parser.WallClock(beginT),
-		EndT:        parser.WallClock(endT),
-		DbFilter:    dbFilter,
-		UserFilter:  userFilter,
-		ExcludeUser: excludeUser,
-		AppFilter:   appFilter,
+	f := timeBounds(beginT, endT)
+	f.DbFilter = dbFilter
+	f.UserFilter = userFilter
+	f.ExcludeUser = excludeUser
+	f.AppFilter = appFilter
+	return f
+}
+
+// timeBounds holds the time window of the zoned logs (PostgreSQL,
+// pgBouncer). A naive --begin/--end ("2026-02-04 09:00:00", no zone) is
+// projected onto the wall-clock timeline, so it compares against log
+// entries in any timezone (see parser.WallClock and PassesFilters).
+// --last counts back from now, an instant: it is compared as one, so a log
+// written in another zone than the machine's keeps its whole window.
+func timeBounds(beginT, endT time.Time) parser.LogFilters {
+	if lastFlag != "" {
+		return parser.LogFilters{BeginT: beginT, EndT: endT, Instants: true}
 	}
+	return parser.LogFilters{BeginT: parser.WallClock(beginT), EndT: parser.WallClock(endT)}
 }
 
 // exportFormatCount counts how many distinct export formats are requested.
