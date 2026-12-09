@@ -36,7 +36,7 @@ SUMMARY
 - **Connections** -- session durations, concurrent sessions, pre-log/in-log breakdown
 - **Filtering** -- by time range, database, user, application
 - **Export** -- JSON, YAML, Markdown, standalone HTML with click-to-detail modals
-- **Follow mode** -- real-time monitoring with periodic refresh
+- **Follow mode** -- real-time monitoring: one command keeps an HTML dashboard of the last days up to date, day by day, reloading itself
 
 ## Installation
 
@@ -75,6 +75,7 @@ quellog /var/log/postgresql/*.log -E fa-6K1G             # Drill into one event 
 quellog /var/log/postgresql/*.log --last 1d              # Last 24 hours
 quellog /var/log/postgresql/*.log -d mydb -u myuser      # Filter by db/user
 quellog /var/log/postgresql/*.log --follow               # Live monitoring
+quellog /var/log/postgresql/*.log --follow --last 10d --split 1d --html -o dashboard.html  # Live day-by-day dashboard
 quellog /var/log/postgresql/*.log --json                  # JSON export
 ```
 
