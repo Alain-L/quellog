@@ -29,6 +29,15 @@ function formatPeriodLabel(lbl) {
     return timePart ? human + ' · ' + timePart : human;
 }
 
+// periodWindow reads a period's bounds ("2026-12-09 00:00:00", the log's
+// wall clock) in the charts' seconds, so they span the whole period.
+function periodWindow(meta) {
+    if (!meta || !meta.period_start || !meta.period_end) return null;
+    const t0 = new Date(meta.period_start.replace(' ', 'T')).getTime() / 1000;
+    const t1 = new Date(meta.period_end.replace(' ', 'T')).getTime() / 1000;
+    return isNaN(t0) || isNaN(t1) ? null : [t0, t1];
+}
+
 async function showPeriod(idx) {
     const periods = window.REPORT_PERIODS || [];
     if (idx < 0 || idx >= periods.length) return;
@@ -40,6 +49,7 @@ async function showPeriod(idx) {
         catch (err) { console.error('Failed to load period', idx, err); alert('Failed to load period: ' + err.message); return; }
     }
     window.setAnalysisData(data);
+    window.QL_PERIOD = periodWindow(data.meta);
     data._parseTimeMs = (data.meta && data.meta.parse_time_ms) || 0;
     window.renderResults(data, (data.meta && data.meta.filename) || p.label, (data.meta && data.meta.filesize) || 0, true);
     injectPeriodNav();
@@ -123,11 +133,12 @@ function onKey(e) {
     else if (e.key === 'ArrowRight') showPeriod(_curPeriod + 1);
 }
 
-// startPeriodNav switches the Summary tile into period mode and shows the first
-// period. Call after window.REPORT_PERIODS and window.decompressData are set.
-// It resets all per-session state (notably the decoded-period cache, which is
-// index-keyed and would otherwise return a previous split's datasets).
-export function startPeriodNav() {
+// startPeriodNav switches the Summary tile into period mode and shows the
+// period at index start (the first by default). Call after
+// window.REPORT_PERIODS and window.decompressData are set. It resets all
+// per-session state (notably the decoded-period cache, which is index-keyed
+// and would otherwise return a previous split's datasets).
+export function startPeriodNav(start = 0) {
     const periods = window.REPORT_PERIODS || [];
     if (!periods.length) return;
     _periodCache = {};
@@ -137,7 +148,27 @@ export function startPeriodNav() {
     document.documentElement.classList.add('ql-split');
     document.removeEventListener('keydown', onKey);
     document.addEventListener('keydown', onKey);
-    showPeriod(0);
+    return showPeriod(Math.min(Math.max(start, 0), periods.length - 1));
+}
+
+// A report rewritten by --follow reloads: rememberPeriod notes the period on
+// screen before, followPeriodIndex finds it again after (the latest when it
+// was the latest, so a new day shows up by itself).
+const PERIOD_KEY = 'quellog-period:';
+
+export function rememberPeriod(win = window) {
+    const periods = win.REPORT_PERIODS || [];
+    const latest = _curPeriod === periods.length - 1;
+    win.sessionStorage.setItem(PERIOD_KEY + win.location.pathname, latest ? '' : periods[_curPeriod].label);
+}
+
+export function followPeriodIndex(win = window) {
+    const periods = win.REPORT_PERIODS || [];
+    const key = PERIOD_KEY + win.location.pathname;
+    const saved = win.sessionStorage.getItem(key);
+    win.sessionStorage.removeItem(key);
+    const i = saved ? periods.findIndex(p => p.label === saved) : -1;
+    return i >= 0 ? i : periods.length - 1;
 }
 
 // stopPeriodNav tears split mode down: drop the cache, the keyboard handler, the
@@ -147,9 +178,12 @@ export function stopPeriodNav() {
     _curPeriod = 0;
     document.removeEventListener('keydown', onKey);
     window.QL_SPLIT = false;
+    window.QL_PERIOD = null;
     document.documentElement.classList.remove('ql-split');
 }
 
 window.startPeriodNav = startPeriodNav;
 window.stopPeriodNav = stopPeriodNav;
 window.showPeriod = showPeriod;
+window.rememberPeriod = rememberPeriod;
+window.followPeriodIndex = followPeriodIndex;

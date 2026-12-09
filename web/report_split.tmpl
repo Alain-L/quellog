@@ -74,7 +74,15 @@ async function decompressData(base64Data) {
 // The period navigator lives in the shared bundle (js/period-nav.js). Expose
 // decompressData and start it once the embedded data is in place.
 window.decompressData = decompressData;
-document.addEventListener('DOMContentLoaded', () => { window.startPeriodNav(); });
+document.addEventListener('DOMContentLoaded', () => {
+    const refresh = {{.Refresh}};
+    if (!refresh) { window.startPeriodNav(); return; }
+    // --follow: open on the period read before the reload, the latest by
+    // default, then reload at the cycle interval, back where it was scrolled.
+    history.scrollRestoration = 'manual';
+    window.startPeriodNav(window.followPeriodIndex()).then(() => requestAnimationFrame(() =>
+        requestAnimationFrame(() => window.startAutoRefresh(refresh, window, window.rememberPeriod))));
+});
 </script>
 </body>
 </html>

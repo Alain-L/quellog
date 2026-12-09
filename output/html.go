@@ -44,6 +44,9 @@ type HTMLReportInfo struct {
 	// RefreshSeconds, set by --follow, makes the page reload at the cycle
 	// interval; 0 leaves the report as a plain snapshot.
 	RefreshSeconds int
+	// Period is the time window of one period of a split report, on the
+	// log's wall clock: its charts span all of it, the running period too.
+	Period *analysis.SplitBucket
 }
 
 // minifyCSS performs basic CSS minification.
@@ -138,6 +141,7 @@ type splitTemplateValues struct {
 	AppJS    template.JS
 	Periods  []splitPeriod
 	Version  string
+	Refresh  int // --follow reload interval, 0 for a snapshot
 }
 
 var splitTmpl *template.Template
@@ -153,20 +157,7 @@ func getSplitTemplate() *template.Template {
 // compressReportJSON builds the embedded-report JSON for one set of metrics and
 // returns it zstd-compressed and base64-encoded (the form the template embeds).
 func compressReportJSON(metrics analysis.AggregatedMetrics, info HTMLReportInfo, sections []string) (string, error) {
-	data := buildJSONData(metrics, []string{"all"}, true)
-	format := info.Format
-	if format == "" {
-		format = "stderr"
-	}
-	data["meta"] = map[string]interface{}{
-		"format":        format,
-		"entries":       metrics.Global.Count,
-		"filename":      info.Filename,
-		"filesize":      info.FileSize,
-		"parse_time_ms": info.ProcessTime,
-		"sections":      sections,
-	}
-	jsonBytes, err := json.Marshal(data)
+	jsonBytes, err := json.Marshal(buildReportData(metrics, info, sections))
 	if err != nil {
 		return "", fmt.Errorf("failed to marshal metrics to JSON: %w", err)
 	}
@@ -192,7 +183,9 @@ func ExportHTMLSplit(w io.Writer, buckets []analysis.SplitBucket, info HTMLRepor
 		// Each period keeps the source identity and the total input size (it is
 		// the same source for every period); the eyebrow folds that size in via
 		// the SIZE stat card, and the period label is shown by the navigator.
-		compressed, err := compressReportJSON(b.Metrics, info, sections)
+		pinfo := info
+		pinfo.Period = &b
+		compressed, err := compressReportJSON(b.Metrics, pinfo, sections)
 		if err != nil {
 			return err
 		}
@@ -214,6 +207,7 @@ func ExportHTMLSplit(w io.Writer, buckets []analysis.SplitBucket, info HTMLRepor
 		AppJS:    td.AppJS,
 		Periods:  periods,
 		Version:  info.Version,
+		Refresh:  info.RefreshSeconds,
 	}
 	if err := getSplitTemplate().Execute(w, values); err != nil {
 		return fmt.Errorf("failed to execute split template: %w", err)
@@ -235,7 +229,9 @@ func SplitPeriodsJSON(buckets []analysis.SplitBucket, info HTMLReportInfo, secti
 	}
 	out := make([]periodJSON, 0, len(buckets))
 	for _, b := range buckets {
-		blob, err := compressReportJSON(b.Metrics, info, sections)
+		pinfo := info
+		pinfo.Period = &b
+		blob, err := compressReportJSON(b.Metrics, pinfo, sections)
 		if err != nil {
 			return "", err
 		}
@@ -272,6 +268,10 @@ func buildReportData(metrics analysis.AggregatedMetrics, info HTMLReportInfo, se
 	}
 	if info.RefreshSeconds > 0 {
 		data["meta"].(map[string]interface{})["refresh_seconds"] = info.RefreshSeconds
+	}
+	if p := info.Period; p != nil {
+		data["meta"].(map[string]interface{})["period_start"] = p.Start.Format("2006-01-02 15:04:05")
+		data["meta"].(map[string]interface{})["period_end"] = p.End.Format("2006-01-02 15:04:05")
 	}
 	return data
 }

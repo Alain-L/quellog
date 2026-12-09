@@ -1,8 +1,10 @@
 package output
 
 import (
+	"bytes"
 	"encoding/base64"
 	"encoding/json"
+	"regexp"
 	"testing"
 	"time"
 
@@ -13,7 +15,8 @@ import (
 // TestSplitPeriodsJSON freezes the contract the JS period navigator depends on:
 // SplitPeriodsJSON must return [{label, entries, errors, data}] per bucket, and
 // each data blob must base64+zstd-decode to a report whose summary.total_logs
-// equals that period's entry count and whose meta carries the source identity.
+// equals that period's entry count and whose meta carries the source identity
+// and the period's bounds, which its charts span.
 func TestSplitPeriodsJSON(t *testing.T) {
 	start := time.Date(2026, 2, 4, 8, 0, 0, 0, time.UTC)
 	buckets := []analysis.SplitBucket{
@@ -87,6 +90,27 @@ func TestSplitPeriodsJSON(t *testing.T) {
 		meta, _ := doc["meta"].(map[string]interface{})
 		if meta == nil || meta["filename"] != "test.log" {
 			t.Errorf("period %d meta.filename = %v, want test.log", i, meta["filename"])
+		}
+		b := buckets[i]
+		if meta["period_start"] != b.Start.Format("2006-01-02 15:04:05") || meta["period_end"] != b.End.Format("2006-01-02 15:04:05") {
+			t.Errorf("period %d meta period = %v -> %v, want %s -> %s", i, meta["period_start"], meta["period_end"], b.Start, b.End)
+		}
+	}
+}
+
+// TestSplitHTMLRefreshOnlyInFollow pins that a split report reloads only when
+// --follow wrote it, opening then on the latest period.
+func TestSplitHTMLRefreshOnlyInFollow(t *testing.T) {
+	start := time.Date(2026, 12, 9, 0, 0, 0, 0, time.UTC)
+	buckets := []analysis.SplitBucket{{Label: "2026-12-09", Start: start, End: start.Add(24 * time.Hour),
+		Metrics: analysis.AggregatedMetrics{Global: analysis.GlobalMetrics{Count: 1, MinTimestamp: start, MaxTimestamp: start}}}}
+	for refresh, want := range map[int]*regexp.Regexp{0: regexp.MustCompile(`const refresh = \s*0\s*;`), 30: regexp.MustCompile(`const refresh = \s*30\s*;`)} {
+		var buf bytes.Buffer
+		if err := ExportHTMLSplit(&buf, buckets, HTMLReportInfo{RefreshSeconds: refresh}, []string{"all"}); err != nil {
+			t.Fatalf("ExportHTMLSplit: %v", err)
+		}
+		if !want.MatchString(buf.String()) {
+			t.Errorf("RefreshSeconds %d: report lacks %s", refresh, want)
 		}
 	}
 }

@@ -46,6 +46,21 @@ file on each refresh cycle, and the page reloads at the same interval
 until it is shown again. Time-range zoom and filters start over at each
 reload. A report written without `--follow` stays a plain snapshot.
 
+### Day by day
+
+Add `--split 1d` for one period per day, with the period navigator in the
+Summary tile as a calendar:
+
+```bash
+quellog --follow --interval 1m --last 10d --split 1d --html \
+  -o /var/www/html/quellog.html /var/log/postgresql/*.log
+```
+
+The page opens on today, its charts from `00:00` to `24:00`, filled up to
+now. Pick another day: the reloads keep it on screen, and when today is on
+screen at midnight the page moves to the new day by itself. Every cycle
+reads the whole window again, so keep `--last` to what you browse.
+
 ## JSON output for external tools
 
 Feed structured data to monitoring pipelines or alerting systems:

@@ -609,9 +609,6 @@ func validateFlagCombinations() error {
 		if !htmlFlag {
 			return fmt.Errorf("--split requires --html")
 		}
-		if followFlag {
-			return fmt.Errorf("--split is not supported with --follow (it would regenerate a multi-period report every cycle)")
-		}
 		if formatCount > 1 {
 			return fmt.Errorf("--split is only supported with --html (not alongside other export formats)")
 		}
@@ -1008,6 +1005,8 @@ func runSplitHTML(ctx context.Context, filteredLogs <-chan []parser.LogEntry, st
 		ProcessTime: float64(processingDuration.Milliseconds()),
 		Format:      detectedFormat,
 		Version:     version,
+
+		RefreshSeconds: followRefreshSeconds(),
 	}
 	if err := output.ExportHTMLSplit(w, buckets, reportInfo, buildSectionList()); err != nil {
 		return fmt.Errorf("failed to write split HTML report: %w", err)

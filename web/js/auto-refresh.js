@@ -12,9 +12,10 @@ export function fmtInterval(seconds) {
 }
 
 // startAutoRefresh restores the scroll position saved by the previous load,
-// then reloads every `seconds`. Does nothing when seconds is not set (a
-// report written outside --follow). Returns whether it started.
-export function startAutoRefresh(seconds, win = window) {
+// then reloads every `seconds`, calling beforeReload first if given (a split
+// report notes its period). Does nothing when seconds is not set (a report
+// written outside --follow). Returns whether it started.
+export function startAutoRefresh(seconds, win = window, beforeReload = null) {
     if (!(seconds > 0)) return false;
     const key = SCROLL_KEY + win.location.pathname;
     const saved = win.sessionStorage.getItem(key);
@@ -23,6 +24,7 @@ export function startAutoRefresh(seconds, win = window) {
         win.scrollTo(0, Number(saved) || 0);
     }
     const reload = () => {
+        if (beforeReload) beforeReload(win);
         win.sessionStorage.setItem(key, String(Math.round(win.scrollY)));
         win.location.reload();
     };

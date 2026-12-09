@@ -92,7 +92,9 @@ quellog busy-hour.log             --html --split 5m   # 5-minute periods
 
 The interval takes the same units as `--last` (`s`, `m`, `h`, `d`, `w`, `y`). Composite standard-unit forms like `1h30m` are accepted; only the custom `d`/`w`/`y` suffixes can't be combined (use `36h`, not `1d12h`). Periods align to the log's **wall clock** — `1d` to local midnight, `3h` to 00:00/03:00/06:00…, `5m` to :00/:05/:10 — independent of the machine timezone.
 
-- **Requires `--html`**, and cannot be combined with the other export formats or with `--follow`. Only the full report is supported (not `--sql-detail`, `--event-detail`, `--sql-performance`, `--sql-overview`).
+- Each period's charts span the whole period, `00:00` to `24:00` for a day, the day still running too.
+- With `--follow`, the report opens on the latest period and keeps the one on screen across its reloads (see [continuous monitoring](howtos/continuous-monitoring.md)).
+- **Requires `--html`**, and cannot be combined with the other export formats. Only the full report is supported (not `--sql-detail`, `--event-detail`, `--sql-performance`, `--sql-overview`).
 - Filters (`--begin`/`--end`, `--dbname`, …) apply **before** splitting, so periods cover only what passes the filters.
 - At most 400 periods are produced; a too-fine interval over a long range is rejected — use a coarser one.
 
