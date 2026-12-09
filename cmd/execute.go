@@ -58,28 +58,39 @@ func executeParsing(cmd *cobra.Command, args []string) error {
 		slog.Info("no time filter specified for follow mode, defaulting to --last 24h")
 	}
 
-	// Follow mode implementation
-	slog.Info("entering follow mode", "interval", intervalFlag)
+	// Follow mode implementation. The cycles log through a handler that
+	// does not repeat a notice; the loop's own lines go through the plain
+	// logger, so each cycle still says it is done.
+	plain := slog.Default()
+	slog.SetDefault(slog.New(newOnceHandler(plain.Handler())))
+	defer slog.SetDefault(plain)
+	plain.Info("entering follow mode", "interval", intervalFlag)
 
 	ticker := time.NewTicker(intervalFlag)
 	defer ticker.Stop()
 
-	// Run first cycle immediately. In follow mode, errors are non-fatal —
-	// log them and wait for the next tick so transient failures (file
-	// rotated, no entries in the window, disk briefly full) do not kill
-	// the long-running process.
-	if err := runAnalysisCycle(ctx, args); err != nil {
-		slog.Error("analysis cycle failed", "err", err)
+	// In follow mode, errors are non-fatal — log them and wait for the next
+	// tick so transient failures (file rotated, no entries in the window,
+	// disk briefly full) do not kill the long-running process. A cycle that
+	// succeeds says so in one line: the detection notices are not repeated.
+	runCycle := func() {
+		start := time.Now()
+		if err := runAnalysisCycle(ctx, args); err != nil {
+			plain.Error("analysis cycle failed", "err", err)
+			return
+		}
+		plain.Info("cycle done", "duration", time.Since(start).Round(time.Millisecond))
 	}
+
+	// Run first cycle immediately.
+	runCycle()
 
 	for {
 		select {
 		case <-ticker.C:
-			if err := runAnalysisCycle(ctx, args); err != nil {
-				slog.Error("analysis cycle failed", "err", err)
-			}
+			runCycle()
 		case <-ctx.Done():
-			slog.Info("stopping follow mode")
+			plain.Info("stopping follow mode")
 			return nil
 		}
 	}
