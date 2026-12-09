@@ -23,8 +23,9 @@ func slowParsePG(ts string) (time.Time, bool) {
 // TestFastParsePGTimestamp_ParityWithTimeParse feeds the fast path and
 // the layout-based slow path the same canonical PG timestamps and
 // requires identical instants and rendered zones. Covers: no fraction,
-// millisecond fraction, UTC/GMT, an unknown abbreviation (folded to
-// UTC by normalizeZone on both paths), and both generic instantiations
+// millisecond fraction, UTC/GMT, an abbreviation of the zone table, an
+// unknown one (folded to UTC by normalizeZone on both paths), and both
+// generic instantiations
 // (string and []byte).
 func TestFastParsePGTimestamp_ParityWithTimeParse(t *testing.T) {
 	cases := []string{
@@ -32,7 +33,8 @@ func TestFastParsePGTimestamp_ParityWithTimeParse(t *testing.T) {
 		"2026-02-13 12:11:59 UTC",
 		"2025-12-31 23:59:60 GMT", // leap second — rejected by both paths
 		"2026-07-14 08:00:01.7 UTC",
-		"2026-01-02 03:04:05.999 KST", // unknown abbrev → FixedZone(0) → UTC
+		"2026-01-02 03:04:05.999 KST", // abbrev of the table → its own offset
+		"2026-01-02 03:04:05.999 XYZ", // unknown abbrev → FixedZone(0) → UTC
 		"2024-02-29 00:00:00.000 UTC", // leap day
 	}
 	for _, ts := range cases {
@@ -104,5 +106,39 @@ func TestFastParsePGTimestamp_LocalZoneDST(t *testing.T) {
 	}
 	if wantOK && !got.Equal(want) {
 		t.Errorf("instant %v, want %v", got, want)
+	}
+}
+
+// TestZoneUnknownToTheMachine pins how a log written in another zone reads
+// on a machine in UTC, the usual container: a tzdata abbreviation or a
+// numeric zone keeps its offset, on the fast and the slow path; an
+// ambiguous or unknown one is read as UTC.
+func TestZoneUnknownToTheMachine(t *testing.T) {
+	defer func(l *time.Location) { time.Local = l }(time.Local)
+	time.Local = time.UTC
+	zoneCache.Range(func(k, _ any) bool { zoneCache.Delete(k); return true })
+	lastZone.Store(nil)
+
+	for ts, want := range map[string]string{
+		"2026-12-09 10:00:00.000 CET":  "2026-12-09T09:00:00Z",
+		"2026-07-09 10:00:00.000 CEST": "2026-07-09T08:00:00Z",
+		"2026-12-09 10:00:00.000 PST":  "2026-12-09T18:00:00Z",
+		"2026-12-09 10:00:00.000 NST":  "2026-12-09T13:30:00Z",
+		"2026-12-09 10:00:00.000 +08":  "2026-12-09T02:00:00Z",
+		"2026-12-09 10:00:00.000 -03":  "2026-12-09T13:00:00Z",
+		"2026-12-09 10:00:00.000 CST":  "2026-12-09T10:00:00Z",
+		"2026-12-09 10:00:00.000 XYZ":  "2026-12-09T10:00:00Z",
+	} {
+		slow, ok := slowParsePG(ts)
+		if !ok {
+			t.Fatalf("%q: not parsed", ts)
+		}
+		if got := slow.UTC().Format(time.RFC3339); got != want {
+			t.Errorf("%q: slow path %s, want %s", ts, got, want)
+		}
+		tzStart := strings.LastIndexByte(ts, ' ') + 1
+		if fast, ok := fastParsePGTimestamp(ts, tzStart, len(ts)); ok && !fast.Equal(slow) {
+			t.Errorf("%q: fast path %s, slow path %s", ts, fast.UTC().Format(time.RFC3339), want)
+		}
 	}
 }

@@ -19,6 +19,9 @@ type LogFilters struct {
 	UserFilter  []string  // whitelist of users (extracted from "user=<name>")
 	ExcludeUser []string  // blacklist of users; takes precedence over UserFilter
 	AppFilter   []string  // whitelist of application names (extracted from "app=<name>")
+	// Instants marks BeginT/EndT as instants (--last counts back from now)
+	// instead of wall-clock bounds (--begin/--end).
+	Instants bool
 }
 
 // FilterStream reads log entries from the input channel, applies filters,
@@ -152,13 +155,18 @@ func filterVerdict(entry LogEntry, filters LogFilters) (pass, unknown bool) {
 	// the instant the log clock reads 09:00, independent of the log's or the
 	// machine's timezone. BeginT/EndT are stored pre-projected onto that civil
 	// timeline (see buildLogFilters), so project the entry the same way before
-	// comparing. Skipped entirely when no time bound is set (the common path).
+	// comparing. --last bounds are instants, compared as such: the log and
+	// the machine may not share a zone. Skipped entirely when no time bound
+	// is set (the common path).
 	if !filters.BeginT.IsZero() || !filters.EndT.IsZero() {
-		wall := WallClock(entry.Timestamp)
-		if !filters.BeginT.IsZero() && wall.Before(filters.BeginT) {
+		ts := entry.Timestamp
+		if !filters.Instants {
+			ts = WallClock(ts)
+		}
+		if !filters.BeginT.IsZero() && ts.Before(filters.BeginT) {
 			return false, false
 		}
-		if !filters.EndT.IsZero() && wall.After(filters.EndT) {
+		if !filters.EndT.IsZero() && ts.After(filters.EndT) {
 			return false, false
 		}
 	}
