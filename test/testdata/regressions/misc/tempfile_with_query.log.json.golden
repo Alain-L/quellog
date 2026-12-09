@@ -141,7 +141,8 @@
     "panic_count": 0,
     "warning_count": 0,
     "log_count": 6,
-    "utc_offset_minutes": 0
+    "utc_offset_minutes": 0,
+    "timezone": "UTC"
   },
   "temp_files": {
     "total_messages": 4,

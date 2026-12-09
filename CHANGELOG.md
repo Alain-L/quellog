@@ -5,6 +5,7 @@ All notable changes to this project will be documented in this file.
 ## [Unreleased]
 
 ### Added
+- **The report names the log's time zone**: the HTML time slider reads `01:20 – 01:42 UTC`, `10:00 – 11:00 CET` or `+0545`, `CET/CEST` across a daylight saving change; the JSON summary gives it as `timezone`, next to `utc_offset_minutes`.
 - **An HTML report written by `--follow` reloads itself**: the page reloads at the `--interval` of the cycles and comes back where it was scrolled; a background tab waits until it is shown. The footer says `auto-refresh every 5m`. A report written without `--follow` does not change.
 - **The browser demo reads pgBouncer logs**: dropped alone or together with PostgreSQL, pgBackRest or Patroni logs, a pgBouncer log gives the pooler report the command line gives; it used to be refused. Split periods stay PostgreSQL's alone, as on the command line.
 - **One example in the browser demo, the whole of `samples/`**: "See example report" now opens the lab cluster of `samples/` (three PostgreSQL members, pgBouncer, pgBackRest and Patroni, 25 files), every section of the report filled from one run. It replaces the three separate examples; `?demo=pgbouncer`, `?demo=pgbackrest` and `?demo=patroni` open it on their section.
