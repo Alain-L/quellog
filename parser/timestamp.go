@@ -2,6 +2,7 @@ package parser
 
 import (
 	"log/slog"
+	"strings"
 	"sync"
 	"sync/atomic"
 	"time"
@@ -43,6 +44,13 @@ func WallClock(t time.Time) time.Time {
 // All parsers should use this helper instead of time.Parse directly.
 func parseTime(layout, value string) (time.Time, error) {
 	t, err := time.Parse(layout, value)
+	if err != nil && strings.HasSuffix(layout, "MST") {
+		// "MST" reads tzdata's whole-hour numeric zones ("+08") but not
+		// the half-hour ones ("+0545", "-0330"), which "-0700" does.
+		if t2, err2 := time.Parse(strings.TrimSuffix(layout, "MST")+"-0700", value); err2 == nil {
+			t, err = t2, nil
+		}
+	}
 	if err != nil {
 		return t, err
 	}
@@ -81,8 +89,8 @@ var ambiguousZones = map[string]bool{"CST": true, "CDT": true, "IST": true}
 var warnedZones sync.Map
 
 // zoneOffset returns the UTC offset, in seconds, of a zone abbreviation the
-// machine does not know: a name of zoneOffsets or a numeric one tzdata
-// writes for many zones ("+08", "-03", "+0530"). ok is false otherwise,
+// machine does not know: a name of zoneOffsets or a whole-hour numeric one
+// tzdata writes for many zones ("+08", "-03"). ok is false otherwise,
 // after a warning (once per name) that the times are read as UTC.
 func zoneOffset(name string) (int, bool) {
 	if h, ok := zoneOffsets[name]; ok {
@@ -91,24 +99,12 @@ func zoneOffset(name string) (int, bool) {
 	if m, ok := halfHourZones[name]; ok {
 		return m * 60, true
 	}
-	if n := len(name); (n == 3 || n == 5) && (name[0] == '+' || name[0] == '-') {
-		off, ok := 0, true
-		for i := 1; i < n; i++ {
-			if name[i] < '0' || name[i] > '9' {
-				ok = false
-			}
+	if len(name) == 3 && (name[0] == '+' || name[0] == '-') && isDigitByte(name[1]) && isDigitByte(name[2]) {
+		off := (int(name[1]-'0')*10 + int(name[2]-'0')) * 3600
+		if name[0] == '-' {
+			off = -off
 		}
-		if ok {
-			h := int(name[1]-'0')*10 + int(name[2]-'0')
-			off = h * 3600
-			if n == 5 {
-				off += (int(name[3]-'0')*10 + int(name[4]-'0')) * 60
-			}
-			if name[0] == '-' {
-				off = -off
-			}
-			return off, true
-		}
+		return off, true
 	}
 	if _, warned := warnedZones.LoadOrStore(name, true); !warned {
 		why := "unknown"

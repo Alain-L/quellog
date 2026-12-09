@@ -120,14 +120,16 @@ func TestZoneUnknownToTheMachine(t *testing.T) {
 	lastZone.Store(nil)
 
 	for ts, want := range map[string]string{
-		"2026-12-09 10:00:00.000 CET":  "2026-12-09T09:00:00Z",
-		"2026-07-09 10:00:00.000 CEST": "2026-07-09T08:00:00Z",
-		"2026-12-09 10:00:00.000 PST":  "2026-12-09T18:00:00Z",
-		"2026-12-09 10:00:00.000 NST":  "2026-12-09T13:30:00Z",
-		"2026-12-09 10:00:00.000 +08":  "2026-12-09T02:00:00Z",
-		"2026-12-09 10:00:00.000 -03":  "2026-12-09T13:00:00Z",
-		"2026-12-09 10:00:00.000 CST":  "2026-12-09T10:00:00Z",
-		"2026-12-09 10:00:00.000 XYZ":  "2026-12-09T10:00:00Z",
+		"2026-12-09 10:00:00.000 CET":   "2026-12-09T09:00:00Z",
+		"2026-07-09 10:00:00.000 CEST":  "2026-07-09T08:00:00Z",
+		"2026-12-09 10:00:00.000 PST":   "2026-12-09T18:00:00Z",
+		"2026-12-09 10:00:00.000 NST":   "2026-12-09T13:30:00Z",
+		"2026-12-09 10:00:00.000 +08":   "2026-12-09T02:00:00Z",
+		"2026-12-09 10:00:00.000 -03":   "2026-12-09T13:00:00Z",
+		"2026-12-09 10:00:00.000 +0545": "2026-12-09T04:15:00Z",
+		"2026-12-09 10:00:00.000 -0330": "2026-12-09T13:30:00Z",
+		"2026-12-09 10:00:00.000 CST":   "2026-12-09T10:00:00Z",
+		"2026-12-09 10:00:00.000 XYZ":   "2026-12-09T10:00:00Z",
 	} {
 		slow, ok := slowParsePG(ts)
 		if !ok {
@@ -139,6 +141,18 @@ func TestZoneUnknownToTheMachine(t *testing.T) {
 		tzStart := strings.LastIndexByte(ts, ' ') + 1
 		if fast, ok := fastParsePGTimestamp(ts, tzStart, len(ts)); ok && !fast.Equal(slow) {
 			t.Errorf("%q: fast path %s, slow path %s", ts, fast.UTC().Format(time.RFC3339), want)
+		}
+	}
+}
+
+// TestCSVDetectionNumericZones pins that a csvlog written in a zone tzdata
+// names by its offset ("+08", "+0545") is recognized as CSV, like one in an
+// abbreviation: it used to be refused as "not valid CSV".
+func TestCSVDetectionNumericZones(t *testing.T) {
+	const row = `,postgres,shop,55,"10.0.0.1:5432",692cb2bb.37,1,"SELECT",2026-12-09 09:00:00 UTC,3/0,0,LOG,00000,"duration: 1.000 ms  statement: select 1",,,,,,,,,"psql","client backend",,0` + "\n"
+	for _, zone := range []string{"UTC", "+08", "+0545", "-0330"} {
+		if sample := "2026-12-09 10:00:00.000 " + zone + row; !isCSVContent(sample + sample) {
+			t.Errorf("csvlog in %s not recognized as CSV", zone)
 		}
 	}
 }
