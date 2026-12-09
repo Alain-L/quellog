@@ -35,7 +35,13 @@ Except in the CLI JSON/YAML of a pgBackRest-only or Patroni-only run (see
 Read by: `app.js`, `js/period-nav.js`, `js/sections/events.js`.
 `entries` (parsed log entries), `filename`, `filesize` (bytes), `format`
 (`stderr`/`csv`/`json`/`syslog`), `parse_time_ms`, `sections` (CLI section list,
-`["all"]` for a default report).
+`["all"]` for a default report). In an HTML report written by `--follow`,
+`refresh_seconds` (the cycle interval, the page reloads at it). In each period
+of a split report, `period_start`/`period_end` (the period's bounds, wall-clock
+strings `YYYY-MM-DD HH:MM:SS`), which the period's charts span. The split
+report's page also sets `window.REPORT_INFO` (`filename`, `filesize`,
+`parse_time_ms` of the run that wrote it), read over each period's own: a
+`--follow` report keeps the periods it has already computed.
 
 ### summary — always present
 Except in the CLI JSON/YAML and browser payloads of a pgBackRest-only run

@@ -125,4 +125,12 @@ quellog --follow /var/log/postgresql/*.log
 quellog --follow --interval 1m --last 1h /var/log/postgresql/*.log
 ```
 
+With `--html -o`, the HTML report reloads itself at each cycle; add
+`--split 1d` for a day-by-day dashboard of the last days:
+
+```bash
+quellog --follow --interval 1m --last 10d --split 1d --html \
+  -o /var/www/html/quellog.html /var/log/postgresql/*.log
+```
+
 See [Continuous Monitoring](howtos/continuous-monitoring.md) for advanced setups.

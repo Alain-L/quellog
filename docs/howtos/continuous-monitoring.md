@@ -92,8 +92,8 @@ After=postgresql.service
 
 [Service]
 Type=simple
-ExecStart=/usr/local/bin/quellog --follow --interval 5m \
-  --html -o /var/www/html/quellog.html /var/log/postgresql/*.log
+ExecStart=/usr/local/bin/quellog --follow --interval 1m --last 10d \
+  --split 1d --html -o /var/www/html/quellog.html /var/log/postgresql/*.log
 Restart=on-failure
 User=postgres
 
