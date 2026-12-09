@@ -41,6 +41,9 @@ type HTMLReportInfo struct {
 	ProcessTime float64 // in milliseconds
 	Format      string  // detected log format (csv, json, stderr)
 	Version     string  // quellog version for display in the report
+	// RefreshSeconds, set by --follow, makes the page reload at the cycle
+	// interval; 0 leaves the report as a plain snapshot.
+	RefreshSeconds int
 }
 
 // minifyCSS performs basic CSS minification.
@@ -266,6 +269,9 @@ func buildReportData(metrics analysis.AggregatedMetrics, info HTMLReportInfo, se
 		"filesize":      info.FileSize,
 		"parse_time_ms": info.ProcessTime,
 		"sections":      sections,
+	}
+	if info.RefreshSeconds > 0 {
+		data["meta"].(map[string]interface{})["refresh_seconds"] = info.RefreshSeconds
 	}
 	return data
 }

@@ -940,6 +940,8 @@ func writeHTMLReport(inputArgs []string, totalFileSize int64, processingDuration
 		ProcessTime: float64(processingDuration.Milliseconds()),
 		Format:      detectedFormat,
 		Version:     version,
+
+		RefreshSeconds: followRefreshSeconds(),
 	}
 
 	if err := write(w, reportInfo); err != nil {
@@ -1111,6 +1113,8 @@ func renderMultipleFormats(rw reportWriters, inputArgs []string, totalFileSize i
 			ProcessTime: float64(processingDuration.Milliseconds()),
 			Format:      detectedFormat,
 			Version:     version,
+
+			RefreshSeconds: followRefreshSeconds(),
 		}
 		if err := write("html", func(w io.Writer) error {
 			return rw.html(w, reportInfo)
@@ -1227,6 +1231,15 @@ func reportEntries(m analysis.AggregatedMetrics, pgb []analysis.PgBouncerMetrics
 		return n
 	}
 	return analysis.PgBackRestLinesRead(pbr)
+}
+
+// followRefreshSeconds is the reload interval of an HTML report written by
+// --follow: the cycle interval, at least a second. 0 outside --follow.
+func followRefreshSeconds() int {
+	if !followFlag {
+		return 0
+	}
+	return max(1, int(intervalFlag.Round(time.Second)/time.Second))
 }
 
 // PrintProcessingSummary displays a summary line showing processing statistics.

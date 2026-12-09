@@ -9,6 +9,7 @@ import {
 import { initTheme, toggleTheme } from './js/theme.js';
 import { unzstd, prepareContent } from './js/compression.js';
 import './js/period-nav.js'; // shared period navigator (split reports + WASM)
+import { startAutoRefresh } from './js/auto-refresh.js';
 import {
     initFilterBar, closeAllDropdowns,
     updateAllDropdownTriggers, updateApplyButton, wireTimeFilter,
@@ -602,6 +603,7 @@ if (versionEl && typeof window.quellogVersion === 'function') {
 
 // Expose functions for inline onclick handlers and report mode
 window.renderResults = renderResults;
+window.startAutoRefresh = startAutoRefresh;
 window.setAnalysisData = setAnalysisData;
 // Default per-period blob decoder used by the period navigator in the
 // WASM tool. The standalone --split report overrides this with its own

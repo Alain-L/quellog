@@ -32,8 +32,7 @@ entries.
 ## HTML dashboard
 
 Combine `--follow` with `--html` and `-o` to produce a regularly-rewritten
-HTML dashboard (reload the browser to see updates — the page does not
-auto-refresh):
+HTML dashboard that reloads itself:
 
 ```bash
 quellog --follow --interval 5m --html \
@@ -42,7 +41,10 @@ quellog --follow --interval 5m --html \
 ```
 
 Open `/tmp/quellog-dashboard.html` in a browser. quellog rewrites the
-file on each refresh cycle — reload the browser to see updates.
+file on each refresh cycle, and the page reloads at the same interval
+(the footer says so), back where it was scrolled. A background tab waits
+until it is shown again. Time-range zoom and filters start over at each
+reload. A report written without `--follow` stays a plain snapshot.
 
 ## JSON output for external tools
 
