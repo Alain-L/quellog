@@ -94,6 +94,12 @@ if (COMPRESSED_DATA) {
         setAnalysisData(data);
         data._parseTimeMs = data.meta.parse_time_ms || 0;
         renderResults(data, data.meta.filename || 'Report', data.meta.filesize || 0, true);
+        // --follow: reload at the cycle interval, back where it was scrolled
+        // once the sections are laid out.
+        if (data.meta.refresh_seconds) {
+            history.scrollRestoration = 'manual';
+            requestAnimationFrame(() => requestAnimationFrame(() => startAutoRefresh(data.meta.refresh_seconds)));
+        }
     }).catch(err => {
         console.error('Failed to load report:', err);
         alert('Failed to load report data: ' + err.message);
