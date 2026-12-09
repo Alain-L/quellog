@@ -75,6 +75,20 @@ export function fmtBytesShort(b) {
 }
 
 /**
+ * Format a tick of an axis in megabytes, without the unit: whole numbers from
+ * 10 MB, one decimal below, two significant digits under 1 MB (a day with
+ * little WAL used to read "0 0 0 0"), "1G" from 1024 MB.
+ * @param {number} mb - Megabytes
+ * @returns {string}
+ */
+export function fmtAxisMB(mb) {
+    if (mb >= 1024) return (mb / 1024).toFixed(0) + 'G';
+    if (mb >= 10 || mb === 0) return mb.toFixed(0);
+    if (mb >= 1) return String(+mb.toFixed(1));
+    return String(+mb.toPrecision(2));
+}
+
+/**
  * Format bytes exactly like the Go backend's FormatBytes
  * (output/formatter.go): 2 decimals for KB/MB/GB/TB, "%d B" below 1 KB.
  * Unlike the other formatters here it keeps a TB tier. Used by the report

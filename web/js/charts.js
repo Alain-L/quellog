@@ -2,7 +2,7 @@
 // Uses uPlot library for interactive time-series charts
 
 import { safeMax, safeMin, fmt } from './utils.js';
-import { fmtBytesFull, fmtBytesPrecise, fmtBytesShort, parseSizeToBytes } from './format.js';
+import { fmtAxisMB, fmtBytesFull, fmtBytesPrecise, fmtBytesShort, parseSizeToBytes } from './format.js';
 import {
     binTimestamps, binDurations, binCombinedData, binTempFilesData,
     binConcurrentSessions, binCheckpointsByType
@@ -453,10 +453,11 @@ export function createWALDistanceChart(containerId, data, options = {}) {
             {
                 stroke: '#888',
                 grid: { stroke: '#8881' },
-                size: 30,
+                // Wide enough for the decimals of a day with little WAL.
+                size: (u, vals) => Math.max(30, 8 * Math.max(0, ...(vals || []).map(v => String(v).length)) + 10),
                 ticks: { show: false },
                 gap: 2,
-                values: (u, vals) => vals.map(v => v >= 1024 ? (v/1024).toFixed(0) + 'G' : v.toFixed(0))
+                values: (u, vals) => vals.map(fmtAxisMB)
             }
         ],
         series: [
@@ -472,6 +473,12 @@ export function createWALDistanceChart(containerId, data, options = {}) {
                 const ctx = u.ctx;
                 const xd = u.data[0];
                 const dist = u.data[1];
+                // Keep the bars in the plot: the first one, centred on its
+                // edge, used to cover the Y axis labels ("100" read "10").
+                ctx.save();
+                ctx.beginPath();
+                ctx.rect(u.bbox.left, u.bbox.top, u.bbox.width, u.bbox.height);
+                ctx.clip();
                 const barW = Math.max(4, (u.bbox.width / xd.length) * 0.6);
                 const radius = Math.min(3, barW / 3);
                 const y0 = u.valToPos(0, 'y', true);
@@ -518,6 +525,7 @@ export function createWALDistanceChart(containerId, data, options = {}) {
                     ctx.closePath();
                     ctx.fill();
                 }
+                ctx.restore();
             }]
         }
     };
