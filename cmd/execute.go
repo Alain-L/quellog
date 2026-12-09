@@ -58,6 +58,13 @@ func executeParsing(cmd *cobra.Command, args []string) error {
 		slog.Info("no time filter specified for follow mode, defaulting to --last 24h")
 	}
 
+	// --follow --split --last keeps the periods the log has moved past from
+	// one cycle to the next (see splitFollow).
+	if splitFlag != "" && lastFlag != "" {
+		splitState = newSplitFollow()
+		defer func() { splitState = nil }()
+	}
+
 	// Follow mode implementation. The cycles log through a handler that
 	// does not repeat a notice; the loop's own lines go through the plain
 	// logger, so each cycle still says it is done.
@@ -251,11 +258,28 @@ func runAnalysisCycle(ctx context.Context, args []string) error {
 	pb.Start()
 	defer pb.Finish()
 
+	// --follow --split: read again only what may hold the running period,
+	// from its start on (see splitFollow).
+	lowerT := beginT
+	if splitState != nil {
+		interval, err := parseDuration(splitFlag)
+		if err != nil || interval <= 0 {
+			return fmt.Errorf("invalid --split interval %q (use e.g. 1d, 3h, 5m): %v", splitFlag, err)
+		}
+		allFiles = splitState.filesToRead(allFiles)
+		lowerT = splitState.lowerBound(beginT, interval)
+	}
+
 	// Launch parallel file parsing (PostgreSQL track).
 	go parseFilesAsync(ctx, allFiles, rawLogs, &parsedAny, pb, track)
+	if splitState != nil {
+		observed := make(chan []parser.LogEntry, 64)
+		go splitState.observe(rawLogs, observed)
+		rawLogs = observed
+	}
 
 	// Step 4: Apply filters (skip channel hop when no filters are active)
-	filters := buildLogFilters(beginT, endT)
+	filters := buildLogFilters(lowerT, endT)
 	var analyzeInput <-chan []parser.LogEntry
 	if filters.IsEmpty() {
 		analyzeInput = rawLogs
@@ -285,7 +309,7 @@ func runAnalysisCycle(ctx context.Context, args []string) error {
 	// stream) still produced usable entries; ParsedEntries() catches that case
 	// so we don't claim "no files could be parsed" after already emitting an
 	// analysis for the recovered data.
-	if !parsedAny.Load() && parser.ParsedEntries() == 0 && patroniReport == nil {
+	if !parsedAny.Load() && parser.ParsedEntries() == 0 && patroniReport == nil && (splitState == nil || len(splitState.closed) == 0) {
 		return fmt.Errorf("no files could be parsed: check that files exist, are readable, and in a supported format")
 	}
 	return nil
@@ -608,9 +632,6 @@ func validateFlagCombinations() error {
 	if splitFlag != "" {
 		if !htmlFlag {
 			return fmt.Errorf("--split requires --html")
-		}
-		if followFlag {
-			return fmt.Errorf("--split is not supported with --follow (it would regenerate a multi-period report every cycle)")
 		}
 		if formatCount > 1 {
 			return fmt.Errorf("--split is only supported with --html (not alongside other export formats)")
@@ -986,7 +1007,7 @@ func runSplitHTML(ctx context.Context, filteredLogs <-chan []parser.LogEntry, st
 	if err != nil {
 		return err
 	}
-	if len(buckets) == 0 {
+	if len(buckets) == 0 && (splitState == nil || len(splitState.closed) == 0) {
 		return fmt.Errorf("no timestamped log entries to split into periods")
 	}
 	processingDuration := time.Since(startTime)
@@ -1008,15 +1029,24 @@ func runSplitHTML(ctx context.Context, filteredLogs <-chan []parser.LogEntry, st
 		ProcessTime: float64(processingDuration.Milliseconds()),
 		Format:      detectedFormat,
 		Version:     version,
+
+		RefreshSeconds: followRefreshSeconds(),
 	}
-	if err := output.ExportHTMLSplit(w, buckets, reportInfo, buildSectionList()); err != nil {
+	periods, err := output.CompressSplitPeriods(buckets, reportInfo, buildSectionList())
+	if err != nil {
+		return fmt.Errorf("failed to write split HTML report: %w", err)
+	}
+	if splitState != nil {
+		periods = splitState.periods(buckets, periods)
+	}
+	if err := output.ExportHTMLSplitPeriods(w, periods, reportInfo); err != nil {
 		return fmt.Errorf("failed to write split HTML report: %w", err)
 	}
 	if err := closer(); err != nil {
 		return err
 	}
 	if !followFlag {
-		fmt.Printf("Report saved to %s (%d periods)\n", outputName, len(buckets))
+		fmt.Printf("Report saved to %s (%d periods)\n", outputName, len(periods))
 	}
 	if openFlag {
 		openInBrowser(outputName)

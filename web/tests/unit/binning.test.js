@@ -165,6 +165,14 @@ describe('binConcurrentSessions', () => {
         assert.deepEqual(arr(yData), [1, 1, 1, 1, 1]);
     });
 
+    it('leaves the buckets past the end of the log empty', () => {
+        const events = [
+            { time: 5000, delta: 1 }     // still open when the log ends at 45 s
+        ];
+        const { yData } = binConcurrentSessions(events, 0, 100, 20, 45);
+        assert.deepEqual(arr(yData), [1, 1, 1, 0, 0]);
+    });
+
     it('counts events before minT as carried-in concurrency', () => {
         const events = [
             { time: 5000, delta: 1 },    // before minT=10 s → carry-in
