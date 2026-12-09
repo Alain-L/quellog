@@ -50,8 +50,9 @@ async function showPeriod(idx) {
     }
     window.setAnalysisData(data);
     window.QL_PERIOD = periodWindow(data.meta);
-    data._parseTimeMs = (data.meta && data.meta.parse_time_ms) || 0;
-    window.renderResults(data, (data.meta && data.meta.filename) || p.label, (data.meta && data.meta.filesize) || 0, true);
+    const info = window.REPORT_INFO || data.meta || {};
+    data._parseTimeMs = info.parse_time_ms || 0;
+    window.renderResults(data, info.filename || p.label, info.filesize || 0, true);
     injectPeriodNav();
     window.scrollTo(0, 0);
 }

@@ -29,6 +29,10 @@ window.quellogVersion = function() { return '{{.Version}}'; };
 <script>
 const ZSTD_DECODER_GZIP_B64 = "{{.FzstdB64}}";
 
+// This run's source identity, size and parse time, over the periods' own
+// (a --follow report keeps the periods it has already computed).
+window.REPORT_INFO = { filename: {{.Info.Filename}}, filesize: {{.Info.FileSize}}, parse_time_ms: {{.Info.ProcessTime}} };
+
 // Embedded per-period report data (each: zstd + base64, injected by Go).
 // Consumed by the shared period navigator (js/period-nav.js).
 window.REPORT_PERIODS = [

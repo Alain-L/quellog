@@ -58,8 +58,14 @@ quellog --follow --interval 1m --last 10d --split 1d --html \
 
 The page opens on today, its charts from `00:00` to `24:00`, filled up to
 now. Pick another day: the reloads keep it on screen, and when today is on
-screen at midnight the page moves to the new day by itself. Every cycle
-reads the whole window again, so keep `--last` to what you browse.
+screen at midnight the page moves to the new day by itself. The days the
+window overlaps are shown whole, the oldest one too.
+
+A day the log has moved past is computed once and kept: each cycle reads
+again only the files that changed or hold today's entries, and analyzes
+today alone. With one log file a day or an hour (PostgreSQL's default
+`log_filename`), a cycle reads just the current file; a single file
+rotated weekly is still read whole, though only today is analyzed.
 
 ## JSON output for external tools
 
