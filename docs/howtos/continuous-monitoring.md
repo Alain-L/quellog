@@ -13,6 +13,10 @@ By default, this analyzes the last 24 hours and refreshes every 30
 seconds. The full report is re-printed to the terminal on each cycle.
 Press `Ctrl+C` to stop.
 
+On stderr, each file's format is announced on the first cycle, and again
+only if the file is new or its format changes; every cycle then logs one
+`cycle done` line with its duration. Errors are logged every cycle.
+
 ## Custom interval and time window
 
 Adjust the refresh interval with `--interval` and the lookback window
