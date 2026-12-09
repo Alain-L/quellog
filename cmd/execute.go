@@ -48,6 +48,15 @@ func executeParsing(cmd *cobra.Command, args []string) error {
 		return err
 	}
 
+	// The analysis logs through a handler that does not repeat a notice: a
+	// file's format can be detected more than once in a run (the sharding
+	// gate samples it again), and --follow reads the same files every cycle.
+	// The follow loop's own lines go through the plain logger, so each cycle
+	// still says it is done.
+	plain := slog.Default()
+	slog.SetDefault(slog.New(newOnceHandler(plain.Handler())))
+	defer slog.SetDefault(plain)
+
 	if !followFlag {
 		return runAnalysisCycle(ctx, args)
 	}
@@ -65,12 +74,7 @@ func executeParsing(cmd *cobra.Command, args []string) error {
 		defer func() { splitState = nil }()
 	}
 
-	// Follow mode implementation. The cycles log through a handler that
-	// does not repeat a notice; the loop's own lines go through the plain
-	// logger, so each cycle still says it is done.
-	plain := slog.Default()
-	slog.SetDefault(slog.New(newOnceHandler(plain.Handler())))
-	defer slog.SetDefault(plain)
+	// Follow mode implementation.
 	plain.Info("entering follow mode", "interval", intervalFlag)
 
 	ticker := time.NewTicker(intervalFlag)
