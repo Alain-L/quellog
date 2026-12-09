@@ -414,6 +414,10 @@
             color: var(--text);
             margin-top: 0.5rem;
         }
+        .summary-time-zone {
+            font-weight: 400;
+            color: var(--text-muted);
+        }
         .filter-time-slider-track {
             position: relative;
             height: 6px;

@@ -68,6 +68,7 @@
     "panic_count": 0,
     "warning_count": 0,
     "log_count": 7,
-    "utc_offset_minutes": 0
+    "utc_offset_minutes": 0,
+    "timezone": "UTC"
   }
 }

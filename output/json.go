@@ -34,6 +34,10 @@ type SummaryJSON struct {
 	// use, so the Events section re-scopes on the same window as every other
 	// (wall-clock-compared) section. 0 for UTC logs.
 	UTCOffsetMinutes int `json:"utc_offset_minutes"`
+	// Timezone is the zone the log writes its times in, as it writes it
+	// ("CET", "UTC", "+08", "+0545"), shown next to the report's times;
+	// "CET/CEST" for a log that crosses a daylight saving change.
+	Timezone string `json:"timezone,omitempty"`
 }
 
 type SQLPerformanceJSON struct {
@@ -2932,7 +2936,21 @@ func convertSummary(m analysis.AggregatedMetrics) SummaryJSON {
 		WarningCount:     m.Global.WarningCount,
 		LogCount:         m.Global.LogCount,
 		UTCOffsetMinutes: offSec / 60,
+		Timezone:         logTimezone(m.Global.MinTimestamp, m.Global.MaxTimestamp),
 	}
+}
+
+// logTimezone names the zone of the log's first and last times, both when
+// a daylight saving change lies between them. Empty without entries.
+func logTimezone(first, last time.Time) string {
+	if first.IsZero() {
+		return ""
+	}
+	start, end := first.Format("MST"), last.Format("MST")
+	if last.IsZero() || end == start {
+		return start
+	}
+	return start + "/" + end
 }
 
 // convertSQLPerformance processes SQL metrics to create a JSON structure.

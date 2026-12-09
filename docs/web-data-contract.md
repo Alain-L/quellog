@@ -49,7 +49,9 @@ rewritten by `js/report-filter.js` when a time filter is applied.
 `fatal_count`, `panic_count`, `warning_count`, `log_count`, and
 `utc_offset_minutes` (always present, int minutes east of UTC, 0 for UTC
 logs) — the time filter uses it to convert slider bounds to the epoch basis
-of `top_events[].timestamps`.
+of `top_events[].timestamps`. `timezone` (absent without entries) names the
+log's zone as the log writes it (`CET`, `UTC`, `+08`, `+0545`; `CET/CEST`
+across a daylight saving change), shown next to the time slider.
 
 ### events — severity distribution
 Read by: `app.js`, `js/charts.js`, `js/sections/events.js`.
