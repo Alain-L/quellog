@@ -382,18 +382,19 @@ export function fmtMsLong(ms) {
 }
 
 /**
- * Build the shared "No data available" placeholder for a section whose
- * source data is absent (e.g. the relevant log_* setting is off, or the
- * filters dropped its entries: an attribute filter also drops instance-level
- * entries such as checkpoints).
- * @param {string} hint - HTML hint fragment naming the setting to check
+ * Build the shared placeholder for a section with nothing to show: often
+ * nothing happened in the period (a quiet day, the day just begun), else the
+ * relevant log_* setting is off, or the filters dropped its entries (an
+ * attribute filter also drops instance-level entries such as checkpoints).
+ * It says what the section needs, without assuming it is missing.
+ * @param {string} hint - HTML fragment naming what the section needs
  * @returns {string}
  */
 export function buildNoDataMessage(hint) {
     return `
         <div class="no-data-message">
-            <div class="no-data-text">No data available. The filters can leave it empty.</div>
-            <div class="no-data-hint">Check: ${hint}</div>
+            <div class="no-data-text">Nothing logged in this period.</div>
+            <div class="no-data-hint">Needs ${hint}. Filters can also leave it empty.</div>
         </div>
     `;
 }
