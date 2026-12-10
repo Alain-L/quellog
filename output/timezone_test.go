@@ -30,3 +30,16 @@ func TestLogTimezone(t *testing.T) {
 		}
 	}
 }
+
+// TestSummaryBoundsOneZone pins that the summary's first and last times read
+// in one zone, the last one's, when log_timezone changed in the window.
+func TestSummaryBoundsOneZone(t *testing.T) {
+	cet := time.FixedZone("CET", 3600)
+	start, end := summaryBounds(time.Date(2026, 12, 9, 21, 27, 1, 0, time.UTC), time.Date(2026, 12, 10, 0, 26, 45, 0, cet))
+	if got := start.Format("2006-01-02 15:04:05 MST"); got != "2026-12-09 22:27:01 CET" {
+		t.Errorf("start %s, want 2026-12-09 22:27:01 CET", got)
+	}
+	if got := end.Format("2006-01-02 15:04:05 MST"); got != "2026-12-10 00:26:45 CET" {
+		t.Errorf("end %s, want 2026-12-10 00:26:45 CET", got)
+	}
+}

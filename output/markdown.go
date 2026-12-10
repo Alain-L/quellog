@@ -38,11 +38,12 @@ func ExportMarkdown(w io.Writer, m analysis.AggregatedMetrics, sections []string
 	// SUMMARY
 	// ============================================================================
 	if has("summary") {
+		start, end := summaryBounds(m.Global.MinTimestamp, m.Global.MaxTimestamp)
 		b.WriteString("## SUMMARY\n\n")
 		b.WriteString(fmt.Sprintf("This _quellog_ report summarizes **%s** log entries collected between %s — %s, spanning %s of activity.\n\n",
 			formatThousands(int64(m.Global.Count)),
-			humanDate(m.Global.MinTimestamp),
-			humanDate(m.Global.MaxTimestamp),
+			humanDate(start),
+			humanDate(end),
 			humanDuration(duration),
 		))
 	}
@@ -1328,6 +1329,16 @@ func writeDimensionsMarkdownRow(b *strings.Builder, label string, rows []analysi
 }
 
 // humanDate returns a compact, human-friendly date/time string
+// summaryBounds gives a report's first and last times in one zone, the last
+// one's: a log whose log_timezone changed in the window would otherwise
+// read "21:27:01 UTC" to "00:26:45 CET".
+func summaryBounds(first, last time.Time) (time.Time, time.Time) {
+	if first.IsZero() || last.IsZero() {
+		return first, last
+	}
+	return first.In(last.Location()), last
+}
+
 func humanDate(t time.Time) string {
 	if t.IsZero() {
 		return "N/A"

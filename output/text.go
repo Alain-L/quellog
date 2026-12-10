@@ -47,8 +47,9 @@ func PrintMetrics(m analysis.AggregatedMetrics, sections []string, full bool) {
 	// General summary header.
 	if has("summary") {
 		fmt.Println(bold + "\nSUMMARY\n" + reset)
-		fmt.Printf("  %-25s : %s\n", "Start date", m.Global.MinTimestamp.Format("2006-01-02 15:04:05 MST"))
-		fmt.Printf("  %-25s : %s\n", "End date", m.Global.MaxTimestamp.Format("2006-01-02 15:04:05 MST"))
+		start, end := summaryBounds(m.Global.MinTimestamp, m.Global.MaxTimestamp)
+		fmt.Printf("  %-25s : %s\n", "Start date", start.Format("2006-01-02 15:04:05 MST"))
+		fmt.Printf("  %-25s : %s\n", "End date", end.Format("2006-01-02 15:04:05 MST"))
 		fmt.Printf("  %-25s : %s\n", "Duration", duration)
 		fmt.Printf("  %-25s : %d\n", "Total entries", m.Global.Count)
 		if duration > 0 {
