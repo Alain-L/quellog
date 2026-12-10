@@ -11,7 +11,7 @@ import assert from 'node:assert/strict';
 import {
     computeAutoInterval, computeBuckets,
     binTimestamps, binDurations, binCombinedData,
-    binTempFilesData, binConcurrentSessions, binCheckpointsByType
+    binTempFilesData, binConcurrentSessions, binCheckpointsByType, spanOfPeriod
 } from '../../js/binning.js';
 
 const CENTERS = [10, 30, 50, 70, 90];
@@ -215,5 +215,20 @@ describe('binCheckpointsByType', () => {
         assert.deepEqual(arr(series.time), [1, 0, 0, 0, 0]);
         assert.deepEqual(arr(series.wal), [0, 0, 0, 0, 0]);
         assert.deepEqual(arr(series.other), [0, 0, 0, 0, 0]);
+    });
+});
+
+describe('spanOfPeriod', () => {
+    const day = [86400, 2 * 86400];
+    it('is the data span outside a split report', () => {
+        assert.deepEqual(spanOfPeriod(100, 500, null), [100, 500]);
+    });
+    it('is the whole period, the day still running too', () => {
+        assert.deepEqual(spanOfPeriod(86400 + 3600, 86400 + 7200, day), day);
+    });
+    it('does not widen to a session opened the day before', () => {
+        // A session started at 12:00 the day before used to stretch the
+        // day's Concurrent Sessions over 48 hours.
+        assert.deepEqual(spanOfPeriod(43200, 86400 + 7200, day), day);
     });
 });

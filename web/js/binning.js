@@ -319,3 +319,18 @@ export function binCheckpointsByType(typeData, minT, maxT, interval) {
 
     return { xData, series, buckets };
 }
+
+/**
+ * The time span of a chart: the data's own, or exactly the period on screen
+ * when a split report sets one, so a day reads from 00:00 to 24:00, the day
+ * still running too. Data outside the period, such as a session opened the
+ * day before, does not widen it: the concurrency binning carries such a
+ * session in at the left edge (its "Pre-log" share).
+ * @param {number} minT - First data time (Unix seconds)
+ * @param {number} maxT - Last data time (Unix seconds)
+ * @param {?number[]} period - [start, end] (Unix seconds), or null
+ * @returns {number[]} [start, end]
+ */
+export function spanOfPeriod(minT, maxT, period) {
+    return period ? [period[0], period[1]] : [minT, maxT];
+}

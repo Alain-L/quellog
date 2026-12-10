@@ -5,7 +5,7 @@ import { safeMax, safeMin, fmt } from './utils.js';
 import { fmtAxisMB, fmtBytesFull, fmtBytesPrecise, fmtBytesShort, parseSizeToBytes } from './format.js';
 import {
     binTimestamps, binDurations, binCombinedData, binTempFilesData,
-    binConcurrentSessions, binCheckpointsByType
+    binConcurrentSessions, binCheckpointsByType, spanOfPeriod
 } from './binning.js';
 import { charts, chartIntervalMap, defaultInterval } from './state.js';
 
@@ -756,12 +756,10 @@ function makeBarChart({
     return chart;
 }
 
-// periodSpan widens a chart's time span to the period on screen when a split
-// report sets one (window.QL_PERIOD, [start, end] in the charts' seconds): a
-// day reads from 00:00 to 24:00, the day still running too.
+// periodSpan is a chart's time span: the period on screen when a split
+// report sets one (window.QL_PERIOD), see spanOfPeriod.
 function periodSpan(minT, maxT) {
-    const p = window.QL_PERIOD;
-    return p ? [Math.min(minT, p[0]), Math.max(maxT, p[1])] : [minT, maxT];
+    return spanOfPeriod(minT, maxT, window.QL_PERIOD);
 }
 
 // Create interactive time chart with uPlot
