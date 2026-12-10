@@ -115,3 +115,27 @@ func TestSplitFollowPeriods(t *testing.T) {
 		t.Errorf("running period %v, %d kept, want tomorrow and 2 kept", s.open, len(s.closed))
 	}
 }
+
+// TestSplitFollowPeriodsLeaveOutPartialRereads pins the case of a current
+// file written in UTC, then in CET from 00:26: read again from the running
+// day's midnight (CET, 23:00 UTC), it yields again the UTC lines of the day
+// before, a part of a kept day. That part is left out, cycle after cycle,
+// instead of piling up as more periods of the same day.
+func TestSplitFollowPeriodsLeaveOutPartialRereads(t *testing.T) {
+	cet := time.FixedZone("CET", 3600)
+	bucket := func(start time.Time) analysis.SplitBucket {
+		return analysis.SplitBucket{Label: start.Format("2006-01-02"), Start: start, End: start.Add(24 * time.Hour)}
+	}
+	period := func(b analysis.SplitBucket) output.SplitPeriod { return output.SplitPeriod{Label: b.Label} }
+	yesterday, today := bucket(time.Date(2026, 12, 9, 0, 0, 0, 0, time.UTC)), bucket(time.Date(2026, 12, 10, 0, 0, 0, 0, cet))
+
+	s := newSplitFollow()
+	s.begin = time.Date(2026, 12, 5, 1, 0, 0, 0, time.UTC)
+	s.periods([]analysis.SplitBucket{yesterday, today}, []output.SplitPeriod{period(yesterday), period(today)})
+	for cycle := 0; cycle < 3; cycle++ {
+		got := s.periods([]analysis.SplitBucket{yesterday, today}, []output.SplitPeriod{{Label: "2026-12-09 (part)"}, period(today)})
+		if len(got) != 2 || got[0].Label != "2026-12-09" || got[1].Label != "2026-12-10" {
+			t.Fatalf("cycle %d: periods %v, want the kept 2026-12-09 and today", cycle, got)
+		}
+	}
+}
