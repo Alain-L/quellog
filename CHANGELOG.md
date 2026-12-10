@@ -31,6 +31,7 @@ All notable changes to this project will be documented in this file.
 - **rsyslog's `#011` in query texts**: rsyslog, the default syslog daemon of Debian and Red Hat, writes the tab that indents a multi-line query as `#011`. It stayed in the query text, so `select abalance, #011 bid` was reported apart from the same query read from the stderr or CSV log, under another ID, and a query starting on a new line was filed under no type. The tab is now restored, and real captures from stock Debian and Rocky servers are part of the tests.
 
 ### Performance
+- **A split HTML report needs less memory**: the report's zstd encoder, at its strongest level, was built anew for each period and each `--follow` cycle; it is built once. On 10 days of logs split by day, the peak went from 225 to 157 MB and the run from 0.42 to 0.32 s.
 - **Database, user and application filters are faster in the browser demo**: 3 to 10% on the logs measured.
 
 ## [0.14.1] - 2026-11-21
