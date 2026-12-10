@@ -163,19 +163,19 @@ func compressReportJSON(metrics analysis.AggregatedMetrics, info HTMLReportInfo,
 	if err != nil {
 		return "", fmt.Errorf("failed to marshal metrics to JSON: %w", err)
 	}
-	var zstdBuf bytes.Buffer
-	zstdWriter, err := zstd.NewWriter(&zstdBuf, zstd.WithEncoderLevel(zstd.SpeedBestCompression))
+	enc, err := reportEncoder()
 	if err != nil {
 		return "", fmt.Errorf("failed to create zstd writer: %w", err)
 	}
-	if _, err := zstdWriter.Write(jsonBytes); err != nil {
-		return "", fmt.Errorf("failed to compress JSON: %w", err)
-	}
-	if err := zstdWriter.Close(); err != nil {
-		return "", fmt.Errorf("failed to close zstd writer: %w", err)
-	}
-	return base64.URLEncoding.EncodeToString(zstdBuf.Bytes()), nil
+	return base64.URLEncoding.EncodeToString(enc.EncodeAll(jsonBytes, nil)), nil
 }
+
+// reportEncoder is the zstd encoder of the embedded reports, built once: at
+// klauspost's strongest level each new encoder allocates large tables, and a
+// split report compresses one dataset per period.
+var reportEncoder = sync.OnceValues(func() (*zstd.Encoder, error) {
+	return zstd.NewWriter(nil, zstd.WithEncoderLevel(zstd.SpeedBestCompression), zstd.WithEncoderConcurrency(1))
+})
 
 // ExportHTMLSplit exports a single standalone HTML report holding one embedded
 // dataset per time period, with a selector to switch between them.
@@ -305,17 +305,11 @@ func renderReportHTML(w io.Writer, data map[string]interface{}, version string) 
 
 	// Compress JSON with zstd using klauspost's SpeedBestCompression
 	// preset (its strongest level, not the CLI's -19).
-	var zstdBuf bytes.Buffer
-	zstdWriter, err := zstd.NewWriter(&zstdBuf, zstd.WithEncoderLevel(zstd.SpeedBestCompression))
+	enc, err := reportEncoder()
 	if err != nil {
 		return fmt.Errorf("failed to create zstd writer: %w", err)
 	}
-	if _, err := zstdWriter.Write(jsonBytes); err != nil {
-		return fmt.Errorf("failed to compress JSON: %w", err)
-	}
-	if err := zstdWriter.Close(); err != nil {
-		return fmt.Errorf("failed to close zstd writer: %w", err)
-	}
+	compressed := enc.EncodeAll(jsonBytes, nil)
 
 	td := getTemplateData()
 	values := templateValues{
@@ -324,7 +318,7 @@ func renderReportHTML(w io.Writer, data map[string]interface{}, version string) 
 		UplotJS:        td.UplotJS,
 		FzstdB64:       td.FzstdB64,
 		AppJS:          td.AppJS,
-		CompressedData: base64.URLEncoding.EncodeToString(zstdBuf.Bytes()),
+		CompressedData: base64.URLEncoding.EncodeToString(compressed),
 		Version:        version,
 	}
 	if err := getTemplate().Execute(w, values); err != nil {
