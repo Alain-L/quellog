@@ -106,8 +106,9 @@ func setLogLevel(level slog.Level) {
 }
 
 // onceHandler passes on an info or warning record only the first time it
-// is seen: --follow reads the same files again every cycle, and would
-// otherwise repeat every detection notice each time. Errors always pass.
+// is seen: a run may detect a file's format more than once, and --follow
+// reads the same files again every cycle; either would repeat the notice.
+// Errors always pass.
 // It sits next to the printing handler, so a record silenced on the way
 // (detection run quietly to sort the inputs) does not count as seen.
 type onceHandler struct {
