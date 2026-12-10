@@ -246,7 +246,7 @@ func compressedSampleShardable(filename string, codec compressionCodec, baseName
 		return false
 	}
 	sample = strings.TrimPrefix(sample, string(utf8BOM))
-	return sampleShardable(filepath.Base(baseName), sample)
+	return sampleShardable(baseName, sample)
 }
 
 // readCompressedSample streams the first portion of the compressed file and returns it as text.
