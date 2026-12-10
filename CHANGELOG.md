@@ -12,6 +12,7 @@ All notable changes to this project will be documented in this file.
 - **One example in the browser demo, the whole of `samples/`**: "See example report" now opens the lab cluster of `samples/` (three PostgreSQL members, pgBouncer, pgBackRest and Patroni, 25 files), every section of the report filled from one run. It replaces the three separate examples; `?demo=pgbouncer`, `?demo=pgbackrest` and `?demo=patroni` open it on their section.
 
 ### Fixed
+- **The WAL distance chart's axis reads on any day**: on a day with little WAL, every tick read `0` (megabytes rounded to the unit); they now keep their decimals (`0.025`, `0.05`…). The first bar no longer covers the axis labels either (`100` read `10`).
 - **An empty HTML section no longer suggests a wrong setting**: a quiet day, or the day just begun, showed "No data available… Check: `log_lock_waits = on`" in most sections, though the setting was on. It now reads "Nothing logged in this period. Needs `log_lock_waits = on`. Filters can also leave it empty."
 - **The summary's start and end read in one zone**: when `log_timezone` changed in the window, the text and Markdown summaries gave `2026-12-09 21:27:01 UTC` to `2026-12-10 00:26:45 CET`; both now read in the zone of the last entry.
 - **A file's format is announced once per run**: on a large input (over about 256 MB once decompressed, such as 30 days of logrotate files), the sharding gate detected the format of each file again, so `detected stderr/syslog format (unknown extension) file=postgresql.log.1` came out twice.

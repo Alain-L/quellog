@@ -7,7 +7,7 @@ import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 
 import {
-    fmtBytes, fmtBytesPrecise, fmtBytesShort, fmtBytesFull,
+    fmtBytes, fmtBytesPrecise, fmtBytesShort, fmtBytesFull, fmtAxisMB,
     parseSizeToBytes, parseSizeToBytesStrict
 } from '../../js/format.js';
 
@@ -199,5 +199,19 @@ describe('fmtBytesFull (backend FormatBytes parity)', () => {
     });
     it('keeps a TB tier (unlike the GB-capped formatters)', () => {
         assert.equal(fmtBytesFull(2.5 * 1024 ** 4), '2.50 TB');
+    });
+});
+
+describe('fmtAxisMB (WAL distance axis)', () => {
+    it('keeps whole megabytes on a busy day', () => {
+        for (const [mb, want] of [[0, '0'], [10, '10'], [50, '50'], [150, '150'], [1024, '1G'], [3072, '3G']]) {
+            assert.equal(fmtAxisMB(mb), want);
+        }
+    });
+    it('reads the ticks of a day with little WAL', () => {
+        // Every one of these used to read "0" (or two ticks the same).
+        for (const [mb, want] of [[0.05, '0.05'], [0.1, '0.1'], [0.25, '0.25'], [0.5, '0.5'], [1.5, '1.5'], [2.5, '2.5']]) {
+            assert.equal(fmtAxisMB(mb), want);
+        }
     });
 });
