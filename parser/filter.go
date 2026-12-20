@@ -156,17 +156,22 @@ func filterVerdict(entry LogEntry, filters LogFilters) (pass, unknown bool) {
 	// machine's timezone. BeginT/EndT are stored pre-projected onto that civil
 	// timeline (see buildLogFilters), so project the entry the same way before
 	// comparing. --last bounds are instants, compared as such: the log and
-	// the machine may not share a zone. Skipped entirely when no time bound
+	// the machine may not share a zone. An entry written without a zone has
+	// no instant to compare: its clock is taken as the machine's, and the
+	// bounds are read on that clock. Skipped entirely when no time bound
 	// is set (the common path).
 	if !filters.BeginT.IsZero() || !filters.EndT.IsZero() {
 		ts := entry.Timestamp
+		begin, end := filters.BeginT, filters.EndT
 		if !filters.Instants {
 			ts = WallClock(ts)
+		} else if ts.Location() == noZone {
+			begin, end = WallClock(begin.Local()), WallClock(end.Local())
 		}
-		if !filters.BeginT.IsZero() && ts.Before(filters.BeginT) {
+		if !begin.IsZero() && ts.Before(begin) {
 			return false, false
 		}
-		if !filters.EndT.IsZero() && ts.After(filters.EndT) {
+		if !end.IsZero() && ts.After(end) {
 			return false, false
 		}
 	}
