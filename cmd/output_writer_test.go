@@ -129,6 +129,46 @@ func TestCreateOutputWriterThroughDanglingSymlink(t *testing.T) {
 	}
 }
 
+// TestCreateOutputWriterKeepsGroup pins that a report replaced by a user of
+// its group keeps that group (a report set up as root:www-data 0640 and
+// served by the web server), not the user's own.
+func TestCreateOutputWriterKeepsGroup(t *testing.T) {
+	groups, _ := os.Getgroups()
+	other := -1
+	for _, g := range groups {
+		if g != os.Getegid() {
+			other = g
+			break
+		}
+	}
+	if other == -1 {
+		t.Skip("the user has a single group")
+	}
+	path := filepath.Join(t.TempDir(), "report.html")
+	if err := os.WriteFile(path, []byte("old report"), 0o640); err != nil {
+		t.Fatal(err)
+	}
+	if err := os.Chown(path, -1, other); err != nil {
+		t.Skip("cannot give the report another group:", err)
+	}
+	before, _ := os.Stat(path)
+	w, closer, err := createOutputWriter(path)
+	if err != nil {
+		t.Fatal(err)
+	}
+	io.WriteString(w, "new report")
+	if err := closer(); err != nil {
+		t.Fatal(err)
+	}
+	after, _ := os.Stat(path)
+	if got, _ := os.ReadFile(path); string(got) != "new report" {
+		t.Errorf("the report reads %q", got)
+	}
+	if !sameOwner(before, after) {
+		t.Errorf("the report changed owner or group: %+v, was %+v", after.Sys(), before.Sys())
+	}
+}
+
 // TestCreateOutputWriterReadOnlyDirectory pins that a report the directory
 // does not let us replace, but that we may overwrite, is written in place.
 func TestCreateOutputWriterReadOnlyDirectory(t *testing.T) {
