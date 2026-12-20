@@ -26,6 +26,13 @@ func normalizeZone(t time.Time) time.Time {
 	return t
 }
 
+// noZone is the location of a timestamp written without a zone (BSD
+// syslog's "Dec 19 20:45:14"). It reads and prints as UTC, the instant the
+// reports have always given such a line, but the true instant is unknown:
+// the fields are those of the clock of the machine that wrote the log.
+// PassesFilters compares such an entry to --last on the wall clock.
+var noZone = time.FixedZone("UTC", 0)
+
 // WallClock projects a timestamp onto its own wall clock, expressed as the
 // equivalent civil instant in UTC: a value whose UTC fields read exactly what
 // the original displayed in its zone (e.g. 09:00 CET -> 09:00 UTC). This lets

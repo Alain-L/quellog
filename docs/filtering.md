@@ -42,8 +42,9 @@ whatever the zone of the log and of the machine: a server in UTC reading a
 log in Paris time gets its last hour. That needs the log's zone: UTC, the
 machine's own zone, a numeric one (`+08`) or a common abbreviation (`CET`,
 `EST`, `PST` as the Pacific's, `JST`…) are understood; an ambiguous one
-(`CST`, `IST`) is read as UTC, with a warning. Patroni and pgBackRest logs
-carry no zone: their times are taken as the machine's.
+(`CST`, `IST`) is read as UTC, with a warning. Patroni and pgBackRest logs,
+and syslog lines dated `Dec 19 20:45:14`, carry no zone: their times are
+taken as the machine's.
 
 ### --window (-W)
 

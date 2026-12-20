@@ -290,6 +290,7 @@ func parseSyslogFormat(line string) (time.Time, string, bool) {
 	if err != nil {
 		return time.Time{}, "", false
 	}
+	t = t.In(noZone)
 
 	i := timestampLen
 	for i < n && (line[i] == ' ' || line[i] == '\t') {
