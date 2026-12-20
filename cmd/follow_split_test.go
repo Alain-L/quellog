@@ -76,6 +76,50 @@ func TestSplitFollowObserve(t *testing.T) {
 	}
 }
 
+// TestSplitFollowStartsOverOnMissedEntries pins that the kept periods are
+// dropped, and every file read again, after a cycle that read entries a
+// kept period misses: those of a file that gave none at its last read
+// (unreadable then), and those later than all the file held but dated
+// before the running period (the log's clock went back). Entries read
+// again, and new ones of the running period, leave the kept periods alone.
+func TestSplitFollowStartsOverOnMissedEntries(t *testing.T) {
+	entry := func(h int) parser.LogEntry {
+		return parser.LogEntry{Timestamp: splitDay.Add(time.Duration(h) * time.Hour)}
+	}
+	back := parser.LogEntry{Timestamp: splitDay.Add(3 * time.Hour).In(time.FixedZone("", -4*3600))}
+	for _, c := range []struct {
+		name  string
+		known time.Duration // latest entry of the file at its last read, 0 for none
+		read  []parser.LogEntry
+		stale bool
+	}{
+		{"file read for the first time, entries of yesterday", 0, []parser.LogEntry{entry(-2), entry(1)}, true},
+		{"file read before, the same entries of yesterday again", time.Hour, []parser.LogEntry{entry(-2), entry(1)}, false},
+		{"new entries of the running period", time.Hour, []parser.LogEntry{entry(1), entry(2)}, false},
+		{"new entry shown at 23:00 of yesterday", time.Hour, []parser.LogEntry{entry(1), back}, true},
+		{"entries older than the window", 0, []parser.LogEntry{entry(-30)}, false},
+	} {
+		s := newSplitFollow()
+		s.open, s.begin = splitDay, splitDay.Add(-24*time.Hour)
+		s.closed = []keptPeriod{{start: splitDay.Add(-24 * time.Hour), end: splitDay}}
+		s.read = map[string]fileMark{"a.log": {}}
+		if c.known != 0 {
+			s.files["a.log"] = fileMark{last: splitDay.Add(c.known)}
+		}
+		in, out := make(chan []parser.LogEntry, 1), make(chan []parser.LogEntry, 1)
+		in <- append([]parser.LogEntry{parser.PgBackRestSourceMarker("a.log", false)}, c.read...)
+		close(in)
+		s.observe(in, out)
+		if s.stale != c.stale {
+			t.Errorf("%s: stale = %v, want %v", c.name, s.stale, c.stale)
+		}
+		s.filesToRead(nil)
+		if started := s.open.IsZero() && len(s.closed) == 0; started != c.stale {
+			t.Errorf("%s: next cycle starts over = %v, want %v", c.name, started, c.stale)
+		}
+	}
+}
+
 // TestSplitFollowPeriods pins how a cycle's periods join the kept ones: the
 // periods the window has left are dropped, a period the log has moved past
 // is kept, the running one is computed again next cycle.
