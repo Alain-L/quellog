@@ -261,7 +261,7 @@ func parseSyslogReader(r io.Reader, format SyslogFormat, out chan<- []LogEntry) 
 		}
 	}
 
-	emit := func(ln int, entry []byte) {
+	emit := func(pid string, ln int, entry []byte) {
 		var ts time.Time
 		var msg string
 		switch format {
@@ -272,10 +272,12 @@ func parseSyslogReader(r io.Reader, format SyslogFormat, out chan<- []LogEntry) 
 		default: // SyslogBSD
 			ts, msg = parseStderrLineBytes(entry)
 		}
-		emissionOrder = append(emissionOrder, orderedEntry{
-			lineNum: ln,
-			entry:   NewLogEntry(ts, msg, isContinuationMessage(msg)),
-		})
+		e := NewLogEntry(ts, msg, isContinuationMessage(msg))
+		// The ISO and RFC 5424 messages have lost the syslog header, where
+		// the backend PID is: the first bracket left is the line counter
+		// ("[9-1]"), which NewLogEntry would take for it.
+		e.PID = pid
+		emissionOrder = append(emissionOrder, orderedEntry{lineNum: ln, entry: e})
 	}
 
 	scanner := bufio.NewScanner(skipBOM(r))
@@ -323,7 +325,7 @@ func parseSyslogReader(r io.Reader, format SyslogFormat, out chan<- []LogEntry) 
 
 		// New entry [N-1]: flush this PID's previous entry, then start fresh.
 		if pe, exists := perPIDEntries[pid]; exists && len(pe.data) > 0 {
-			emit(pe.lineNum, pe.data)
+			emit(pid, pe.lineNum, pe.data)
 		}
 		perPIDEntries[pid] = pidEntry{lineNum: lineNum, data: append([]byte(nil), lineBytes...)}
 	}
@@ -332,9 +334,9 @@ func parseSyslogReader(r io.Reader, format SyslogFormat, out chan<- []LogEntry) 
 		return err
 	}
 
-	for _, pe := range perPIDEntries {
+	for pid, pe := range perPIDEntries {
 		if len(pe.data) > 0 {
-			emit(pe.lineNum, pe.data)
+			emit(pid, pe.lineNum, pe.data)
 		}
 	}
 
