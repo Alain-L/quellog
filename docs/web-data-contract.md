@@ -58,6 +58,11 @@ logs) — the time filter uses it to convert slider bounds to the epoch basis
 of `top_events[].timestamps`. `timezone` (absent without entries) names the
 log's zone as the log writes it (`CET`, `UTC`, `+08`, `+0545`; `CET/CEST`
 across a daylight saving change), shown next to the time slider.
+When `log_timezone` changes in the window, `timezone` names both zones
+(`UTC/CET`) and `start_date`/`end_date` each read on the clock the log had
+then, as every display string of the report does; `utc_offset_minutes` is
+the first entry's. The text and Markdown summaries give both in the last
+entry's zone.
 
 ### events — severity distribution
 Read by: `app.js`, `js/charts.js`, `js/sections/events.js`.
