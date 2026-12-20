@@ -100,6 +100,35 @@ func TestCreateOutputWriterThroughSymlink(t *testing.T) {
 	}
 }
 
+// TestCreateOutputWriterThroughDanglingSymlink pins the first run through a
+// link set up ahead of its target: the report is created where the link
+// points, and the link stays. The link used to become the report itself.
+func TestCreateOutputWriterThroughDanglingSymlink(t *testing.T) {
+	dir := t.TempDir()
+	target := filepath.Join(dir, "served", "report.json")
+	if err := os.MkdirAll(filepath.Dir(target), 0o755); err != nil {
+		t.Fatal(err)
+	}
+	link := filepath.Join(dir, "report.json")
+	if err := os.Symlink(target, link); err != nil {
+		t.Skip("no symbolic links here:", err)
+	}
+	w, closer, err := createOutputWriter(link)
+	if err != nil {
+		t.Fatal(err)
+	}
+	io.WriteString(w, "new")
+	if err := closer(); err != nil {
+		t.Fatal(err)
+	}
+	if fi, _ := os.Lstat(link); fi.Mode()&os.ModeSymlink == 0 {
+		t.Error("the link was replaced by a file")
+	}
+	if got, _ := os.ReadFile(target); string(got) != "new" {
+		t.Errorf("the target reads %q, want the new report", got)
+	}
+}
+
 // TestCreateOutputWriterReadOnlyDirectory pins that a report the directory
 // does not let us replace, but that we may overwrite, is written in place.
 func TestCreateOutputWriterReadOnlyDirectory(t *testing.T) {

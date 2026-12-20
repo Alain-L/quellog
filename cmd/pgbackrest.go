@@ -52,6 +52,9 @@ func renderPgBackRestOnlyReport(pbr []analysis.PgBackRestMetrics, inputArgs []st
 func renderPgBackRestDetail(ctx context.Context, filteredLogs <-chan []parser.LogEntry, startTime time.Time, totalFileSize int64, workers int, pb *progressBar, pgbr *analysis.PgBackRestAnalyzer) error {
 	analysis.AggregateMetricsObserved(ctx, filteredLogs, workers, pgbr)
 	pb.Finish()
+	if ctx.Err() != nil {
+		return errInterrupted
+	}
 	processingDuration := time.Since(startTime)
 	var pbr []analysis.PgBackRestMetrics
 	if pgbr != nil {

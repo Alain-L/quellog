@@ -87,7 +87,10 @@ func executeParsing(cmd *cobra.Command, args []string) error {
 	runCycle := func() {
 		start := time.Now()
 		if err := runAnalysisCycle(ctx, args); err != nil {
-			plain.Error("analysis cycle failed", "err", err)
+			// Stopping --follow in the middle of a cycle is no failure.
+			if !errors.Is(err, errInterrupted) {
+				plain.Error("analysis cycle failed", "err", err)
+			}
 			return
 		}
 		plain.Info("cycle done", "duration", time.Since(start).Round(time.Millisecond))
@@ -700,6 +703,9 @@ func processAndOutput(ctx context.Context, filteredLogs <-chan []parser.LogEntry
 	if len(eventDetailFlag) > 0 {
 		metrics := analysis.AggregateMetricsObserved(ctx, filteredLogs, workers, pgbr)
 		pb.Finish()
+		if ctx.Err() != nil {
+			return errInterrupted
+		}
 		processingDuration := time.Since(startTime)
 		var pbr []analysis.PgBackRestMetrics
 		if pgbr != nil && pgBackRestInScope() {
@@ -773,6 +779,9 @@ func processAndOutput(ctx context.Context, filteredLogs <-chan []parser.LogEntry
 	// would otherwise fire too late, leaving the bar stuck next to the
 	// summary line.
 	pb.Finish()
+	if ctx.Err() != nil {
+		return errInterrupted
+	}
 	processingDuration := time.Since(startTime)
 
 	// The pipeline is drained: the observer has seen every entry.
@@ -1008,6 +1017,9 @@ func runSplitHTML(ctx context.Context, filteredLogs <-chan []parser.LogEntry, st
 
 	buckets, err := analysis.AggregateMetricsBySplit(ctx, filteredLogs, interval)
 	pb.Finish()
+	if ctx.Err() != nil {
+		return errInterrupted
+	}
 	if err != nil {
 		return err
 	}
@@ -1317,12 +1329,6 @@ func createOutputWriter(path string) (io.Writer, func() error, error) {
 	if path == "" {
 		return os.Stdout, func() error { return nil }, nil
 	}
-	// A symbolic link keeps pointing at the report: write next to its target.
-	target := path
-	if real, err := filepath.EvalSymlinks(path); err == nil {
-		target = real
-	}
-	fi, statErr := os.Stat(target)
 	inPlace := func() (io.Writer, func() error, error) {
 		f, err := os.Create(path)
 		if err != nil {
@@ -1330,6 +1336,16 @@ func createOutputWriter(path string) (io.Writer, func() error, error) {
 		}
 		return bufferedCloser(f, path, nil)
 	}
+	// A symbolic link keeps pointing at the report: write next to its target.
+	target := path
+	if real, err := filepath.EvalSymlinks(path); err == nil {
+		target = real
+	} else if li, lerr := os.Lstat(path); lerr == nil && li.Mode()&os.ModeSymlink != 0 {
+		// A link to a report that does not exist yet: there is nothing to
+		// replace, create it through the link.
+		return inPlace()
+	}
+	fi, statErr := os.Stat(target)
 	if statErr == nil && !fi.Mode().IsRegular() {
 		return inPlace()
 	}
@@ -1486,6 +1502,11 @@ func isCompressedInput(name string) bool {
 // file, so the message points at both.
 var errNoEntries = errors.New("no log entries to analyze: check that the files are readable and in a supported format, and that the filters match some entries")
 
+// errInterrupted is returned in place of a report when a signal stopped the
+// run while it read the logs: the report would hold only part of them, and
+// replace a whole one.
+var errInterrupted = errors.New("interrupted while reading the logs: no report written")
+
 // errPgBackRestOutOfScope replaces errNoEntries when pgBackRest lines were
 // read but the options leave the pgBackRest report out.
 var errPgBackRestOutOfScope = errors.New("no PostgreSQL log entries to analyze (check that the filters match some entries); the pgBackRest lines read are reported only without --dbname, --dbuser, --exclude-user, --appname or a section option")
@@ -1499,6 +1520,9 @@ func requireMetrics(ctx context.Context, filteredLogs <-chan []parser.LogEntry, 
 	// (PrintProcessingSummary, slog warnings, …) so the redrawn line
 	// doesn't clobber them.
 	pb.Finish()
+	if ctx.Err() != nil {
+		return analysis.AggregatedMetrics{}, 0, errInterrupted
+	}
 	processingDuration := time.Since(startTime)
 	if metrics.Global.Count == 0 {
 		return analysis.AggregatedMetrics{}, 0, errNoEntries
