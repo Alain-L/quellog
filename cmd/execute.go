@@ -1321,9 +1321,9 @@ func PrintProcessingSummary(numEntries int, duration time.Duration, fileSize int
 // the closer renames over path (over a symbolic link's target): a reader (a
 // web server serving the report, the next --follow cycle) never sees it
 // empty or half written, and a run stopped while writing leaves the
-// previous report whole. A device or a pipe (/dev/stdout, a FIFO), and a
-// report in a directory where no file can be created, are written in place
-// as before. The closer acts once; callers that defer it and also call it
+// previous report whole. A device or a pipe (/dev/stdout, a FIFO), a report
+// in a directory where no file can be created, and one whose owner or group
+// cannot be given to its replacement, are written in place as before. The closer acts once; callers that defer it and also call it
 // get nil the second time.
 func createOutputWriter(path string) (io.Writer, func() error, error) {
 	if path == "" {
@@ -1359,7 +1359,14 @@ func createOutputWriter(path string) (io.Writer, func() error, error) {
 		return nil, nil, fmt.Errorf("failed to create output file %q: %w", path, err)
 	}
 	if statErr == nil {
-		// Keep the replaced report's permissions, as os.Create would.
+		// Keep the replaced report's owner, group and permissions, as
+		// os.Create would. An owner the system does not let us give is
+		// kept by writing in place.
+		if !keepOwner(f, fi) {
+			f.Close()
+			os.Remove(f.Name())
+			return inPlace()
+		}
 		f.Chmod(fi.Mode().Perm())
 	}
 	return bufferedCloser(f, path, func() error { return os.Rename(f.Name(), target) })
