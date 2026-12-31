@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [Unreleased]
+## [0.15.0] - 2026-12-31
 
 ### Added
 - **`--follow` with `--split`: a day-by-day dashboard**: `--follow --split 1d --html` rewrites a report with one period per day; the page opens on today and keeps the day on screen across its reloads, moving to the new day at midnight. Each period's charts span the whole period, midnight to midnight for a day, the running day filled up to now. `--split` used to refuse `--follow`. A day the log has moved past is computed once: each cycle reads again only the files that changed or hold today's entries, and analyzes today alone (on 10 days of daily files, a cycle went from 0.5 s to 0.06 s). The days the `--last` window overlaps are shown whole.
