@@ -84,8 +84,8 @@ func parallelStderrForTest(t *testing.T, path string, workers int) []LogEntry {
 // continuations, fake-timestamp SQL lines and giant entries land on
 // segment boundaries. The streams must match entry for entry.
 func TestStderrParallel_EquivalenceWithSequential(t *testing.T) {
-	// ~25k entries with several 3 MB giants → ~90+ MB, >10 segments.
-	path := writeSyntheticStderr(t, 25_000)
+	// 30 giants of 3 MB, one every 89 entries → ~90 MB, >10 segments.
+	path := writeSyntheticStderr(t, 2_700)
 
 	seq := collectEntries(t, func(out chan<- []LogEntry) error {
 		f, err := os.Open(path)
