@@ -65,7 +65,8 @@ const (
 // Regex patterns for format detection (compiled once at init time)
 var (
 	// csvTimestampRegex matches PostgreSQL CSV log timestamp format
-	csvTimestampRegex = regexp.MustCompile(`^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}(?:\.\d+)?(?: [A-Z]{2,5})?$`)
+	// (zone abbreviation or tzdata's numeric zone: "+08", "+0545").
+	csvTimestampRegex = regexp.MustCompile(`^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}(?:\.\d+)?(?: (?:[A-Z]{2,5}|[+-]\d{2}(?:\d{2})?))?$`)
 
 	// logPatterns define various PostgreSQL log format patterns
 	logPatterns = []*regexp.Regexp{

@@ -1,0 +1,24 @@
+2026-12-07 01:40:47.656 UTC [129] 00000: db=,user=,app=,client= LOG:  starting PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-07 01:40:47.656 UTC [129] 00000: db=,user=,app=,client= LOG:  listening on IPv4 address "0.0.0.0", port 5499
+2026-12-07 01:40:47.663 UTC [129] 00000: db=,user=,app=,client= LOG:  listening on Unix socket "/tmp/.s.PGSQL.5499"
+2026-12-07 01:40:47.671 UTC [132] 00000: db=,user=,app=,client= LOG:  database system was interrupted; last known up at 2026-12-07 01:31:21 UTC
+2026-12-07 01:40:47.751 UTC [132] 00000: db=,user=,app=,client= LOG:  restored log file "00000003.history" from archive
+2026-12-07 01:40:47.757 UTC [132] 00000: db=,user=,app=,client= LOG:  restored log file "00000004.history" from archive
+2026-12-07 01:40:47.764 UTC [132] 00000: db=,user=,app=,client= LOG:  starting backup recovery with redo LSN 0/3D000028, checkpoint LSN 0/3D000080, on timeline ID 2
+2026-12-07 01:40:47.770 UTC [132] 00000: db=,user=,app=,client= LOG:  restored log file "00000004.history" from archive
+2026-12-07 01:40:48.085 UTC [132] 00000: db=,user=,app=,client= LOG:  restored log file "00000002000000000000003D" from archive
+2026-12-07 01:40:48.115 UTC [132] 00000: db=,user=,app=,client= LOG:  starting point-in-time recovery to 2026-12-07 01:33:50+00
+2026-12-07 01:40:48.123 UTC [132] 00000: db=,user=,app=,client= LOG:  restored log file "00000002.history" from archive
+2026-12-07 01:40:48.135 UTC [132] 00000: db=,user=,app=,client= LOG:  restored log file "00000003.history" from archive
+2026-12-07 01:40:48.148 UTC [132] 00000: db=,user=,app=,client= LOG:  redo starts at 0/3D000028
+2026-12-07 01:40:48.156 UTC [132] 00000: db=,user=,app=,client= LOG:  restored log file "00000002000000000000003E" from archive
+2026-12-07 01:40:48.195 UTC [132] 00000: db=,user=,app=,client= LOG:  completed backup recovery with redo LSN 0/3D000028 and end LSN 0/3D003EF8
+2026-12-07 01:40:48.195 UTC [132] 00000: db=,user=,app=,client= LOG:  consistent recovery state reached at 0/3D003EF8
+2026-12-07 01:40:48.195 UTC [129] 00000: db=,user=,app=,client= LOG:  database system is ready to accept read-only connections
+2026-12-07 01:40:48.417 UTC [132] 00000: db=,user=,app=,client= LOG:  redo done at 0/3E069250 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.26 s
+2026-12-07 01:40:48.417 UTC [132] 00000: db=,user=,app=,client= LOG:  last completed transaction was at log time 2026-12-07 01:31:50.592293+00
+2026-12-07 01:40:48.417 UTC [132] XX000: db=,user=,app=,client= FATAL:  recovery ended before configured recovery target was reached
+2026-12-07 01:40:48.419 UTC [129] 00000: db=,user=,app=,client= LOG:  startup process (PID 132) exited with exit code 1
+2026-12-07 01:40:48.419 UTC [129] 00000: db=,user=,app=,client= LOG:  terminating any other active server processes
+2026-12-07 01:40:48.419 UTC [129] 00000: db=,user=,app=,client= LOG:  shutting down due to startup process failure
+2026-12-07 01:40:48.421 UTC [129] 00000: db=,user=,app=,client= LOG:  database system is shut down

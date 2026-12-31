@@ -1152,7 +1152,8 @@
     "panic_count": 0,
     "warning_count": 9,
     "log_count": 374,
-    "utc_offset_minutes": 0
+    "utc_offset_minutes": 0,
+    "timezone": "UTC"
   },
   "top_events": [
     {

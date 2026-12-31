@@ -62,7 +62,7 @@
         "cumulated_duration": "3.3s"
       }
     },
-    "peak_concurrent_sessions": 2,
+    "peak_concurrent_sessions": 1,
     "peak_concurrent_timestamp": "2026-04-20 09:00:00",
     "connections": [
       "2026-04-20 09:00:00"
@@ -75,15 +75,6 @@
         "u": 1,
         "db": 1,
         "h": 1
-      },
-      {
-        "s": "2026-04-20T09:00:00",
-        "e": "2026-04-20T09:00:03",
-        "d": 3300,
-        "u": 0,
-        "db": 0,
-        "h": 0,
-        "orphan": true
       }
     ],
     "session_users": [
@@ -187,7 +178,8 @@
     "panic_count": 0,
     "warning_count": 0,
     "log_count": 4,
-    "utc_offset_minutes": 0
+    "utc_offset_minutes": 0,
+    "timezone": "UTC"
   },
   "top_events": [
     {
@@ -198,6 +190,13 @@
       "example": "[4-1] db=appdb,user=app,app=psql,client=10.0.0.80 ERROR:  permission denied for table audit_logs",
       "timestamps": [
         1776675602300
+      ],
+      "triggering_queries": [
+        {
+          "id": "se-tnsEye",
+          "normalized_query": "select * from audit_logs limit ?",
+          "count": 1
+        }
       ]
     }
   ],

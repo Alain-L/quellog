@@ -2,10 +2,10 @@
 // Uses uPlot library for interactive time-series charts
 
 import { safeMax, safeMin, fmt } from './utils.js';
-import { fmtBytesFull, fmtBytesPrecise, fmtBytesShort, parseSizeToBytes } from './format.js';
+import { fmtAxisMB, fmtBytesFull, fmtBytesPrecise, fmtBytesShort, parseSizeToBytes } from './format.js';
 import {
     binTimestamps, binDurations, binCombinedData, binTempFilesData,
-    binConcurrentSessions, binCheckpointsByType
+    binConcurrentSessions, binCheckpointsByType, spanOfPeriod
 } from './binning.js';
 import { charts, chartIntervalMap, defaultInterval } from './state.js';
 
@@ -159,8 +159,7 @@ export function createCheckpointChart(containerId, data, options = {}) {
         other: (data.types?.other || []).map(t => new Date(t).getTime() / 1000).filter(t => !isNaN(t))
     };
 
-    const minT = allTimes[0];
-    const maxT = allTimes[allTimes.length - 1];
+    const [minT, maxT] = periodSpan(allTimes[0], allTimes[allTimes.length - 1]);
     const interval = options.interval !== undefined ? options.interval : (chartIntervalMap.get(containerId) ?? defaultInterval);
 
     // Initial binning
@@ -454,10 +453,11 @@ export function createWALDistanceChart(containerId, data, options = {}) {
             {
                 stroke: '#888',
                 grid: { stroke: '#8881' },
-                size: 30,
+                // Wide enough for the decimals of a day with little WAL.
+                size: (u, vals) => Math.max(30, 8 * Math.max(0, ...(vals || []).map(v => String(v).length)) + 10),
                 ticks: { show: false },
                 gap: 2,
-                values: (u, vals) => vals.map(v => v >= 1024 ? (v/1024).toFixed(0) + 'G' : v.toFixed(0))
+                values: (u, vals) => vals.map(fmtAxisMB)
             }
         ],
         series: [
@@ -473,6 +473,12 @@ export function createWALDistanceChart(containerId, data, options = {}) {
                 const ctx = u.ctx;
                 const xd = u.data[0];
                 const dist = u.data[1];
+                // Keep the bars in the plot: the first one, centred on its
+                // edge, used to cover the Y axis labels ("100" read "10").
+                ctx.save();
+                ctx.beginPath();
+                ctx.rect(u.bbox.left, u.bbox.top, u.bbox.width, u.bbox.height);
+                ctx.clip();
                 const barW = Math.max(4, (u.bbox.width / xd.length) * 0.6);
                 const radius = Math.min(3, barW / 3);
                 const y0 = u.valToPos(0, 'y', true);
@@ -519,6 +525,7 @@ export function createWALDistanceChart(containerId, data, options = {}) {
                     ctx.closePath();
                     ctx.fill();
                 }
+                ctx.restore();
             }]
         }
     };
@@ -527,9 +534,9 @@ export function createWALDistanceChart(containerId, data, options = {}) {
     charts.set(containerId, chart);
     bindDblclickReset(chart, () => resetChartZoom(containerId));
 
-    const minT = xData[0];
-    const maxT = xData[xData.length - 1];
+    const [minT, maxT] = periodSpan(xData[0], xData[xData.length - 1]);
     chart._originalXRange = [minT, maxT];
+    if (window.QL_PERIOD) chart.setScale('x', { min: minT, max: maxT });
 
     const resizeObserver = new ResizeObserver(() => {
         if (container.clientWidth > 0) {
@@ -749,6 +756,12 @@ function makeBarChart({
     return chart;
 }
 
+// periodSpan is a chart's time span: the period on screen when a split
+// report sets one (window.QL_PERIOD), see spanOfPeriod.
+function periodSpan(minT, maxT) {
+    return spanOfPeriod(minT, maxT, window.QL_PERIOD);
+}
+
 // Create interactive time chart with uPlot
 export function createTimeChart(containerId, timestamps, options = {}) {
     const container = document.getElementById(containerId);
@@ -760,8 +773,7 @@ export function createTimeChart(containerId, timestamps, options = {}) {
     const times = timestamps.map(t => new Date(t).getTime() / 1000).filter(t => !isNaN(t)).sort((a, b) => a - b);
     if (times.length === 0) return null;
 
-    const minT = times[0];
-    const maxT = times[times.length - 1];
+    const [minT, maxT] = periodSpan(times[0], times[times.length - 1]);
     const interval = options.interval !== undefined ? options.interval : (chartIntervalMap.get(containerId) ?? defaultInterval);
 
     // Initial binning
@@ -821,8 +833,7 @@ export function createDurationChart(containerId, executions, options = {}) {
     const sorted = [...executions].sort((a, b) => a.t - b.t);
     if (sorted.length === 0) return null;
 
-    const minT = sorted[0].t;
-    const maxT = sorted[sorted.length - 1].t;
+    const [minT, maxT] = periodSpan(sorted[0].t, sorted[sorted.length - 1].t);
     const interval = options.interval !== undefined ? options.interval : (chartIntervalMap.get(containerId) ?? defaultInterval);
 
     // Initial binning (sums durations in seconds)
@@ -1107,8 +1118,7 @@ export function createCombinedSQLChart(containerId, rawData, options = {}) {
 
     clearPreviousChart(containerId, container);
 
-    const minT = times[0];
-    const maxT = times[times.length - 1];
+    const [minT, maxT] = periodSpan(times[0], times[times.length - 1]);
     const interval = options.interval !== undefined ? options.interval : (chartIntervalMap.get(containerId) ?? defaultInterval);
 
     // Initial binning
@@ -1317,12 +1327,14 @@ export function createConcurrentChart(containerId, sessions, options = {}) {
     events.sort((a, b) => a.time - b.time || b.delta - a.delta);
 
     // Find time range
-    const minT = events[0].time / 1000;
-    const maxT = events[events.length - 1].time / 1000;
+    const [minT, maxT] = periodSpan(events[0].time / 1000, events[events.length - 1].time / 1000);
     const interval = options.interval !== undefined ? options.interval : (chartIntervalMap.get(containerId) ?? defaultInterval);
 
     // Initial binning
-    const { xData, yData, yPre, median } = binConcurrentSessions(events, minT, maxT, interval);
+    // A period wider than the log (the day still running) stays empty past it.
+    const dataEnd = options.logEnd ? new Date(options.logEnd).getTime() / 1000 + 1 || Infinity : Infinity;
+    const rebinSessions = (ev, a, b, i) => binConcurrentSessions(ev, a, b, i, dataEnd);
+    const { xData, yData, yPre, median } = rebinSessions(events, minT, maxT, interval);
 
     // Resolve CSS variable to actual color for canvas
     const resolveColor = (c) => {
@@ -1362,7 +1374,7 @@ export function createConcurrentChart(containerId, sessions, options = {}) {
         enableSelect: false,
         rebinProp: '_events',
         rebinValue: events,
-        rebinFn: binConcurrentSessions,
+        rebinFn: rebinSessions,
         minT, maxT, interval, median,
     });
 }
@@ -1382,8 +1394,7 @@ export function createCombinedTempFilesChart(containerId, events, options = {}) 
 
     clearPreviousChart(containerId, container);
 
-    const minT = parsedEvents[0].ts;
-    const maxT = parsedEvents[parsedEvents.length - 1].ts;
+    const [minT, maxT] = periodSpan(parsedEvents[0].ts, parsedEvents[parsedEvents.length - 1].ts);
     const interval = options.interval !== undefined ? options.interval : (chartIntervalMap.get(containerId) ?? defaultInterval);
 
     // Initial binning
@@ -2404,7 +2415,7 @@ export function createTimeChartLarge(container, timestamps, options = {}) {
     const times = timestamps.map(t => new Date(t).getTime() / 1000).filter(t => !isNaN(t)).sort((a, b) => a - b);
     if (times.length === 0) return null;
 
-    const minT = times[0], maxT = times[times.length - 1];
+    const [minT, maxT] = periodSpan(times[0], times[times.length - 1]);
     const interval = options.interval !== undefined ? options.interval : modalInterval;
 
     // Initial binning
@@ -2449,8 +2460,7 @@ export function createDurationChartLarge(container, executions, options = {}) {
     if (!executions?.length) return null;
 
     const sorted = [...executions].sort((a, b) => a.t - b.t);
-    const minT = sorted[0].t;
-    const maxT = sorted[sorted.length - 1].t;
+    const [minT, maxT] = periodSpan(sorted[0].t, sorted[sorted.length - 1].t);
     const interval = options.interval ?? 0;
     const height = options.height || 350;
 
@@ -2538,8 +2548,7 @@ export function createCombinedSQLChartLarge(container, rawData, options = {}) {
     if (!rawData?.times?.length) return null;
 
     const { times, executions } = rawData;
-    const minT = times[0];
-    const maxT = times[times.length - 1];
+    const [minT, maxT] = periodSpan(times[0], times[times.length - 1]);
     const interval = options.interval ?? 0;
     const height = options.height || 350;
 
@@ -2641,8 +2650,7 @@ export function createCombinedTempFilesChartLarge(container, events, options = {
 
     if (parsedEvents.length === 0) return null;
 
-    const minT = parsedEvents[0].ts;
-    const maxT = parsedEvents[parsedEvents.length - 1].ts;
+    const [minT, maxT] = periodSpan(parsedEvents[0].ts, parsedEvents[parsedEvents.length - 1].ts);
     const interval = options.interval !== undefined ? options.interval : 0;
 
     const { xData, countData, sizeData: y2Data, medianCount } = binTempFilesData(parsedEvents, minT, maxT, interval);
@@ -2775,12 +2783,14 @@ export function createConcurrentChartLarge(container, sessions, options = {}) {
 
     events.sort((a, b) => a.time - b.time || b.delta - a.delta);
 
-    const minT = events[0].time / 1000;
-    const maxT = events[events.length - 1].time / 1000;
+    const [minT, maxT] = periodSpan(events[0].time / 1000, events[events.length - 1].time / 1000);
     const interval = options.interval !== undefined ? options.interval : modalInterval;
 
     // Initial binning
-    const { xData, yData, yPre, median } = binConcurrentSessions(events, minT, maxT, interval);
+    // A period wider than the log (the day still running) stays empty past it.
+    const dataEnd = options.logEnd ? new Date(options.logEnd).getTime() / 1000 + 1 || Infinity : Infinity;
+    const rebinSessions = (ev, a, b, i) => binConcurrentSessions(ev, a, b, i, dataEnd);
+    const { xData, yData, yPre, median } = rebinSessions(events, minT, maxT, interval);
 
     // Resolve CSS variable to actual color for canvas
     const resolveColor = (c) => {
@@ -2817,7 +2827,7 @@ export function createConcurrentChartLarge(container, sessions, options = {}) {
         enableSelect: true,
         rebinProp: '_events',
         rebinValue: events,
-        rebinFn: binConcurrentSessions,
+        rebinFn: rebinSessions,
         minT, maxT, interval, median,
     });
 
@@ -2851,8 +2861,7 @@ export function createCheckpointChartLarge(container, data, options = {}) {
         other: (data.types?.other || []).map(t => new Date(t).getTime() / 1000).filter(t => !isNaN(t))
     };
 
-    const minT = allTimes[0];
-    const maxT = allTimes[allTimes.length - 1];
+    const [minT, maxT] = periodSpan(allTimes[0], allTimes[allTimes.length - 1]);
     const interval = options.interval !== undefined ? options.interval : modalInterval;
 
     // Initial binning

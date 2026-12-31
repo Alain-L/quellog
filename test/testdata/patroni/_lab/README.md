@@ -1,7 +1,7 @@
 # ptlab - Patroni test lab for quellog fixtures
 
 Reproduces the 5 Patroni saga runs (A/B/C/D/E) used as real-log fixtures for quellog's
-Patroni report. Built and run on `dalibo-pc` (Debian 13, Podman 5.4.2, docker-compatible
+Patroni report. Built and run on `labhost` (Debian 13, Podman 5.4.2, docker-compatible
 CLI aliased to `docker`).
 
 ## Images
@@ -111,10 +111,10 @@ write each run's `MANIFEST.md` in the fixtures directory.
 ## Re-running
 
 ```
-ssh dalibo-pc
+ssh labhost
 bash ~/ptlab/scripts/saga_a.sh   # ... _b / _c / _d / _e
 bash ~/ptlab/scripts/collect_run.sh <run> ~/ptlab/collected/<run>   # gathers logs + manifests
-scp -r dalibo-pc:~/ptlab/collected/<run>/* <local-fixtures>/<RUN-DIR>/
+scp -r labhost:~/ptlab/collected/<run>/* <local-fixtures>/<RUN-DIR>/
 # then, per run:
 docker rm -f ptlab-<run>-pg1 ptlab-<run>-pg2 ptlab-<run>-pg3 \
              ptlab-<run>-etcd1 ptlab-<run>-etcd2 ptlab-<run>-etcd3
@@ -122,4 +122,4 @@ docker network rm ptlab-<run>-dcs ptlab-<run>-repl
 ```
 
 Images (`localhost/ptlab-patroni:4.1.5-pg17`, `localhost/ptlab-patroni:3.3.11-pg17`)
-are kept on dalibo-pc so re-running does not require rebuilding.
+are kept on labhost so re-running does not require rebuilding.

@@ -22,6 +22,16 @@ SUMMARY
   Throughput                : 3.45 entries/s
 ```
 
+## Continuous monitoring
+
+```bash
+quellog /var/log/postgresql/*.log --follow --last 10d --split 1d --html -o /var/www/html/quellog.html
+```
+
+quellog stays running, reads what changed in the logs every 30 seconds and rewrites a single HTML file, a dashboard of the last 10 days that reloads itself. There is nothing else to install: any web server can serve the file, or it can be opened on the machine that writes it. Running it as a service is covered in [Continuous Monitoring](https://alain-l.github.io/quellog/howtos/continuous-monitoring/).
+
+![Day-by-day dashboard written by quellog --follow](docs/img/follow-dashboard.png)
+
 ## Features
 
 - **Multi-format** -- stderr, CSV, JSON, syslog + cloud providers (AWS RDS, Cloud SQL, Azure, CNPG)
@@ -36,7 +46,7 @@ SUMMARY
 - **Connections** -- session durations, concurrent sessions, pre-log/in-log breakdown
 - **Filtering** -- by time range, database, user, application
 - **Export** -- JSON, YAML, Markdown, standalone HTML with click-to-detail modals
-- **Follow mode** -- real-time monitoring with periodic refresh
+- **Follow mode** -- real-time monitoring: one command keeps an HTML dashboard of the last days up to date, day by day, reloading itself
 
 ## Installation
 

@@ -1,0 +1,416 @@
+{"asctime": "2026-12-07 01:11:06,365", "levelname": "INFO", "message": "Using default value thread_stack_size = 524288"}
+{"asctime": "2026-12-07 01:11:06,371", "levelname": "INFO", "message": "Patroni global thread_pool_size = 5"}
+{"asctime": "2026-12-07 01:11:06,450", "levelname": "INFO", "message": "Selected new etcd server http://10.89.50.13:2379"}
+{"asctime": "2026-12-07 01:11:06,456", "levelname": "INFO", "message": "No PostgreSQL configuration items changed, nothing to reload."}
+{"asctime": "2026-12-07 01:11:06,457", "levelname": "INFO", "message": "REST API thread_pool_size = 5"}
+{"asctime": "2026-12-07 01:11:06,506", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:11:06,586", "levelname": "INFO", "message": "trying to bootstrap from leader 'pg1'"}
+{"asctime": "2026-12-07 01:11:11,754", "levelname": "INFO", "message": "replica has been created using pgbackrest"}
+{"asctime": "2026-12-07 01:11:11,755", "levelname": "INFO", "message": "bootstrapped from leader 'pg1'"}
+{"asctime": "2026-12-07 01:11:12,032", "levelname": "INFO", "message": "postmaster pid=31"}
+{"asctime": "2026-12-07 01:11:13,063", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:11:13,063", "levelname": "INFO", "message": "establishing a new patroni heartbeat connection to postgres"}
+{"asctime": "2026-12-07 01:11:13,217", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:11:13,834", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:11:15,062", "levelname": "INFO", "message": "establishing a new patroni restapi connection to postgres"}
+{"asctime": "2026-12-07 01:11:23,884", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:11:33,882", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:11:43,893", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:11:53,885", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:12:04,334", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:12:14,338", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:12:24,334", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:12:34,334", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:12:43,890", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:12:53,882", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:13:03,887", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:13:13,886", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:13:23,885", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:13:33,888", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:13:43,882", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:13:53,894", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:14:03,887", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:14:13,882", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:14:23,888", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:14:33,901", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:14:43,895", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:14:53,886", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:15:03,891", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:15:13,902", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:15:23,899", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:15:33,886", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:15:43,888", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:15:53,896", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:16:03,894", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:16:13,930", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:16:23,891", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:16:33,885", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:16:43,900", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:16:53,902", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:17:03,889", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:17:13,904", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:17:23,881", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:17:33,899", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:17:43,900", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:17:53,885", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:18:03,894", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:18:13,897", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:18:23,888", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:18:33,888", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:18:43,884", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:18:50,905", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:18:50,908", "levelname": "INFO", "message": "Changed shared_preload_libraries from '' to 'auto_explain' (restart might be required)"}
+{"asctime": "2026-12-07 01:18:50,908", "levelname": "INFO", "message": "Changed auto_explain.log_min_duration from 'None' to '250ms'"}
+{"asctime": "2026-12-07 01:18:50,908", "levelname": "INFO", "message": "Changed auto_explain.log_analyze from 'None' to 'on'"}
+{"asctime": "2026-12-07 01:18:50,908", "levelname": "INFO", "message": "Changed auto_explain.log_format from 'None' to 'text'"}
+{"asctime": "2026-12-07 01:18:50,909", "levelname": "INFO", "message": "Reloading PostgreSQL configuration."}
+{"asctime": "2026-12-07 01:18:52,023", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:19:00,997", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:19:06,129", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:19:08,449", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:19:09,656", "levelname": "INFO", "message": "closed patroni connections to postgres"}
+{"asctime": "2026-12-07 01:19:09,764", "levelname": "INFO", "message": "establishing a new patroni heartbeat connection to postgres"}
+{"asctime": "2026-12-07 01:19:09,928", "levelname": "INFO", "message": "postmaster pid=121"}
+{"asctime": "2026-12-07 01:19:10,962", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:19:10,962", "levelname": "INFO", "message": "establishing a new patroni heartbeat connection to postgres"}
+{"asctime": "2026-12-07 01:19:11,062", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:19:11,353", "levelname": "INFO", "message": "establishing a new patroni restapi connection to postgres"}
+{"asctime": "2026-12-07 01:19:16,082", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:19:26,126", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:19:36,137", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:19:46,582", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:19:56,582", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:20:06,582", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:20:16,583", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:20:26,134", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:20:36,132", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:20:46,132", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:20:56,176", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:21:06,129", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:21:16,173", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:21:26,130", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:21:36,126", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:21:46,128", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:21:56,134", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:22:06,129", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:22:16,128", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:22:26,120", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:22:36,129", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:22:46,121", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:22:56,126", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:23:06,121", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:23:16,125", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:23:26,141", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:23:39,205", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:23:39,253", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:23:46,123", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:23:56,134", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:24:06,121", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:24:16,122", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:24:26,134", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:24:36,126", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:24:46,124", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:24:56,130", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:25:06,126", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:25:16,125", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:25:26,140", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:25:36,132", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:25:46,122", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:25:56,131", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:26:06,124", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:26:16,170", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:26:20,656", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:26:20,660", "levelname": "INFO", "message": "Changed auto_explain.log_format from 'text' to 'json'"}
+{"asctime": "2026-12-07 01:26:20,661", "levelname": "INFO", "message": "Reloading PostgreSQL configuration."}
+{"asctime": "2026-12-07 01:26:21,760", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:26:30,744", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:26:40,750", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:26:50,740", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:27:00,765", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:27:10,758", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:27:20,743", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:27:30,752", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:27:40,746", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:27:50,755", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:28:00,743", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:28:10,754", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:28:20,749", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:28:30,751", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:28:40,747", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:28:50,749", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:28:51,650", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:28:52,997", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:28:53,002", "levelname": "INFO", "message": "Got response from pg2 http://10.89.50.22:8008/patroni: {\"state\": \"running\", \"postmaster_start_time\": \"2026-12-07 01:19:07.425159+00:00\", \"role\": \"replica\", \"server_version\": 170012, \"xlog\": {\"received_location\": 939524256, \"replayed_location\": 939524256, \"replayed_timestamp\": \"2026-12-07 01:28:50.577647+00:00\", \"paused\": false}, \"timeline\": 1, \"replication_state\": \"in archive recovery\", \"cluster_unlocked\": true, \"dcs_last_seen\": 1796606932, \"database_system_identifier\": \"7716363364255993892\", \"patroni\": {\"version\": \"4.1.5\", \"scope\": \"shop\", \"name\": \"pg2\"}}"}
+{"asctime": "2026-12-07 01:28:53,002", "levelname": "INFO", "message": "switchover: to pg2, i am pg3"}
+{"asctime": "2026-12-07 01:28:55,010", "levelname": "INFO", "message": "Local timeline=1 lsn=0/380000A0"}
+{"asctime": "2026-12-07 01:28:55,021", "levelname": "INFO", "message": "primary_timeline=2"}
+{"asctime": "2026-12-07 01:28:55,021", "levelname": "INFO", "message": "primary: history=1\t0/380000A0\tno recovery target specified"}
+{"asctime": "2026-12-07 01:28:55,074", "levelname": "INFO", "message": "following a different leader because i am not the healthiest node"}
+{"asctime": "2026-12-07 01:28:55,074", "levelname": "INFO", "message": "Lock owner: pg2; I am pg3"}
+{"asctime": "2026-12-07 01:28:55,078", "levelname": "INFO", "message": "Local timeline=1 lsn=0/380000A0"}
+{"asctime": "2026-12-07 01:28:55,088", "levelname": "INFO", "message": "primary_timeline=2"}
+{"asctime": "2026-12-07 01:28:55,089", "levelname": "INFO", "message": "primary: history=1\t0/380000A0\tno recovery target specified"}
+{"asctime": "2026-12-07 01:28:55,101", "levelname": "INFO", "message": "Local timeline=1 lsn=0/380000A0"}
+{"asctime": "2026-12-07 01:28:55,110", "levelname": "INFO", "message": "primary_timeline=2"}
+{"asctime": "2026-12-07 01:28:55,111", "levelname": "INFO", "message": "primary: history=1\t0/380000A0\tno recovery target specified"}
+{"asctime": "2026-12-07 01:28:55,158", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:29:04,582", "levelname": "INFO", "message": "Lock owner: pg2; I am pg3"}
+{"asctime": "2026-12-07 01:29:04,590", "levelname": "INFO", "message": "Local timeline=2 lsn=0/389DF0F8"}
+{"asctime": "2026-12-07 01:29:04,600", "levelname": "INFO", "message": "primary_timeline=2"}
+{"asctime": "2026-12-07 01:29:04,687", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:29:14,683", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:29:24,680", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:29:34,677", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:29:44,678", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:29:54,680", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:30:04,676", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:30:14,678", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:30:24,676", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:30:34,678", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:30:44,683", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:30:54,680", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:31:04,694", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:31:14,683", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:31:24,765", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:31:34,677", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:31:44,679", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:31:54,679", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:32:04,678", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:32:14,674", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:32:24,684", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:32:34,679", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:32:44,680", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:32:54,676", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:33:04,687", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:33:14,687", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:33:24,680", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:33:34,673", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:33:44,693", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:33:54,680", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:34:04,630", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:34:14,625", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:34:24,626", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:34:34,630", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:34:44,631", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:34:54,684", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:35:04,626", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:35:15,181", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:35:15,430", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:35:24,674", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:35:34,684", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:35:44,681", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:35:54,676", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:36:04,686", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:36:14,672", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:36:25,221", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:36:35,126", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg2)"}
+{"asctime": "2026-12-07 01:36:44,872", "levelname": "INFO", "message": "Got response from pg1 http://10.89.50.21:8008/patroni: {\"state\": \"running\", \"postmaster_start_time\": \"2026-12-07 01:28:55.325408+00:00\", \"role\": \"replica\", \"server_version\": 170012, \"xlog\": {\"received_location\": 1163803856, \"replayed_location\": 1163803856, \"replayed_timestamp\": \"2026-12-07 01:36:17.784326+00:00\", \"paused\": false}, \"timeline\": 2, \"replication_state\": \"in archive recovery\", \"cluster_unlocked\": true, \"dcs_last_seen\": 1796607404, \"database_system_identifier\": \"7716363364255993892\", \"patroni\": {\"version\": \"4.1.5\", \"scope\": \"shop\", \"name\": \"pg1\"}}"}
+{"asctime": "2026-12-07 01:36:46,870", "levelname": "WARNING", "message": "Request failed to pg2: GET http://10.89.50.22:8008/patroni (HTTPConnectionPool(host='10.89.50.22', port=8008): Max retries exceeded with url: /patroni (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.22', port=8008) at 0x7f73c14d62c0>, 'Connection to 10.89.50.22 timed out. (connect timeout=2)')))"}
+{"asctime": "2026-12-07 01:36:46,969", "levelname": "INFO", "message": "Could not take out TTL lock"}
+{"asctime": "2026-12-07 01:36:46,969", "levelname": "ERROR", "message": "watchprefix failed: ProtocolError('Response ended prematurely')"}
+{"asctime": "2026-12-07 01:36:46,976", "levelname": "INFO", "message": "following new leader after trying and failing to obtain lock"}
+{"asctime": "2026-12-07 01:36:46,977", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:36:46,980", "levelname": "INFO", "message": "Local timeline=2 lsn=0/455E3CD0"}
+{"asctime": "2026-12-07 01:36:47,030", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:36:48,116", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:36:48,119", "levelname": "INFO", "message": "Local timeline=3 lsn=0/455E4DF8"}
+{"asctime": "2026-12-07 01:36:48,215", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:36:48,330", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:36:48,333", "levelname": "INFO", "message": "Local timeline=3 lsn=0/455E4F78"}
+{"asctime": "2026-12-07 01:36:48,343", "levelname": "INFO", "message": "primary_timeline=3"}
+{"asctime": "2026-12-07 01:36:48,436", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:36:58,417", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:37:08,420", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:37:18,420", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:37:28,428", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:37:38,831", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:37:42,171", "levelname": "ERROR", "message": "Request to server http://10.89.50.13:2379 failed: ReadTimeoutError(\"HTTPConnectionPool(host='10.89.50.13', port=2379): Read timed out. (read timeout=3.333199431266015)\")"}
+{"asctime": "2026-12-07 01:37:42,171", "levelname": "INFO", "message": "Reconnection allowed, looking for another server."}
+{"asctime": "2026-12-07 01:37:42,171", "levelname": "INFO", "message": "Retrying on http://10.89.50.12:2379"}
+{"asctime": "2026-12-07 01:37:43,840", "levelname": "ERROR", "message": "Request to server http://10.89.50.12:2379 failed: MaxRetryError(\"HTTPConnectionPool(host='10.89.50.12', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.12', port=2379) at 0x7f73c14de7b0>, 'Connection to 10.89.50.12 timed out. (connect timeout=1.6666666666666667)'))\")"}
+{"asctime": "2026-12-07 01:37:43,840", "levelname": "INFO", "message": "Reconnection allowed, looking for another server."}
+{"asctime": "2026-12-07 01:37:43,840", "levelname": "INFO", "message": "Retrying on http://10.89.50.11:2379"}
+{"asctime": "2026-12-07 01:37:45,509", "levelname": "ERROR", "message": "Request to server http://10.89.50.11:2379 failed: MaxRetryError(\"HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f73c1581260>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.6666666666666667)'))\")"}
+{"asctime": "2026-12-07 01:37:45,509", "levelname": "INFO", "message": "Reconnection allowed, looking for another server."}
+{"asctime": "2026-12-07 01:37:47,177", "levelname": "ERROR", "message": "Failed to get list of machines from http://10.89.50.11:2379/v3: MaxRetryError(\"HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f73c1581590>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.6666666666666667)'))\")"}
+{"asctime": "2026-12-07 01:37:48,834", "levelname": "ERROR", "message": "Request to server http://10.89.50.13:2379 failed: ReadTimeoutError(\"HTTPConnectionPool(host='10.89.50.13', port=2379): Read timed out. (read timeout=1.0034844370093197)\")"}
+{"asctime": "2026-12-07 01:37:48,834", "levelname": "INFO", "message": "Reconnection allowed, looking for another server."}
+{"asctime": "2026-12-07 01:37:50,504", "levelname": "ERROR", "message": "Failed to get list of machines from http://10.89.50.11:2379/v3: MaxRetryError(\"HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f73c1581bf0>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.6666666666666667)'))\")"}
+{"asctime": "2026-12-07 01:37:50,505", "levelname": "ERROR", "message": "", "exc_info": "Traceback (most recent call last):\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 569, in handle_etcd_exceptions\n    retval = func(self, *args, **kwargs)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 951, in touch_member\n    self.refresh_lease()\n    ~~~~~~~~~~~~~~~~~~^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 833, in refresh_lease\n    return self.retry(self._do_refresh_lease)\n           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 553, in retry\n    return retry(method, *args, **kwargs)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/utils.py\", line 763, in __call__\n    return func(*args, **kwargs)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 821, in _do_refresh_lease\n    if self._lease and not self._client.lease_keepalive(self._lease, retry=retry):\n                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 218, in wrapper\n    return self.handle_auth_errors(func, *args, **kwargs)\n           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 431, in handle_auth_errors\n    return func(self, *args, retry=retry, **kwargs)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 468, in lease_keepalive\n    return self.call_rpc('/lease/keepalive', {'ID': ID}, retry).get('result', {}).get('TTL')\n           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 748, in call_rpc\n    ret = super(PatroniEtcd3Client, self).call_rpc(method, fields, retry)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 376, in call_rpc\n    return self.api_execute(self.version_prefix + method, self._MPOST, fields)\n           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 353, in api_execute\n    raise ex\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 335, in api_execute\n    return self._do_http_request(retry, machines_cache, request_executor, method, path, **kwargs)\n           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 305, in _do_http_request\n    raise etcd.EtcdConnectionFailed('No more machines in the cluster')\netcd.EtcdConnectionFailed: No more machines in the cluster"}
+{"asctime": "2026-12-07 01:37:50,506", "levelname": "ERROR", "message": "watchprefix failed: ProtocolError('Response ended prematurely')"}
+{"asctime": "2026-12-07 01:37:50,508", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:37:50,509", "levelname": "WARNING", "message": "Loop time exceeded, rescheduling immediately."}
+{"asctime": "2026-12-07 01:37:52,177", "levelname": "ERROR", "message": "Failed to get list of machines from http://10.89.50.11:2379/v3: MaxRetryError(\"HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f73c18e7570>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.6666666666666667)'))\")"}
+{"asctime": "2026-12-07 01:37:52,223", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:37:55,561", "levelname": "ERROR", "message": "Request to server http://10.89.50.13:2379 failed: ReadTimeoutError(\"HTTPConnectionPool(host='10.89.50.13', port=2379): Read timed out. (read timeout=3.3331624132891498)\")"}
+{"asctime": "2026-12-07 01:37:55,561", "levelname": "INFO", "message": "Reconnection allowed, looking for another server."}
+{"asctime": "2026-12-07 01:37:55,561", "levelname": "INFO", "message": "Retrying on http://10.89.50.11:2379"}
+{"asctime": "2026-12-07 01:37:57,231", "levelname": "ERROR", "message": "Request to server http://10.89.50.11:2379 failed: MaxRetryError(\"HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f73c1580e20>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.6666666666666667)'))\")"}
+{"asctime": "2026-12-07 01:37:57,231", "levelname": "INFO", "message": "Reconnection allowed, looking for another server."}
+{"asctime": "2026-12-07 01:37:57,231", "levelname": "INFO", "message": "Retrying on http://10.89.50.12:2379"}
+{"asctime": "2026-12-07 01:37:58,900", "levelname": "ERROR", "message": "Request to server http://10.89.50.12:2379 failed: MaxRetryError(\"HTTPConnectionPool(host='10.89.50.12', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.12', port=2379) at 0x7f73c1581370>, 'Connection to 10.89.50.12 timed out. (connect timeout=1.6666666666666667)'))\")"}
+{"asctime": "2026-12-07 01:37:58,900", "levelname": "INFO", "message": "Reconnection allowed, looking for another server."}
+{"asctime": "2026-12-07 01:38:00,570", "levelname": "ERROR", "message": "Failed to get list of machines from http://10.89.50.11:2379/v3: MaxRetryError(\"HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f73c1581ae0>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.6666666666666667)'))\")"}
+{"asctime": "2026-12-07 01:38:00,572", "levelname": "ERROR", "message": "", "exc_info": "Traceback (most recent call last):\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 569, in handle_etcd_exceptions\n    retval = func(self, *args, **kwargs)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 951, in touch_member\n    self.refresh_lease()\n    ~~~~~~~~~~~~~~~~~~^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 833, in refresh_lease\n    return self.retry(self._do_refresh_lease)\n           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 553, in retry\n    return retry(method, *args, **kwargs)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/utils.py\", line 763, in __call__\n    return func(*args, **kwargs)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 821, in _do_refresh_lease\n    if self._lease and not self._client.lease_keepalive(self._lease, retry=retry):\n                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 218, in wrapper\n    return self.handle_auth_errors(func, *args, **kwargs)\n           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 431, in handle_auth_errors\n    return func(self, *args, retry=retry, **kwargs)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 468, in lease_keepalive\n    return self.call_rpc('/lease/keepalive', {'ID': ID}, retry).get('result', {}).get('TTL')\n           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 748, in call_rpc\n    ret = super(PatroniEtcd3Client, self).call_rpc(method, fields, retry)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 376, in call_rpc\n    return self.api_execute(self.version_prefix + method, self._MPOST, fields)\n           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 353, in api_execute\n    raise ex\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 335, in api_execute\n    return self._do_http_request(retry, machines_cache, request_executor, method, path, **kwargs)\n           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 305, in _do_http_request\n    raise etcd.EtcdConnectionFailed('No more machines in the cluster')\netcd.EtcdConnectionFailed: No more machines in the cluster"}
+{"asctime": "2026-12-07 01:38:00,573", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:38:00,573", "levelname": "ERROR", "message": "watchprefix failed: ProtocolError('Response ended prematurely')"}
+{"asctime": "2026-12-07 01:38:00,574", "levelname": "WARNING", "message": "Loop time exceeded, rescheduling immediately."}
+{"asctime": "2026-12-07 01:38:01,974", "levelname": "ERROR", "message": "Failed to get list of machines from http://10.89.50.11:2379/v3: MaxRetryError('HTTPConnectionPool(host=\\'10.89.50.11\\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError(\"HTTPConnection(host=\\'10.89.50.11\\', port=2379): Failed to establish a new connection: [Errno 113] No route to host\"))')"}
+{"asctime": "2026-12-07 01:38:02,019", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:38:05,358", "levelname": "ERROR", "message": "Request to server http://10.89.50.13:2379 failed: ReadTimeoutError(\"HTTPConnectionPool(host='10.89.50.13', port=2379): Read timed out. (read timeout=3.3331674122794843)\")"}
+{"asctime": "2026-12-07 01:38:05,358", "levelname": "INFO", "message": "Reconnection allowed, looking for another server."}
+{"asctime": "2026-12-07 01:38:05,358", "levelname": "INFO", "message": "Retrying on http://10.89.50.11:2379"}
+{"asctime": "2026-12-07 01:38:05,653", "levelname": "ERROR", "message": "Request to server http://10.89.50.11:2379 failed: MaxRetryError('HTTPConnectionPool(host=\\'10.89.50.11\\', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by NewConnectionError(\"HTTPConnection(host=\\'10.89.50.11\\', port=2379): Failed to establish a new connection: [Errno 113] No route to host\"))')"}
+{"asctime": "2026-12-07 01:38:05,653", "levelname": "INFO", "message": "Reconnection allowed, looking for another server."}
+{"asctime": "2026-12-07 01:38:05,653", "levelname": "INFO", "message": "Retrying on http://10.89.50.12:2379"}
+{"asctime": "2026-12-07 01:38:07,321", "levelname": "ERROR", "message": "Request to server http://10.89.50.12:2379 failed: MaxRetryError(\"HTTPConnectionPool(host='10.89.50.12', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.12', port=2379) at 0x7f73c15807c0>, 'Connection to 10.89.50.12 timed out. (connect timeout=1.6666666666666667)'))\")"}
+{"asctime": "2026-12-07 01:38:07,321", "levelname": "INFO", "message": "Reconnection allowed, looking for another server."}
+{"asctime": "2026-12-07 01:38:08,991", "levelname": "ERROR", "message": "Failed to get list of machines from http://10.89.50.11:2379/v3: MaxRetryError(\"HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f73c1580af0>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.6666666666666667)'))\")"}
+{"asctime": "2026-12-07 01:38:10,848", "levelname": "ERROR", "message": "Request to server http://10.89.50.13:2379 failed: ReadTimeoutError(\"HTTPConnectionPool(host='10.89.50.13', port=2379): Read timed out. (read timeout=1.173473722068593)\")"}
+{"asctime": "2026-12-07 01:38:10,848", "levelname": "INFO", "message": "Reconnection allowed, looking for another server."}
+{"asctime": "2026-12-07 01:38:10,848", "levelname": "INFO", "message": "Retrying on http://10.89.50.11:2379"}
+{"asctime": "2026-12-07 01:38:11,850", "levelname": "ERROR", "message": "Request to server http://10.89.50.11:2379 failed: MaxRetryError(\"HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f73c1580050>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.0)'))\")"}
+{"asctime": "2026-12-07 01:38:11,850", "levelname": "INFO", "message": "Reconnection allowed, looking for another server."}
+{"asctime": "2026-12-07 01:38:13,520", "levelname": "ERROR", "message": "Failed to get list of machines from http://10.89.50.11:2379/v3: MaxRetryError(\"HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f73c1582250>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.6666666666666667)'))\")"}
+{"asctime": "2026-12-07 01:38:13,522", "levelname": "ERROR", "message": "", "exc_info": "Traceback (most recent call last):\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 569, in handle_etcd_exceptions\n    retval = func(self, *args, **kwargs)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 951, in touch_member\n    self.refresh_lease()\n    ~~~~~~~~~~~~~~~~~~^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 833, in refresh_lease\n    return self.retry(self._do_refresh_lease)\n           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 553, in retry\n    return retry(method, *args, **kwargs)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/utils.py\", line 763, in __call__\n    return func(*args, **kwargs)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 821, in _do_refresh_lease\n    if self._lease and not self._client.lease_keepalive(self._lease, retry=retry):\n                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 218, in wrapper\n    return self.handle_auth_errors(func, *args, **kwargs)\n           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 431, in handle_auth_errors\n    return func(self, *args, retry=retry, **kwargs)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 468, in lease_keepalive\n    return self.call_rpc('/lease/keepalive', {'ID': ID}, retry).get('result', {}).get('TTL')\n           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 748, in call_rpc\n    ret = super(PatroniEtcd3Client, self).call_rpc(method, fields, retry)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 376, in call_rpc\n    return self.api_execute(self.version_prefix + method, self._MPOST, fields)\n           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 353, in api_execute\n    raise ex\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 335, in api_execute\n    return self._do_http_request(retry, machines_cache, request_executor, method, path, **kwargs)\n           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 305, in _do_http_request\n    raise etcd.EtcdConnectionFailed('No more machines in the cluster')\netcd.EtcdConnectionFailed: No more machines in the cluster"}
+{"asctime": "2026-12-07 01:38:13,523", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:38:13,522", "levelname": "ERROR", "message": "watchprefix failed: ProtocolError('Response ended prematurely')"}
+{"asctime": "2026-12-07 01:38:13,524", "levelname": "WARNING", "message": "Loop time exceeded, rescheduling immediately."}
+{"asctime": "2026-12-07 01:38:13,910", "levelname": "ERROR", "message": "Failed to get list of machines from http://10.89.50.11:2379/v3: MaxRetryError('HTTPConnectionPool(host=\\'10.89.50.11\\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError(\"HTTPConnection(host=\\'10.89.50.11\\', port=2379): Failed to establish a new connection: [Errno 113] No route to host\"))')"}
+{"asctime": "2026-12-07 01:38:13,955", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:38:17,294", "levelname": "ERROR", "message": "Request to server http://10.89.50.13:2379 failed: ReadTimeoutError(\"HTTPConnectionPool(host='10.89.50.13', port=2379): Read timed out. (read timeout=3.3331765703236065)\")"}
+{"asctime": "2026-12-07 01:38:17,294", "levelname": "INFO", "message": "Reconnection allowed, looking for another server."}
+{"asctime": "2026-12-07 01:38:17,294", "levelname": "INFO", "message": "Retrying on http://10.89.50.11:2379"}
+{"asctime": "2026-12-07 01:38:18,963", "levelname": "ERROR", "message": "Request to server http://10.89.50.11:2379 failed: MaxRetryError(\"HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f73c1582be0>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.6666666666666667)'))\")"}
+{"asctime": "2026-12-07 01:38:18,963", "levelname": "INFO", "message": "Reconnection allowed, looking for another server."}
+{"asctime": "2026-12-07 01:38:18,963", "levelname": "INFO", "message": "Retrying on http://10.89.50.12:2379"}
+{"asctime": "2026-12-07 01:38:20,633", "levelname": "ERROR", "message": "Request to server http://10.89.50.12:2379 failed: MaxRetryError(\"HTTPConnectionPool(host='10.89.50.12', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.12', port=2379) at 0x7f73c1582e00>, 'Connection to 10.89.50.12 timed out. (connect timeout=1.6666666666666667)'))\")"}
+{"asctime": "2026-12-07 01:38:20,633", "levelname": "INFO", "message": "Reconnection allowed, looking for another server."}
+{"asctime": "2026-12-07 01:38:22,303", "levelname": "ERROR", "message": "Failed to get list of machines from http://10.89.50.11:2379/v3: MaxRetryError(\"HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f73c1582470>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.6666666666666667)'))\")"}
+{"asctime": "2026-12-07 01:38:23,959", "levelname": "ERROR", "message": "Request to server http://10.89.50.13:2379 failed: ReadTimeoutError(\"HTTPConnectionPool(host='10.89.50.13', port=2379): Read timed out. (read timeout=1.2911268882453442)\")"}
+{"asctime": "2026-12-07 01:38:23,959", "levelname": "INFO", "message": "Reconnection allowed, looking for another server."}
+{"asctime": "2026-12-07 01:38:25,629", "levelname": "ERROR", "message": "Failed to get list of machines from http://10.89.50.11:2379/v3: MaxRetryError(\"HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f73c1583350>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.6666666666666667)'))\")"}
+{"asctime": "2026-12-07 01:38:25,630", "levelname": "ERROR", "message": "", "exc_info": "Traceback (most recent call last):\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 569, in handle_etcd_exceptions\n    retval = func(self, *args, **kwargs)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 951, in touch_member\n    self.refresh_lease()\n    ~~~~~~~~~~~~~~~~~~^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 833, in refresh_lease\n    return self.retry(self._do_refresh_lease)\n           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 553, in retry\n    return retry(method, *args, **kwargs)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/utils.py\", line 763, in __call__\n    return func(*args, **kwargs)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 821, in _do_refresh_lease\n    if self._lease and not self._client.lease_keepalive(self._lease, retry=retry):\n                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 218, in wrapper\n    return self.handle_auth_errors(func, *args, **kwargs)\n           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 431, in handle_auth_errors\n    return func(self, *args, retry=retry, **kwargs)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 468, in lease_keepalive\n    return self.call_rpc('/lease/keepalive', {'ID': ID}, retry).get('result', {}).get('TTL')\n           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 748, in call_rpc\n    ret = super(PatroniEtcd3Client, self).call_rpc(method, fields, retry)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 376, in call_rpc\n    return self.api_execute(self.version_prefix + method, self._MPOST, fields)\n           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 353, in api_execute\n    raise ex\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 335, in api_execute\n    return self._do_http_request(retry, machines_cache, request_executor, method, path, **kwargs)\n           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 305, in _do_http_request\n    raise etcd.EtcdConnectionFailed('No more machines in the cluster')\netcd.EtcdConnectionFailed: No more machines in the cluster"}
+{"asctime": "2026-12-07 01:38:25,631", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:38:25,632", "levelname": "ERROR", "message": "watchprefix failed: ProtocolError('Response ended prematurely')"}
+{"asctime": "2026-12-07 01:38:25,633", "levelname": "WARNING", "message": "Loop time exceeded, rescheduling immediately."}
+{"asctime": "2026-12-07 01:38:27,030", "levelname": "ERROR", "message": "Failed to get list of machines from http://10.89.50.11:2379/v3: MaxRetryError('HTTPConnectionPool(host=\\'10.89.50.11\\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError(\"HTTPConnection(host=\\'10.89.50.11\\', port=2379): Failed to establish a new connection: [Errno 113] No route to host\"))')"}
+{"asctime": "2026-12-07 01:38:27,075", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:38:30,414", "levelname": "ERROR", "message": "Request to server http://10.89.50.13:2379 failed: ReadTimeoutError(\"HTTPConnectionPool(host='10.89.50.13', port=2379): Read timed out. (read timeout=3.333165728331854)\")"}
+{"asctime": "2026-12-07 01:38:30,414", "levelname": "INFO", "message": "Reconnection allowed, looking for another server."}
+{"asctime": "2026-12-07 01:38:30,414", "levelname": "INFO", "message": "Retrying on http://10.89.50.12:2379"}
+{"asctime": "2026-12-07 01:38:32,083", "levelname": "ERROR", "message": "Request to server http://10.89.50.12:2379 failed: MaxRetryError(\"HTTPConnectionPool(host='10.89.50.12', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.12', port=2379) at 0x7f73c1583f00>, 'Connection to 10.89.50.12 timed out. (connect timeout=1.6666666666666667)'))\")"}
+{"asctime": "2026-12-07 01:38:32,083", "levelname": "INFO", "message": "Reconnection allowed, looking for another server."}
+{"asctime": "2026-12-07 01:38:32,083", "levelname": "INFO", "message": "Retrying on http://10.89.50.11:2379"}
+{"asctime": "2026-12-07 01:38:33,753", "levelname": "ERROR", "message": "Request to server http://10.89.50.11:2379 failed: MaxRetryError(\"HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f73c1962e00>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.6666666666666667)'))\")"}
+{"asctime": "2026-12-07 01:38:33,754", "levelname": "INFO", "message": "Reconnection allowed, looking for another server."}
+{"asctime": "2026-12-07 01:38:35,157", "levelname": "ERROR", "message": "Failed to get list of machines from http://10.89.50.11:2379/v3: MaxRetryError('HTTPConnectionPool(host=\\'10.89.50.11\\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError(\"HTTPConnection(host=\\'10.89.50.11\\', port=2379): Failed to establish a new connection: [Errno 113] No route to host\"))')"}
+{"asctime": "2026-12-07 01:38:37,077", "levelname": "ERROR", "message": "Request to server http://10.89.50.13:2379 failed: ReadTimeoutError(\"HTTPConnectionPool(host='10.89.50.13', port=2379): Read timed out. (read timeout=1.2268247173633426)\")"}
+{"asctime": "2026-12-07 01:38:37,078", "levelname": "INFO", "message": "Reconnection allowed, looking for another server."}
+{"asctime": "2026-12-07 01:38:38,747", "levelname": "ERROR", "message": "Failed to get list of machines from http://10.89.50.11:2379/v3: MaxRetryError(\"HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f73c1583790>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.6666666666666667)'))\")"}
+{"asctime": "2026-12-07 01:38:38,749", "levelname": "ERROR", "message": "", "exc_info": "Traceback (most recent call last):\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 569, in handle_etcd_exceptions\n    retval = func(self, *args, **kwargs)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 951, in touch_member\n    self.refresh_lease()\n    ~~~~~~~~~~~~~~~~~~^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 833, in refresh_lease\n    return self.retry(self._do_refresh_lease)\n           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 553, in retry\n    return retry(method, *args, **kwargs)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/utils.py\", line 763, in __call__\n    return func(*args, **kwargs)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 821, in _do_refresh_lease\n    if self._lease and not self._client.lease_keepalive(self._lease, retry=retry):\n                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 218, in wrapper\n    return self.handle_auth_errors(func, *args, **kwargs)\n           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 431, in handle_auth_errors\n    return func(self, *args, retry=retry, **kwargs)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 468, in lease_keepalive\n    return self.call_rpc('/lease/keepalive', {'ID': ID}, retry).get('result', {}).get('TTL')\n           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 748, in call_rpc\n    ret = super(PatroniEtcd3Client, self).call_rpc(method, fields, retry)\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd3.py\", line 376, in call_rpc\n    return self.api_execute(self.version_prefix + method, self._MPOST, fields)\n           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 353, in api_execute\n    raise ex\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 335, in api_execute\n    return self._do_http_request(retry, machines_cache, request_executor, method, path, **kwargs)\n           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/patroni/lib/python3.13/site-packages/patroni/dcs/etcd.py\", line 305, in _do_http_request\n    raise etcd.EtcdConnectionFailed('No more machines in the cluster')\netcd.EtcdConnectionFailed: No more machines in the cluster"}
+{"asctime": "2026-12-07 01:38:38,750", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:38:38,750", "levelname": "ERROR", "message": "watchprefix failed: ProtocolError('Response ended prematurely')"}
+{"asctime": "2026-12-07 01:38:38,751", "levelname": "WARNING", "message": "Loop time exceeded, rescheduling immediately."}
+{"asctime": "2026-12-07 01:38:40,153", "levelname": "ERROR", "message": "Failed to get list of machines from http://10.89.50.11:2379/v3: MaxRetryError('HTTPConnectionPool(host=\\'10.89.50.11\\', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by NewConnectionError(\"HTTPConnection(host=\\'10.89.50.11\\', port=2379): Failed to establish a new connection: [Errno 113] No route to host\"))')"}
+{"asctime": "2026-12-07 01:38:40,199", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:38:43,538", "levelname": "ERROR", "message": "Request to server http://10.89.50.13:2379 failed: ReadTimeoutError(\"HTTPConnectionPool(host='10.89.50.13', port=2379): Read timed out. (read timeout=3.333173643409585)\")"}
+{"asctime": "2026-12-07 01:38:43,538", "levelname": "INFO", "message": "Reconnection allowed, looking for another server."}
+{"asctime": "2026-12-07 01:38:43,538", "levelname": "INFO", "message": "Retrying on http://10.89.50.11:2379"}
+{"asctime": "2026-12-07 01:38:45,207", "levelname": "ERROR", "message": "Request to server http://10.89.50.11:2379 failed: MaxRetryError(\"HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f73c1582ad0>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.6666666666666667)'))\")"}
+{"asctime": "2026-12-07 01:38:45,207", "levelname": "INFO", "message": "Reconnection allowed, looking for another server."}
+{"asctime": "2026-12-07 01:38:45,207", "levelname": "INFO", "message": "Retrying on http://10.89.50.12:2379"}
+{"asctime": "2026-12-07 01:38:46,876", "levelname": "ERROR", "message": "Request to server http://10.89.50.12:2379 failed: MaxRetryError(\"HTTPConnectionPool(host='10.89.50.12', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.12', port=2379) at 0x7f73c1582cf0>, 'Connection to 10.89.50.12 timed out. (connect timeout=1.6666666666666667)'))\")"}
+{"asctime": "2026-12-07 01:38:46,876", "levelname": "INFO", "message": "Reconnection allowed, looking for another server."}
+{"asctime": "2026-12-07 01:38:48,384", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:38:48,430", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:38:49,619", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:38:52,396", "levelname": "INFO", "message": "Leaving data directory uncleaned"}
+{"asctime": "2026-12-07 01:38:53,313", "levelname": "INFO", "message": "replica has been created using pgbackrest"}
+{"asctime": "2026-12-07 01:38:53,313", "levelname": "INFO", "message": "bootstrapped from leader 'pg1'"}
+{"asctime": "2026-12-07 01:38:53,314", "levelname": "INFO", "message": "closed patroni connections to postgres"}
+{"asctime": "2026-12-07 01:38:53,396", "levelname": "INFO", "message": "establishing a new patroni heartbeat connection to postgres"}
+{"asctime": "2026-12-07 01:38:53,586", "levelname": "INFO", "message": "postmaster pid=322"}
+{"asctime": "2026-12-07 01:38:54,477", "levelname": "INFO", "message": "establishing a new patroni heartbeat connection to postgres"}
+{"asctime": "2026-12-07 01:38:54,486", "levelname": "INFO", "message": "establishing a new patroni restapi connection to postgres"}
+{"asctime": "2026-12-07 01:38:54,759", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:38:59,521", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:38:59,530", "levelname": "INFO", "message": "Local timeline=2 lsn=0/3F000000"}
+{"asctime": "2026-12-07 01:38:59,541", "levelname": "INFO", "message": "primary_timeline=4"}
+{"asctime": "2026-12-07 01:38:59,541", "levelname": "INFO", "message": "primary: history=1\t0/380000A0\tno recovery target specified\n2\t0/455E3CD0\tno recovery target specified\n3\t0/480000A0\tno recovery target specified"}
+{"asctime": "2026-12-07 01:38:59,586", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:39:09,527", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:39:09,535", "levelname": "INFO", "message": "Local timeline=2 lsn=0/3F000000"}
+{"asctime": "2026-12-07 01:39:09,545", "levelname": "INFO", "message": "primary_timeline=4"}
+{"asctime": "2026-12-07 01:39:09,545", "levelname": "INFO", "message": "primary: history=1\t0/380000A0\tno recovery target specified\n2\t0/455E3CD0\tno recovery target specified\n3\t0/480000A0\tno recovery target specified"}
+{"asctime": "2026-12-07 01:39:09,594", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:39:19,526", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:39:19,534", "levelname": "INFO", "message": "Local timeline=2 lsn=0/3F000000"}
+{"asctime": "2026-12-07 01:39:19,544", "levelname": "INFO", "message": "primary_timeline=4"}
+{"asctime": "2026-12-07 01:39:19,544", "levelname": "INFO", "message": "primary: history=1\t0/380000A0\tno recovery target specified\n2\t0/455E3CD0\tno recovery target specified\n3\t0/480000A0\tno recovery target specified"}
+{"asctime": "2026-12-07 01:39:19,590", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:39:29,524", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:39:29,531", "levelname": "INFO", "message": "Local timeline=2 lsn=0/3F000000"}
+{"asctime": "2026-12-07 01:39:29,541", "levelname": "INFO", "message": "primary_timeline=4"}
+{"asctime": "2026-12-07 01:39:29,542", "levelname": "INFO", "message": "primary: history=1\t0/380000A0\tno recovery target specified\n2\t0/455E3CD0\tno recovery target specified\n3\t0/480000A0\tno recovery target specified"}
+{"asctime": "2026-12-07 01:39:29,590", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:39:39,527", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:39:39,535", "levelname": "INFO", "message": "Local timeline=2 lsn=0/3F000000"}
+{"asctime": "2026-12-07 01:39:39,544", "levelname": "INFO", "message": "primary_timeline=4"}
+{"asctime": "2026-12-07 01:39:39,545", "levelname": "INFO", "message": "primary: history=1\t0/380000A0\tno recovery target specified\n2\t0/455E3CD0\tno recovery target specified\n3\t0/480000A0\tno recovery target specified"}
+{"asctime": "2026-12-07 01:39:39,590", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:39:49,523", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:39:49,531", "levelname": "INFO", "message": "Local timeline=2 lsn=0/3F000000"}
+{"asctime": "2026-12-07 01:39:49,540", "levelname": "INFO", "message": "primary_timeline=4"}
+{"asctime": "2026-12-07 01:39:49,540", "levelname": "INFO", "message": "primary: history=1\t0/380000A0\tno recovery target specified\n2\t0/455E3CD0\tno recovery target specified\n3\t0/480000A0\tno recovery target specified"}
+{"asctime": "2026-12-07 01:39:49,590", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:39:59,522", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:39:59,529", "levelname": "INFO", "message": "Local timeline=2 lsn=0/3F000000"}
+{"asctime": "2026-12-07 01:39:59,539", "levelname": "INFO", "message": "primary_timeline=4"}
+{"asctime": "2026-12-07 01:39:59,540", "levelname": "INFO", "message": "primary: history=1\t0/380000A0\tno recovery target specified\n2\t0/455E3CD0\tno recovery target specified\n3\t0/480000A0\tno recovery target specified"}
+{"asctime": "2026-12-07 01:39:59,585", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:40:09,522", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:40:09,529", "levelname": "INFO", "message": "Local timeline=2 lsn=0/3F000000"}
+{"asctime": "2026-12-07 01:40:09,539", "levelname": "INFO", "message": "primary_timeline=4"}
+{"asctime": "2026-12-07 01:40:09,539", "levelname": "INFO", "message": "primary: history=1\t0/380000A0\tno recovery target specified\n2\t0/455E3CD0\tno recovery target specified\n3\t0/480000A0\tno recovery target specified"}
+{"asctime": "2026-12-07 01:40:09,590", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:40:19,527", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:40:19,535", "levelname": "INFO", "message": "Local timeline=2 lsn=0/3F000000"}
+{"asctime": "2026-12-07 01:40:19,544", "levelname": "INFO", "message": "primary_timeline=4"}
+{"asctime": "2026-12-07 01:40:19,545", "levelname": "INFO", "message": "primary: history=1\t0/380000A0\tno recovery target specified\n2\t0/455E3CD0\tno recovery target specified\n3\t0/480000A0\tno recovery target specified"}
+{"asctime": "2026-12-07 01:40:19,594", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:40:29,524", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:40:29,531", "levelname": "INFO", "message": "Local timeline=2 lsn=0/3F000000"}
+{"asctime": "2026-12-07 01:40:29,541", "levelname": "INFO", "message": "primary_timeline=4"}
+{"asctime": "2026-12-07 01:40:29,541", "levelname": "INFO", "message": "primary: history=1\t0/380000A0\tno recovery target specified\n2\t0/455E3CD0\tno recovery target specified\n3\t0/480000A0\tno recovery target specified"}
+{"asctime": "2026-12-07 01:40:29,590", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:40:39,521", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:40:39,529", "levelname": "INFO", "message": "Local timeline=2 lsn=0/3F000000"}
+{"asctime": "2026-12-07 01:40:39,539", "levelname": "INFO", "message": "primary_timeline=4"}
+{"asctime": "2026-12-07 01:40:39,539", "levelname": "INFO", "message": "primary: history=1\t0/380000A0\tno recovery target specified\n2\t0/455E3CD0\tno recovery target specified\n3\t0/480000A0\tno recovery target specified"}
+{"asctime": "2026-12-07 01:40:39,590", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:40:49,521", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:40:49,529", "levelname": "INFO", "message": "Local timeline=2 lsn=0/3F000000"}
+{"asctime": "2026-12-07 01:40:49,540", "levelname": "INFO", "message": "primary_timeline=4"}
+{"asctime": "2026-12-07 01:40:49,540", "levelname": "INFO", "message": "primary: history=1\t0/380000A0\tno recovery target specified\n2\t0/455E3CD0\tno recovery target specified\n3\t0/480000A0\tno recovery target specified"}
+{"asctime": "2026-12-07 01:40:49,636", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:40:59,524", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:40:59,533", "levelname": "INFO", "message": "Local timeline=2 lsn=0/3F000000"}
+{"asctime": "2026-12-07 01:40:59,543", "levelname": "INFO", "message": "primary_timeline=4"}
+{"asctime": "2026-12-07 01:40:59,543", "levelname": "INFO", "message": "primary: history=1\t0/380000A0\tno recovery target specified\n2\t0/455E3CD0\tno recovery target specified\n3\t0/480000A0\tno recovery target specified"}
+{"asctime": "2026-12-07 01:40:59,636", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:41:10,024", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:41:10,032", "levelname": "INFO", "message": "Local timeline=2 lsn=0/3F000000"}
+{"asctime": "2026-12-07 01:41:10,041", "levelname": "INFO", "message": "primary_timeline=4"}
+{"asctime": "2026-12-07 01:41:10,042", "levelname": "INFO", "message": "primary: history=1\t0/380000A0\tno recovery target specified\n2\t0/455E3CD0\tno recovery target specified\n3\t0/480000A0\tno recovery target specified"}
+{"asctime": "2026-12-07 01:41:10,086", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:41:19,521", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:41:19,529", "levelname": "INFO", "message": "Local timeline=2 lsn=0/3F000000"}
+{"asctime": "2026-12-07 01:41:19,539", "levelname": "INFO", "message": "primary_timeline=4"}
+{"asctime": "2026-12-07 01:41:19,539", "levelname": "INFO", "message": "primary: history=1\t0/380000A0\tno recovery target specified\n2\t0/455E3CD0\tno recovery target specified\n3\t0/480000A0\tno recovery target specified"}
+{"asctime": "2026-12-07 01:41:19,590", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}
+{"asctime": "2026-12-07 01:41:30,021", "levelname": "INFO", "message": "Lock owner: pg1; I am pg3"}
+{"asctime": "2026-12-07 01:41:30,029", "levelname": "INFO", "message": "Local timeline=2 lsn=0/3F000000"}
+{"asctime": "2026-12-07 01:41:30,039", "levelname": "INFO", "message": "primary_timeline=4"}
+{"asctime": "2026-12-07 01:41:30,039", "levelname": "INFO", "message": "primary: history=1\t0/380000A0\tno recovery target specified\n2\t0/455E3CD0\tno recovery target specified\n3\t0/480000A0\tno recovery target specified"}
+{"asctime": "2026-12-07 01:41:30,086", "levelname": "INFO", "message": "no action. I am (pg3), a secondary, and following a leader (pg1)"}

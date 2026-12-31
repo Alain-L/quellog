@@ -1,6 +1,6 @@
 # Run P3 -- pgbouncer 1.18.0 (old version), short saturation episode
 
-Captured 2026-09-25 on lab machine `dalibo-pc`, using the pgbouncer 1.18.0
+Captured 2026-09-25 on lab machine `labhost`, using the pgbouncer 1.18.0
 build already present at `~/pgb-src/old-install/bin/pgbouncer` (still runs
 fine on Debian 13). All timestamps UTC. Orchestration log:
 `MANIFEST_timeline.log` (produced by `_lab/run_p3.sh`).

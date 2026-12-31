@@ -1,0 +1,17 @@
+2025-11-23 11:24:24.119 UTC,,,18613,"[local]",6922eee8.48b5,1,"",2025-11-23 11:24:24 UTC,,0,LOG,00000,"connection received: host=[local]",,,,,,,,,"","not initialized",,0
+2025-11-23 11:24:24.124 UTC,"rdsadmin","rdsadmin",18613,"[local]",6922eee8.48b5,2,"authentication",2025-11-23 11:24:24 UTC,5/1643117,0,LOG,00000,"connection authenticated: identity=""rdsmon"" method=peer (/rdsdbdata/config/pg_hba.conf:2)",,,,,,,,,"","client backend",,0
+2025-11-23 11:24:24.124 UTC,"rdsadmin","rdsadmin",18613,"[local]",6922eee8.48b5,3,"authentication",2025-11-23 11:24:24 UTC,5/1643117,0,LOG,00000,"connection authorized: user=rdsadmin database=rdsadmin",,,,,,,,,"","client backend",,0
+2025-11-23 11:24:39.771 UTC,,,1337,,692170ca.539,14,,2025-11-22 08:14:02 UTC,,0,LOG,00000,"checkpoint starting: time",,,,,,,,,"","checkpointer",,0
+2025-11-23 11:24:39.981 UTC,,,1337,,692170ca.539,15,,2025-11-22 08:14:02 UTC,,0,LOG,00000,"checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 1 recycled; write=0.203 s, sync=0.002 s, total=0.211 s; sync files=3, longest=0.002 s, average=0.001 s; distance=65536 kB, estimate=65688 kB",,,,,,,,,"","checkpointer",,0
+2025-11-23 11:29:39.184 UTC,,,1337,,692170ca.539,16,,2025-11-22 08:14:02 UTC,,0,LOG,00000,"checkpoint starting: time",,,,,,,,,"","checkpointer",,0
+2025-11-23 11:29:39.395 UTC,,,1337,,692170ca.539,17,,2025-11-22 08:14:02 UTC,,0,LOG,00000,"checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 1 recycled; write=0.203 s, sync=0.002 s, total=0.211 s; sync files=3, longest=0.002 s, average=0.001 s; distance=65536 kB, estimate=65673 kB",,,,,,,,,"","checkpointer",,0
+2025-11-23 11:34:07.117 UTC,,,1335,,692170ca.537,8,,2025-11-22 08:14:02 UTC,,0,LOG,00000,"received SIGHUP, reloading configuration files",,,,,,,,,"","postmaster",,0
+2025-11-23 11:34:07.118 UTC,,,1335,,692170ca.537,9,,2025-11-22 08:14:02 UTC,,0,LOG,00000,"skipping missing configuration file ""/rdsdbdata/config/recovery.conf""",,,,,,,,,"","postmaster",,0
+2025-11-23 11:34:07.122 UTC,,,1335,,692170ca.537,10,,2025-11-22 08:14:02 UTC,,0,LOG,55P02,"parameter ""unix_socket_permissions"" cannot be changed without restarting the server",,,,,,,,,"","postmaster",,0
+2025-11-23 11:34:07.122 UTC,,,1342,,692170ca.53e,2,,2025-11-22 08:14:02 UTC,,0,LOG,00000,"skipping missing configuration file ""/rdsdbdata/config/recovery.conf""",,,,,,,,,"","archiver",,0
+2025-11-23 11:34:07.122 UTC,,,1337,,692170ca.539,18,,2025-11-22 08:14:02 UTC,,0,LOG,00000,"skipping missing configuration file ""/rdsdbdata/config/recovery.conf""",,,,,,,,,"","checkpointer",,0
+2025-11-23 11:34:07.123 UTC,,,1338,,692170ca.53a,2,,2025-11-22 08:14:02 UTC,,0,LOG,00000,"skipping missing configuration file ""/rdsdbdata/config/recovery.conf""",,,,,,,,,"","background writer",,0
+2025-11-23 11:34:07.123 UTC,,,1340,,692170ca.53c,2,,2025-11-22 08:14:02 UTC,,0,LOG,00000,"skipping missing configuration file ""/rdsdbdata/config/recovery.conf""",,,,,,,,,"","walwriter",,0
+2025-11-23 11:34:07.123 UTC,,,1341,,692170ca.53d,2,,2025-11-22 08:14:02 UTC,1/0,0,LOG,00000,"skipping missing configuration file ""/rdsdbdata/config/recovery.conf""",,,,,,,,,"","autovacuum launcher",,0
+2025-11-23 11:34:07.123 UTC,,,1336,,692170ca.538,2,,2025-11-22 08:14:02 UTC,,0,LOG,00000,"skipping missing configuration file ""/rdsdbdata/config/recovery.conf""",,,,,,,,,"","logger",,0
+

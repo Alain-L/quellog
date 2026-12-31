@@ -8,6 +8,7 @@ export let wasmReady = false;
 export let analysisData = null;
 export let currentFileContent = null;  // Keep file content for re-filtering
 export let currentFileName = null;
+export let currentFileNames = [];   // Each file's name, for the WASM (the pgBouncer report shows them)
 export let currentFileSize = 0;
 export let originalDimensions = null;  // Keep original dimensions for filter chips
 
@@ -45,6 +46,7 @@ export function setWasmReady(ready) { wasmReady = ready; }
 export function setAnalysisData(data) { analysisData = data; }
 export function setCurrentFileContent(content) { currentFileContent = content; }
 export function setCurrentFileName(name) { currentFileName = name; }
+export function setCurrentFileNames(names) { currentFileNames = names; }
 export function setCurrentFileSize(size) { currentFileSize = size; }
 export function setOriginalDimensions(dims) { originalDimensions = dims; }
 export function incrementModalChartCounter() { return ++modalChartCounter; }

@@ -151,9 +151,9 @@ and customize the output.`,
 // Execute runs the root command.
 // This is called by main.go to start the CLI application.
 //
-// A root context is installed with signal.NotifyContext so SIGINT and
-// SIGTERM cancel any in-flight pipeline (parsing, filtering, analysis)
-// without leaking goroutines. The cancellation reaches the orchestration
+// A root context is installed with signal.NotifyContext so SIGINT, SIGTERM
+// and SIGHUP (the terminal or the SSH session closing) cancel any in-flight
+// pipeline (parsing, filtering, analysis) without leaking goroutines. The cancellation reaches the orchestration
 // layer immediately; per-file parsers complete the file they are reading
 // before exiting.
 func Execute(v, c, d string) {
@@ -164,7 +164,7 @@ func Execute(v, c, d string) {
 
 	initLogger()
 
-	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
+	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM, syscall.SIGHUP)
 	defer stop()
 
 	if err := rootCmd.ExecuteContext(ctx); err != nil {

@@ -104,3 +104,46 @@ func initLogger() {
 func setLogLevel(level slog.Level) {
 	logLevel.Set(level)
 }
+
+// onceHandler passes on an info or warning record only the first time it
+// is seen: a run may detect a file's format more than once, and --follow
+// reads the same files again every cycle; either would repeat the notice.
+// Errors always pass.
+// It sits next to the printing handler, so a record silenced on the way
+// (detection run quietly to sort the inputs) does not count as seen.
+type onceHandler struct {
+	slog.Handler
+	seen  *sync.Map
+	attrs string
+}
+
+func newOnceHandler(h slog.Handler) *onceHandler {
+	return &onceHandler{Handler: h, seen: &sync.Map{}}
+}
+
+func (h *onceHandler) Handle(ctx context.Context, r slog.Record) error {
+	if r.Level < slog.LevelError {
+		var b strings.Builder
+		fmt.Fprintf(&b, "%s %s%s", r.Level, r.Message, h.attrs)
+		r.Attrs(func(a slog.Attr) bool {
+			writeAttr(&b, "", a)
+			return true
+		})
+		if _, seen := h.seen.LoadOrStore(b.String(), struct{}{}); seen {
+			return nil
+		}
+	}
+	return h.Handler.Handle(ctx, r)
+}
+
+func (h *onceHandler) WithAttrs(attrs []slog.Attr) slog.Handler {
+	var b strings.Builder
+	for _, a := range attrs {
+		writeAttr(&b, "", a)
+	}
+	return &onceHandler{Handler: h.Handler.WithAttrs(attrs), seen: h.seen, attrs: h.attrs + b.String()}
+}
+
+func (h *onceHandler) WithGroup(name string) slog.Handler {
+	return &onceHandler{Handler: h.Handler.WithGroup(name), seen: h.seen, attrs: h.attrs + "/" + name}
+}

@@ -1,0 +1,131 @@
+-------------------PROCESS START-------------------
+2026-12-07 01:28:55.368 P00   INFO: archive-get:async command begin 2.60.1: [000000020000000000000038, 000000020000000000000039, 00000002000000000000003A, 00000002000000000000003B, 00000002000000000000003C, 00000002000000000000003D, 00000002000000000000003E, 00000002000000000000003F] --archive-async --exec-id=839-93bc1bd1 --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --process-max=2 --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-07 01:28:55.368 P00   INFO: get 8 WAL file(s) from archive: 000000020000000000000038...00000002000000000000003F
+2026-12-07 01:28:55.369 P00 DETAIL: unable to find 000000020000000000000038 in the archive
+2026-12-07 01:28:55.375 P00   INFO: archive-get:async command end: completed successfully (7ms)
+
+-------------------PROCESS START-------------------
+2026-12-07 01:28:55.477 P00   INFO: archive-get:async command begin 2.60.1: [000000010000000000000038, 000000010000000000000039, 00000001000000000000003A, 00000001000000000000003B, 00000001000000000000003C, 00000001000000000000003D, 00000001000000000000003E, 00000001000000000000003F] --archive-async --exec-id=843-82a7eb4f --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --process-max=2 --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-07 01:28:55.477 P00   INFO: get 8 WAL file(s) from archive: 000000010000000000000038...00000001000000000000003F
+2026-12-07 01:28:55.479 P00 DETAIL: unable to find 000000010000000000000038 in the archive
+2026-12-07 01:28:55.484 P00   INFO: archive-get:async command end: completed successfully (7ms)
+
+-------------------PROCESS START-------------------
+2026-12-07 01:35:06.636 P00   INFO: archive-get:async command begin 2.60.1: [000000020000000000000045, 000000020000000000000046, 000000020000000000000047, 000000020000000000000048, 000000020000000000000049, 00000002000000000000004A, 00000002000000000000004B, 00000002000000000000004C] --archive-async --exec-id=882-d7410962 --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --process-max=2 --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-07 01:35:06.636 P00   INFO: get 8 WAL file(s) from archive: 000000020000000000000045...00000002000000000000004C
+2026-12-07 01:35:06.637 P00 DETAIL: unable to find 000000020000000000000045 in the archive
+2026-12-07 01:35:06.643 P00   INFO: archive-get:async command end: completed successfully (8ms)
+
+-------------------PROCESS START-------------------
+2026-12-07 01:35:11.637 P00   INFO: archive-get:async command begin 2.60.1: [000000020000000000000045, 000000020000000000000046, 000000020000000000000047, 000000020000000000000048, 000000020000000000000049, 00000002000000000000004A, 00000002000000000000004B, 00000002000000000000004C] --archive-async --exec-id=889-34fab6db --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --process-max=2 --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-07 01:35:11.637 P00   INFO: get 8 WAL file(s) from archive: 000000020000000000000045...00000002000000000000004C
+2026-12-07 01:35:11.638 P00 DETAIL: unable to find 000000020000000000000045 in the archive
+2026-12-07 01:35:11.648 P00   INFO: archive-get:async command end: completed successfully (12ms)
+
+-------------------PROCESS START-------------------
+2026-12-07 01:36:21.099 P00   INFO: archive-get:async command begin 2.60.1: [000000020000000000000045, 000000020000000000000046, 000000020000000000000047, 000000020000000000000048, 000000020000000000000049, 00000002000000000000004A, 00000002000000000000004B, 00000002000000000000004C] --archive-async --exec-id=897-a0214fe1 --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --process-max=2 --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-07 01:36:21.099 P00   INFO: get 8 WAL file(s) from archive: 000000020000000000000045...00000002000000000000004C
+2026-12-07 01:36:21.100 P00 DETAIL: unable to find 000000020000000000000045 in the archive
+2026-12-07 01:36:21.109 P00   INFO: archive-get:async command end: completed successfully (11ms)
+
+-------------------PROCESS START-------------------
+2026-12-07 01:36:47.034 P00   INFO: archive-get:async command begin 2.60.1: [000000020000000000000045, 000000020000000000000046, 000000020000000000000047, 000000020000000000000048, 000000020000000000000049, 00000002000000000000004A, 00000002000000000000004B, 00000002000000000000004C] --archive-async --exec-id=921-426c2c1d --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --process-max=2 --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-07 01:36:47.034 P00   INFO: get 8 WAL file(s) from archive: 000000020000000000000045...00000002000000000000004C
+2026-12-07 01:36:47.035 P00 DETAIL: unable to find 000000020000000000000045 in the archive
+2026-12-07 01:36:47.041 P00   INFO: archive-get:async command end: completed successfully (7ms)
+
+-------------------PROCESS START-------------------
+2026-12-07 01:36:47.143 P00   INFO: archive-get:async command begin 2.60.1: [000000020000000000000045, 000000020000000000000046, 000000020000000000000047, 000000020000000000000048, 000000020000000000000049, 00000002000000000000004A, 00000002000000000000004B, 00000002000000000000004C] --archive-async --exec-id=925-0437984c --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --process-max=2 --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-07 01:36:47.144 P00   INFO: get 8 WAL file(s) from archive: 000000020000000000000045...00000002000000000000004C
+2026-12-07 01:36:47.145 P00 DETAIL: unable to find 000000020000000000000045 in the archive
+2026-12-07 01:36:47.151 P00   INFO: archive-get:async command end: completed successfully (8ms)
+
+-------------------PROCESS START-------------------
+2026-12-07 01:37:50.841 P00   INFO: archive-get:async command begin 2.60.1: [000000030000000000000048, 000000030000000000000049, 00000003000000000000004A, 00000003000000000000004B, 00000003000000000000004C, 00000003000000000000004D, 00000003000000000000004E, 00000003000000000000004F] --archive-async --exec-id=1018-ee5fc75a --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --process-max=2 --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-07 01:37:50.841 P00   INFO: get 8 WAL file(s) from archive: 000000030000000000000048...00000003000000000000004F
+2026-12-07 01:37:50.842 P00 DETAIL: unable to find 000000030000000000000048 in the archive
+2026-12-07 01:37:50.848 P00   INFO: archive-get:async command end: completed successfully (8ms)
+
+-------------------PROCESS START-------------------
+2026-12-07 01:37:50.975 P00   INFO: archive-get:async command begin 2.60.1: [000000030000000000000048, 000000030000000000000049, 00000003000000000000004A, 00000003000000000000004B, 00000003000000000000004C, 00000003000000000000004D, 00000003000000000000004E, 00000003000000000000004F] --archive-async --exec-id=1024-2cde68c8 --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --process-max=2 --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-07 01:37:50.975 P00   INFO: get 8 WAL file(s) from archive: 000000030000000000000048...00000003000000000000004F
+2026-12-07 01:37:50.976 P00 DETAIL: unable to find 000000030000000000000048 in the archive
+2026-12-07 01:37:50.982 P00   INFO: archive-get:async command end: completed successfully (8ms)
+
+-------------------PROCESS START-------------------
+2026-12-07 01:37:55.982 P00   INFO: archive-get:async command begin 2.60.1: [000000030000000000000048, 000000030000000000000049, 00000003000000000000004A, 00000003000000000000004B, 00000003000000000000004C, 00000003000000000000004D, 00000003000000000000004E, 00000003000000000000004F] --archive-async --exec-id=1037-fcdfcdcb --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --process-max=2 --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-07 01:37:55.982 P00   INFO: get 8 WAL file(s) from archive: 000000030000000000000048...00000003000000000000004F
+2026-12-07 01:37:55.983 P00 DETAIL: unable to find 000000030000000000000048 in the archive
+2026-12-07 01:37:55.992 P00   INFO: archive-get:async command end: completed successfully (11ms)
+
+-------------------PROCESS START-------------------
+2026-12-07 01:38:00.983 P00   INFO: archive-get:async command begin 2.60.1: [000000030000000000000048, 000000030000000000000049, 00000003000000000000004A, 00000003000000000000004B, 00000003000000000000004C, 00000003000000000000004D, 00000003000000000000004E, 00000003000000000000004F] --archive-async --exec-id=1043-97cbc828 --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --process-max=2 --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-07 01:38:00.983 P00   INFO: get 8 WAL file(s) from archive: 000000030000000000000048...00000003000000000000004F
+2026-12-07 01:38:00.984 P00 DETAIL: unable to find 000000030000000000000048 in the archive
+2026-12-07 01:38:00.995 P00   INFO: archive-get:async command end: completed successfully (13ms)
+
+-------------------PROCESS START-------------------
+2026-12-07 01:38:05.986 P00   INFO: archive-get:async command begin 2.60.1: [000000030000000000000048, 000000030000000000000049, 00000003000000000000004A, 00000003000000000000004B, 00000003000000000000004C, 00000003000000000000004D, 00000003000000000000004E, 00000003000000000000004F] --archive-async --exec-id=1049-ff46515c --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --process-max=2 --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-07 01:38:05.986 P00   INFO: get 8 WAL file(s) from archive: 000000030000000000000048...00000003000000000000004F
+2026-12-07 01:38:05.987 P00 DETAIL: unable to find 000000030000000000000048 in the archive
+2026-12-07 01:38:05.998 P00   INFO: archive-get:async command end: completed successfully (13ms)
+
+-------------------PROCESS START-------------------
+2026-12-07 01:38:10.986 P00   INFO: archive-get:async command begin 2.60.1: [000000030000000000000048, 000000030000000000000049, 00000003000000000000004A, 00000003000000000000004B, 00000003000000000000004C, 00000003000000000000004D, 00000003000000000000004E, 00000003000000000000004F] --archive-async --exec-id=1056-545344b4 --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --process-max=2 --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-07 01:38:10.986 P00   INFO: get 8 WAL file(s) from archive: 000000030000000000000048...00000003000000000000004F
+2026-12-07 01:38:10.987 P00 DETAIL: unable to find 000000030000000000000048 in the archive
+2026-12-07 01:38:10.996 P00   INFO: archive-get:async command end: completed successfully (11ms)
+
+-------------------PROCESS START-------------------
+2026-12-07 01:38:15.985 P00   INFO: archive-get:async command begin 2.60.1: [000000030000000000000048, 000000030000000000000049, 00000003000000000000004A, 00000003000000000000004B, 00000003000000000000004C, 00000003000000000000004D, 00000003000000000000004E, 00000003000000000000004F] --archive-async --exec-id=1062-e23f52fd --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --process-max=2 --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-07 01:38:15.985 P00   INFO: get 8 WAL file(s) from archive: 000000030000000000000048...00000003000000000000004F
+2026-12-07 01:38:15.986 P00 DETAIL: unable to find 000000030000000000000048 in the archive
+2026-12-07 01:38:15.997 P00   INFO: archive-get:async command end: completed successfully (13ms)
+
+-------------------PROCESS START-------------------
+2026-12-07 01:38:20.986 P00   INFO: archive-get:async command begin 2.60.1: [000000030000000000000048, 000000030000000000000049, 00000003000000000000004A, 00000003000000000000004B, 00000003000000000000004C, 00000003000000000000004D, 00000003000000000000004E, 00000003000000000000004F] --archive-async --exec-id=1068-d4328a23 --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --process-max=2 --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-07 01:38:20.986 P00   INFO: get 8 WAL file(s) from archive: 000000030000000000000048...00000003000000000000004F
+2026-12-07 01:38:20.987 P00 DETAIL: unable to find 000000030000000000000048 in the archive
+2026-12-07 01:38:20.996 P00   INFO: archive-get:async command end: completed successfully (11ms)
+
+-------------------PROCESS START-------------------
+2026-12-07 01:38:25.990 P00   INFO: archive-get:async command begin 2.60.1: [000000030000000000000048, 000000030000000000000049, 00000003000000000000004A, 00000003000000000000004B, 00000003000000000000004C, 00000003000000000000004D, 00000003000000000000004E, 00000003000000000000004F] --archive-async --exec-id=1074-f293e178 --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --process-max=2 --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-07 01:38:25.990 P00   INFO: get 8 WAL file(s) from archive: 000000030000000000000048...00000003000000000000004F
+2026-12-07 01:38:25.991 P00 DETAIL: unable to find 000000030000000000000048 in the archive
+2026-12-07 01:38:26.003 P00   INFO: archive-get:async command end: completed successfully (14ms)
+
+-------------------PROCESS START-------------------
+2026-12-07 01:38:30.991 P00   INFO: archive-get:async command begin 2.60.1: [000000030000000000000048, 000000030000000000000049, 00000003000000000000004A, 00000003000000000000004B, 00000003000000000000004C, 00000003000000000000004D, 00000003000000000000004E, 00000003000000000000004F] --archive-async --exec-id=1080-9dc59bb9 --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --process-max=2 --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-07 01:38:30.991 P00   INFO: get 8 WAL file(s) from archive: 000000030000000000000048...00000003000000000000004F
+2026-12-07 01:38:30.992 P00 DETAIL: unable to find 000000030000000000000048 in the archive
+2026-12-07 01:38:31.005 P00   INFO: archive-get:async command end: completed successfully (14ms)
+
+-------------------PROCESS START-------------------
+2026-12-07 01:38:35.995 P00   INFO: archive-get:async command begin 2.60.1: [000000030000000000000048, 000000030000000000000049, 00000003000000000000004A, 00000003000000000000004B, 00000003000000000000004C, 00000003000000000000004D, 00000003000000000000004E, 00000003000000000000004F] --archive-async --exec-id=1086-8ab9429f --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --process-max=2 --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-07 01:38:35.995 P00   INFO: get 8 WAL file(s) from archive: 000000030000000000000048...00000003000000000000004F
+2026-12-07 01:38:35.996 P00 DETAIL: unable to find 000000030000000000000048 in the archive
+2026-12-07 01:38:36.007 P00   INFO: archive-get:async command end: completed successfully (13ms)
+
+-------------------PROCESS START-------------------
+2026-12-07 01:38:40.995 P00   INFO: archive-get:async command begin 2.60.1: [000000030000000000000048, 000000030000000000000049, 00000003000000000000004A, 00000003000000000000004B, 00000003000000000000004C, 00000003000000000000004D, 00000003000000000000004E, 00000003000000000000004F] --archive-async --exec-id=1092-f53c29aa --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --process-max=2 --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-07 01:38:40.995 P00   INFO: get 8 WAL file(s) from archive: 000000030000000000000048...00000003000000000000004F
+2026-12-07 01:38:40.996 P00 DETAIL: unable to find 000000030000000000000048 in the archive
+2026-12-07 01:38:41.005 P00   INFO: archive-get:async command end: completed successfully (11ms)
+
+-------------------PROCESS START-------------------
+2026-12-07 01:38:45.999 P00   INFO: archive-get:async command begin 2.60.1: [000000030000000000000048, 000000030000000000000049, 00000003000000000000004A, 00000003000000000000004B, 00000003000000000000004C, 00000003000000000000004D, 00000003000000000000004E, 00000003000000000000004F] --archive-async --exec-id=1098-2371bed1 --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --process-max=2 --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-07 01:38:46.000 P00   INFO: get 8 WAL file(s) from archive: 000000030000000000000048...00000003000000000000004F
+2026-12-07 01:38:46.001 P00 DETAIL: unable to find 000000030000000000000048 in the archive
+2026-12-07 01:38:46.010 P00   INFO: archive-get:async command end: completed successfully (11ms)
+
+-------------------PROCESS START-------------------
+2026-12-07 01:38:48.437 P00   INFO: archive-get:async command begin 2.60.1: [000000030000000000000048, 000000030000000000000049, 00000003000000000000004A, 00000003000000000000004B, 00000003000000000000004C, 00000003000000000000004D, 00000003000000000000004E, 00000003000000000000004F] --archive-async --exec-id=1106-d5b5ee27 --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --process-max=2 --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-07 01:38:48.437 P00   INFO: get 8 WAL file(s) from archive: 000000030000000000000048...00000003000000000000004F
+2026-12-07 01:38:48.438 P00 DETAIL: unable to find 000000030000000000000048 in the archive
+2026-12-07 01:38:48.444 P00   INFO: archive-get:async command end: completed successfully (8ms)
+
+-------------------PROCESS START-------------------
+2026-12-07 01:38:48.546 P00   INFO: archive-get:async command begin 2.60.1: [000000030000000000000048, 000000030000000000000049, 00000003000000000000004A, 00000003000000000000004B, 00000003000000000000004C, 00000003000000000000004D, 00000003000000000000004E, 00000003000000000000004F] --archive-async --exec-id=1110-748bf364 --log-level-console=off --log-level-file=detail --log-level-stderr=off --pg1-path=/home/postgres/data --process-max=2 --repo1-path=/var/lib/pgbackrest --spool-path=/var/spool/pgbackrest --stanza=main
+2026-12-07 01:38:48.546 P00   INFO: get 8 WAL file(s) from archive: 000000030000000000000048...00000003000000000000004F
+2026-12-07 01:38:48.547 P00 DETAIL: unable to find 000000030000000000000048 in the archive
+2026-12-07 01:38:48.553 P00   INFO: archive-get:async command end: completed successfully (7ms)

@@ -194,7 +194,7 @@ export function buildSummarySection(data, fileInfo) {
                             </div>
                             <span class="summary-time-bound">${boundRight}</span>
                         </div>
-                        <div class="filter-time-slider-label" id="filterTimeLabel">${timeRangeLabel}</div>
+                        <div class="filter-time-slider-label"><span id="filterTimeLabel">${timeRangeLabel}</span>${s.timezone ? ` <span class="summary-time-zone">${esc(s.timezone)}</span>` : ''}</div>
                     </div>
                 </div>
                 ${buildServerSummaryLine(data)}

@@ -37,6 +37,15 @@ Valid units: `s` (seconds), `m` (minutes), `h` (hours), `d` (days),
 out everything; use `--begin`/`--end` there instead. Cannot be combined
 with `--begin`, `--end`, or `--window`.
 
+Unlike `--begin`/`--end`, `--last` counts back from an instant, so it holds
+whatever the zone of the log and of the machine: a server in UTC reading a
+log in Paris time gets its last hour. That needs the log's zone: UTC, the
+machine's own zone, a numeric one (`+08`) or a common abbreviation (`CET`,
+`EST`, `PST` as the Pacific's, `JST`…) are understood; an ambiguous one
+(`CST`, `IST`) is read as UTC, with a warning. Patroni and pgBackRest logs,
+and syslog lines dated `Dec 19 20:45:14`, carry no zone: their times are
+taken as the machine's.
+
 ### --window (-W)
 
 ```bash
@@ -115,6 +124,14 @@ Real-time monitoring with periodic refresh.
 ```bash
 quellog --follow /var/log/postgresql/*.log
 quellog --follow --interval 1m --last 1h /var/log/postgresql/*.log
+```
+
+With `--html -o`, the HTML report reloads itself at each cycle; add
+`--split 1d` for a day-by-day dashboard of the last days:
+
+```bash
+quellog --follow --interval 1m --last 10d --split 1d --html \
+  -o /var/www/html/quellog.html /var/log/postgresql/*.log
 ```
 
 See [Continuous Monitoring](howtos/continuous-monitoring.md) for advanced setups.

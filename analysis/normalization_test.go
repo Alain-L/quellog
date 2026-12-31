@@ -29,6 +29,15 @@ func TestNormalizeEventInternal(t *testing.T) {
 			"ERROR:  syntax error at or near \"FROM\" at character 8",
 			"syntax error at or near ?",
 		},
+		{
+			// log_error_verbosity = verbose: the SQLSTATE is not part of the pattern
+			"ERROR:  42P01: relation \"users\" does not exist at character 15",
+			"relation ? does not exist",
+		},
+		{
+			"[62747] ERROR:  22012: division by zero",
+			"division by zero",
+		},
 	}
 
 	for _, tt := range tests {

@@ -41,6 +41,12 @@ type HTMLReportInfo struct {
 	ProcessTime float64 // in milliseconds
 	Format      string  // detected log format (csv, json, stderr)
 	Version     string  // quellog version for display in the report
+	// RefreshSeconds, set by --follow, makes the page reload at the cycle
+	// interval; 0 leaves the report as a plain snapshot.
+	RefreshSeconds int
+	// Period is the time window of one period of a split report, on the
+	// log's wall clock: its charts span all of it, the running period too.
+	Period *analysis.SplitBucket
 }
 
 // minifyCSS performs basic CSS minification.
@@ -117,9 +123,10 @@ type templateValues struct {
 	Version        string
 }
 
-// splitPeriod is one selectable period in a split report. Entries and Errors
-// drive the timeline navigator (bar height and error tint).
-type splitPeriod struct {
+// SplitPeriod is one selectable period of a split report, compressed as the
+// report embeds it. Entries and Errors drive the timeline navigator (bar
+// height and error tint).
+type SplitPeriod struct {
 	Label   string
 	Entries int
 	Errors  int
@@ -133,8 +140,10 @@ type splitTemplateValues struct {
 	UplotJS  template.JS
 	FzstdB64 string
 	AppJS    template.JS
-	Periods  []splitPeriod
+	Periods  []SplitPeriod
 	Version  string
+	Refresh  int // --follow reload interval, 0 for a snapshot
+	Info     HTMLReportInfo
 }
 
 var splitTmpl *template.Template
@@ -150,58 +159,63 @@ func getSplitTemplate() *template.Template {
 // compressReportJSON builds the embedded-report JSON for one set of metrics and
 // returns it zstd-compressed and base64-encoded (the form the template embeds).
 func compressReportJSON(metrics analysis.AggregatedMetrics, info HTMLReportInfo, sections []string) (string, error) {
-	data := buildJSONData(metrics, []string{"all"}, true)
-	format := info.Format
-	if format == "" {
-		format = "stderr"
-	}
-	data["meta"] = map[string]interface{}{
-		"format":        format,
-		"entries":       metrics.Global.Count,
-		"filename":      info.Filename,
-		"filesize":      info.FileSize,
-		"parse_time_ms": info.ProcessTime,
-		"sections":      sections,
-	}
-	jsonBytes, err := json.Marshal(data)
+	jsonBytes, err := json.Marshal(buildReportData(metrics, info, sections))
 	if err != nil {
 		return "", fmt.Errorf("failed to marshal metrics to JSON: %w", err)
 	}
-	var zstdBuf bytes.Buffer
-	zstdWriter, err := zstd.NewWriter(&zstdBuf, zstd.WithEncoderLevel(zstd.SpeedBestCompression))
+	enc, err := reportEncoder()
 	if err != nil {
 		return "", fmt.Errorf("failed to create zstd writer: %w", err)
 	}
-	if _, err := zstdWriter.Write(jsonBytes); err != nil {
-		return "", fmt.Errorf("failed to compress JSON: %w", err)
-	}
-	if err := zstdWriter.Close(); err != nil {
-		return "", fmt.Errorf("failed to close zstd writer: %w", err)
-	}
-	return base64.URLEncoding.EncodeToString(zstdBuf.Bytes()), nil
+	return base64.URLEncoding.EncodeToString(enc.EncodeAll(jsonBytes, nil)), nil
 }
+
+// reportEncoder is the zstd encoder of the embedded reports, built once: at
+// klauspost's strongest level each new encoder allocates large tables, and a
+// split report compresses one dataset per period.
+var reportEncoder = sync.OnceValues(func() (*zstd.Encoder, error) {
+	return zstd.NewWriter(nil, zstd.WithEncoderLevel(zstd.SpeedBestCompression), zstd.WithEncoderConcurrency(1))
+})
 
 // ExportHTMLSplit exports a single standalone HTML report holding one embedded
 // dataset per time period, with a selector to switch between them.
 func ExportHTMLSplit(w io.Writer, buckets []analysis.SplitBucket, info HTMLReportInfo, sections []string) error {
-	periods := make([]splitPeriod, 0, len(buckets))
+	periods, err := CompressSplitPeriods(buckets, info, sections)
+	if err != nil {
+		return err
+	}
+	return ExportHTMLSplitPeriods(w, periods, info)
+}
+
+// CompressSplitPeriods compresses each period of a split report as the report
+// embeds it.
+func CompressSplitPeriods(buckets []analysis.SplitBucket, info HTMLReportInfo, sections []string) ([]SplitPeriod, error) {
+	periods := make([]SplitPeriod, 0, len(buckets))
 	for _, b := range buckets {
 		// Each period keeps the source identity and the total input size (it is
 		// the same source for every period); the eyebrow folds that size in via
 		// the SIZE stat card, and the period label is shown by the navigator.
-		compressed, err := compressReportJSON(b.Metrics, info, sections)
+		pinfo := info
+		pinfo.Period = &b
+		compressed, err := compressReportJSON(b.Metrics, pinfo, sections)
 		if err != nil {
-			return err
+			return nil, err
 		}
 		g := b.Metrics.Global
-		periods = append(periods, splitPeriod{
+		periods = append(periods, SplitPeriod{
 			Label:   b.Label,
 			Entries: g.Count,
 			Errors:  g.ErrorCount + g.FatalCount + g.PanicCount,
 			Data:    compressed,
 		})
 	}
+	return periods, nil
+}
 
+// ExportHTMLSplitPeriods writes a split report from periods already
+// compressed, some of them possibly by an earlier --follow cycle: the source
+// identity, size and parse time of info, this run's, replace theirs.
+func ExportHTMLSplitPeriods(w io.Writer, periods []SplitPeriod, info HTMLReportInfo) error {
 	td := getTemplateData()
 	values := splitTemplateValues{
 		CSS:      td.CSS,
@@ -211,6 +225,8 @@ func ExportHTMLSplit(w io.Writer, buckets []analysis.SplitBucket, info HTMLRepor
 		AppJS:    td.AppJS,
 		Periods:  periods,
 		Version:  info.Version,
+		Refresh:  info.RefreshSeconds,
+		Info:     info,
 	}
 	if err := getSplitTemplate().Execute(w, values); err != nil {
 		return fmt.Errorf("failed to execute split template: %w", err)
@@ -232,7 +248,9 @@ func SplitPeriodsJSON(buckets []analysis.SplitBucket, info HTMLReportInfo, secti
 	}
 	out := make([]periodJSON, 0, len(buckets))
 	for _, b := range buckets {
-		blob, err := compressReportJSON(b.Metrics, info, sections)
+		pinfo := info
+		pinfo.Period = &b
+		blob, err := compressReportJSON(b.Metrics, pinfo, sections)
 		if err != nil {
 			return "", err
 		}
@@ -267,6 +285,13 @@ func buildReportData(metrics analysis.AggregatedMetrics, info HTMLReportInfo, se
 		"parse_time_ms": info.ProcessTime,
 		"sections":      sections,
 	}
+	if info.RefreshSeconds > 0 {
+		data["meta"].(map[string]interface{})["refresh_seconds"] = info.RefreshSeconds
+	}
+	if p := info.Period; p != nil {
+		data["meta"].(map[string]interface{})["period_start"] = p.Start.Format("2006-01-02 15:04:05")
+		data["meta"].(map[string]interface{})["period_end"] = p.End.Format("2006-01-02 15:04:05")
+	}
 	return data
 }
 
@@ -280,17 +305,11 @@ func renderReportHTML(w io.Writer, data map[string]interface{}, version string) 
 
 	// Compress JSON with zstd using klauspost's SpeedBestCompression
 	// preset (its strongest level, not the CLI's -19).
-	var zstdBuf bytes.Buffer
-	zstdWriter, err := zstd.NewWriter(&zstdBuf, zstd.WithEncoderLevel(zstd.SpeedBestCompression))
+	enc, err := reportEncoder()
 	if err != nil {
 		return fmt.Errorf("failed to create zstd writer: %w", err)
 	}
-	if _, err := zstdWriter.Write(jsonBytes); err != nil {
-		return fmt.Errorf("failed to compress JSON: %w", err)
-	}
-	if err := zstdWriter.Close(); err != nil {
-		return fmt.Errorf("failed to close zstd writer: %w", err)
-	}
+	compressed := enc.EncodeAll(jsonBytes, nil)
 
 	td := getTemplateData()
 	values := templateValues{
@@ -299,7 +318,7 @@ func renderReportHTML(w io.Writer, data map[string]interface{}, version string) 
 		UplotJS:        td.UplotJS,
 		FzstdB64:       td.FzstdB64,
 		AppJS:          td.AppJS,
-		CompressedData: base64.URLEncoding.EncodeToString(zstdBuf.Bytes()),
+		CompressedData: base64.URLEncoding.EncodeToString(compressed),
 		Version:        version,
 	}
 	if err := getTemplate().Execute(w, values); err != nil {

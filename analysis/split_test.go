@@ -2,6 +2,7 @@ package analysis
 
 import (
 	"context"
+	"fmt"
 	"testing"
 	"time"
 
@@ -113,5 +114,69 @@ func TestAggregateMetricsBySplitOverflow(t *testing.T) {
 
 	if _, err := AggregateMetricsBySplit(context.Background(), in, time.Hour); err == nil {
 		t.Fatalf("expected overflow error for >%d periods, got nil", maxSplitBuckets)
+	}
+}
+
+// TestAggregateMetricsBySplitDayInTwoZones pins that a day written in two
+// zones is one period, starting at its own midnight: the daylight saving day
+// (CET then CEST, in a zone-aware location as on a machine in Paris, and as
+// tzdata abbreviations on a machine in UTC) and a day whose log_timezone
+// changes (UTC, then CET). Each used to give two periods with the same label,
+// one of them under a midnight an hour off.
+func TestAggregateMetricsBySplitDayInTwoZones(t *testing.T) {
+	paris, err := time.LoadLocation("Europe/Paris")
+	if err != nil {
+		t.Skip("no tzdata for Europe/Paris")
+	}
+	cet, cest := time.FixedZone("CET", 3600), time.FixedZone("CEST", 7200)
+	day := 24 * time.Hour
+	for name, c := range map[string]struct {
+		times  []time.Time
+		labels []string
+		counts []int
+		start  string
+	}{
+		"daylight saving day, machine in Paris": {
+			times:  []time.Time{time.Date(2026, 3, 29, 1, 30, 0, 0, paris), time.Date(2026, 3, 29, 3, 30, 0, 0, paris), time.Date(2026, 3, 29, 23, 0, 0, 0, paris)},
+			labels: []string{"2026-03-29"}, counts: []int{3}, start: "2026-03-29 00:00:00 CET",
+		},
+		"daylight saving day, machine in UTC": {
+			times:  []time.Time{time.Date(2026, 3, 29, 1, 30, 0, 0, cet), time.Date(2026, 3, 29, 3, 30, 0, 0, cest), time.Date(2026, 3, 29, 23, 0, 0, 0, cest)},
+			labels: []string{"2026-03-29"}, counts: []int{3}, start: "2026-03-29 00:00:00 CET",
+		},
+		"log_timezone from UTC to CET": {
+			times:  []time.Time{time.Date(2026, 12, 9, 22, 0, 0, 0, time.UTC), time.Date(2026, 12, 9, 23, 10, 0, 0, time.UTC), time.Date(2026, 12, 10, 0, 30, 0, 0, cet)},
+			labels: []string{"2026-12-09", "2026-12-10"}, counts: []int{2, 1}, start: "2026-12-09 00:00:00 UTC",
+		},
+	} {
+		t.Run(name, func(t *testing.T) {
+			in := make(chan []parser.LogEntry, 1)
+			var entries []parser.LogEntry
+			for _, ts := range c.times {
+				entries = append(entries, parser.NewLogEntry(ts, "LOG:  statement: select 1", false))
+			}
+			in <- entries
+			close(in)
+			buckets, err := AggregateMetricsBySplit(context.Background(), in, day)
+			if err != nil {
+				t.Fatal(err)
+			}
+			var labels []string
+			var counts []int
+			for _, b := range buckets {
+				labels = append(labels, b.Label)
+				counts = append(counts, b.Metrics.Global.Count)
+			}
+			if fmt.Sprint(labels) != fmt.Sprint(c.labels) || fmt.Sprint(counts) != fmt.Sprint(c.counts) {
+				t.Fatalf("periods %v with %v entries, want %v with %v", labels, counts, c.labels, c.counts)
+			}
+			if got := buckets[0].Start.Format("2006-01-02 15:04:05 MST"); got != c.start {
+				t.Errorf("first period starts %s, want %s", got, c.start)
+			}
+			s := buckets[0].Start
+			if got, want := buckets[0].End.Format("2006-01-02 15:04:05"), time.Date(s.Year(), s.Month(), s.Day()+1, 0, 0, 0, 0, time.UTC).Format("2006-01-02 15:04:05"); got != want {
+				t.Errorf("first period ends %s, want %s", got, want)
+			}
+		})
 	}
 }

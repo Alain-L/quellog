@@ -1,7 +1,7 @@
 #!/bin/bash
 # collect_run.sh <run> <outdir>
 # Pulls patroni.log and concatenated postgresql logs for pg1/pg2/pg3 of a run
-# into local files under outdir (run from dalibo-pc).
+# into local files under outdir (run from labhost).
 set -uo pipefail
 RUN="$1"
 OUT="$2"

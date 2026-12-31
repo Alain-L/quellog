@@ -52,6 +52,9 @@ func computePatroniMetrics(ctx context.Context, files []string, beginT, endT tim
 func renderPatroniDetail(ctx context.Context, filteredLogs <-chan []parser.LogEntry, startTime time.Time, totalFileSize int64, workers int, pb *progressBar, pgbr *analysis.PgBackRestAnalyzer, patroniReport *analysis.PatroniMetrics) error {
 	metrics := analysis.AggregateMetricsObserved(ctx, filteredLogs, workers, pgbr)
 	pb.Finish()
+	if ctx.Err() != nil {
+		return errInterrupted
+	}
 	if patroniReport == nil {
 		return errNoPatroni
 	}

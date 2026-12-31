@@ -64,11 +64,11 @@ const nominal = () => ({
 });
 
 test('no pgBackRest data: the section publishes the shared no-data placeholder', () => {
-    hasAll(buildPgBackRestSection({}), 'id="pgbackrest"', 'No data available', 'pgBackRest log file');
+    hasAll(buildPgBackRestSection({}), 'id="pgbackrest"', 'Nothing logged in this period', 'pgBackRest log file');
 });
 
 test('a stanza with lines_read: 0 and nothing else is filtered out', () => {
-    assert.ok(render([{ stanza: 'ghost', lines_read: 0 }]).includes('No data available'));
+    assert.ok(render([{ stanza: 'ghost', lines_read: 0 }]).includes('Nothing logged in this period'));
 });
 
 test('lines_read: 0 does not hide a stanza drawn from PostgreSQL archive_command failures', () => {

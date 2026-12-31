@@ -1,0 +1,372 @@
+2026-12-07 01:10:48,506 INFO: Using default value thread_stack_size = 524288
+2026-12-07 01:10:48,514 INFO: Patroni global thread_pool_size = 5
+2026-12-07 01:10:48,586 INFO: Selected new etcd server http://10.89.50.11:2379
+2026-12-07 01:10:48,594 INFO: No PostgreSQL configuration items changed, nothing to reload.
+2026-12-07 01:10:48,595 INFO: REST API thread_pool_size = 5
+2026-12-07 01:10:48,645 INFO: Lock owner: None; I am pg1
+2026-12-07 01:10:48,740 INFO: trying to bootstrap a new cluster
+2026-12-07 01:10:52,372 INFO: postmaster pid=47
+2026-12-07 01:10:52,673 INFO: establishing a new patroni heartbeat connection to postgres
+2026-12-07 01:10:52,679 INFO: establishing a new patroni restapi connection to postgres
+2026-12-07 01:10:53,487 INFO: running post_bootstrap
+2026-12-07 01:10:53,696 INFO: initialized a new cluster
+2026-12-07 01:10:53,788 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:11:03,843 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:11:13,904 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:11:23,847 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:11:33,836 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:11:43,841 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:11:53,836 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:12:03,742 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:12:13,742 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:12:23,742 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:12:33,742 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:12:43,844 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:12:53,837 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:13:03,836 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:13:13,841 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:13:23,841 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:13:33,836 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:13:43,835 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:13:53,841 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:14:03,835 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:14:13,839 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:14:23,845 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:14:33,845 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:14:43,840 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:14:53,839 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:15:03,835 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:15:13,856 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:15:23,848 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:15:33,836 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:15:43,850 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:15:53,839 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:16:03,842 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:16:13,846 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:16:23,837 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:16:33,834 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:16:43,847 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:16:53,848 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:17:03,843 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:17:13,842 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:17:23,840 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:17:33,840 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:17:43,842 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:17:53,844 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:18:03,845 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:18:13,839 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:18:23,841 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:18:33,835 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:18:43,841 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:18:50,948 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:18:50,951 INFO: Changed shared_preload_libraries from '' to 'auto_explain' (restart might be required)
+2026-12-07 01:18:50,951 INFO: Changed auto_explain.log_min_duration from 'None' to '250ms'
+2026-12-07 01:18:50,951 INFO: Changed auto_explain.log_analyze from 'None' to 'on'
+2026-12-07 01:18:50,951 INFO: Changed auto_explain.log_format from 'None' to 'text'
+2026-12-07 01:18:50,952 INFO: Reloading PostgreSQL configuration.
+2026-12-07 01:19:00,947 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:19:03,446 INFO: Lock owner: pg1; I am pg1
+2026-12-07 01:19:04,637 INFO: closed patroni connections to postgres
+2026-12-07 01:19:04,914 INFO: postmaster pid=461
+2026-12-07 01:19:05,542 INFO: establishing a new patroni heartbeat connection to postgres
+2026-12-07 01:19:05,548 INFO: establishing a new patroni restapi connection to postgres
+2026-12-07 01:19:06,093 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:19:16,084 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:19:26,077 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:19:36,085 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:19:45,982 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:19:55,982 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:20:05,982 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:20:15,986 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:20:26,076 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:20:36,083 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:20:46,081 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:20:56,129 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:21:06,077 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:21:16,081 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:21:26,076 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:21:36,080 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:21:46,080 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:21:56,079 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:22:06,077 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:22:16,080 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:22:26,079 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:22:36,079 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:22:46,076 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:22:56,076 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:23:06,077 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:23:16,077 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:23:26,093 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:23:39,204 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:23:46,077 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:23:56,081 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:24:06,076 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:24:16,077 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:24:26,077 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:24:36,077 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:24:46,077 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:24:56,072 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:25:06,081 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:25:16,081 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:25:26,082 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:25:36,082 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:25:46,077 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:25:56,131 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:26:06,076 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:26:16,080 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:26:20,695 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:26:20,698 INFO: Changed auto_explain.log_format from 'text' to 'json'
+2026-12-07 01:26:20,699 INFO: Reloading PostgreSQL configuration.
+2026-12-07 01:26:30,701 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:26:40,701 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:26:50,698 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:27:00,711 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:27:10,701 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:27:20,693 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:27:30,700 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:27:40,692 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:27:50,700 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:28:00,697 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:28:10,709 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:28:20,699 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:28:30,701 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:28:40,700 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:28:50,697 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:28:51,459 INFO: received switchover request with leader=pg1 candidate=pg2 scheduled_at=None
+2026-12-07 01:28:51,461 INFO: Got response from pg2 http://10.89.50.22:8008/patroni: {"state": "running", "postmaster_start_time": "2026-12-07 01:19:07.425159+00:00", "role": "replica", "server_version": 170012, "xlog": {"received_location": 922873216, "replayed_location": 922873216, "replayed_timestamp": "2026-12-07 01:28:50.577647+00:00", "paused": false}, "timeline": 1, "replication_state": "streaming", "dcs_last_seen": 1796606930, "database_system_identifier": "7716363364255993892", "patroni": {"version": "4.1.5", "scope": "shop", "name": "pg2"}}
+2026-12-07 01:28:51,607 INFO: Got response from pg2 http://10.89.50.22:8008/patroni: {"state": "running", "postmaster_start_time": "2026-12-07 01:19:07.425159+00:00", "role": "replica", "server_version": 170012, "xlog": {"received_location": 922873216, "replayed_location": 922873216, "replayed_timestamp": "2026-12-07 01:28:50.577647+00:00", "paused": false}, "timeline": 1, "replication_state": "streaming", "dcs_last_seen": 1796606931, "database_system_identifier": "7716363364255993892", "patroni": {"version": "4.1.5", "scope": "shop", "name": "pg2"}}
+2026-12-07 01:28:51,511 INFO: Lock owner: pg1; I am pg1
+2026-12-07 01:28:51,651 INFO: switchover: demoting myself
+2026-12-07 01:28:51,651 INFO: Demoting self (graceful)
+2026-12-07 01:28:53,031 INFO: Leader key released
+2026-12-07 01:28:53,032 INFO: Lock owner: None; I am pg1
+2026-12-07 01:28:53,032 INFO: not healthy enough for leader race
+2026-12-07 01:28:53,032 INFO: switchover: demote in progress
+2026-12-07 01:28:53,088 INFO: Lock owner: pg2; I am pg1
+2026-12-07 01:28:53,130 INFO: switchover: demote in progress
+2026-12-07 01:28:54,283 INFO: Lock owner: pg2; I am pg1
+2026-12-07 01:28:54,326 INFO: switchover: demote in progress
+2026-12-07 01:28:54,581 INFO: Lock owner: pg2; I am pg1
+2026-12-07 01:28:54,626 INFO: switchover: demote in progress
+2026-12-07 01:28:55,033 INFO: Local timeline=1 lsn=0/38000028
+2026-12-07 01:28:55,044 INFO: primary_timeline=2
+2026-12-07 01:28:55,046 INFO: primary: history=1	0/380000A0	no recovery target specified
+2026-12-07 01:28:55,047 INFO: closed patroni connections to postgres
+2026-12-07 01:28:55,325 INFO: postmaster pid=823
+2026-12-07 01:28:55,901 INFO: establishing a new patroni heartbeat connection to postgres
+2026-12-07 01:28:55,907 INFO: establishing a new patroni restapi connection to postgres
+2026-12-07 01:28:56,448 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:29:04,672 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:29:14,677 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:29:24,676 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:29:34,679 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:29:44,681 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:29:54,677 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:30:04,675 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:30:14,678 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:30:24,673 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:30:34,673 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:30:44,682 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:30:54,679 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:31:04,735 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:31:14,679 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:31:24,721 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:31:34,673 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:31:44,685 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:31:54,676 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:32:04,677 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:32:14,678 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:32:24,683 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:32:34,678 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:32:44,673 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:32:54,674 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:33:04,686 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:33:14,681 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:33:24,679 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:33:34,676 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:33:44,690 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:33:54,677 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:34:04,673 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:34:14,677 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:34:24,679 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:34:34,672 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:34:44,676 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:34:54,680 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:35:04,677 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:35:15,179 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:35:15,434 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:35:24,674 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:35:34,680 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:35:44,679 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:35:54,671 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:36:04,679 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:36:14,719 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:36:25,182 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:36:35,126 INFO: no action. I am (pg1), a secondary, and following a leader (pg2)
+2026-12-07 01:36:44,871 INFO: Got response from pg3 http://10.89.50.23:8008/patroni: {"state": "running", "postmaster_start_time": "2026-12-07 01:19:09.939308+00:00", "role": "replica", "server_version": 170012, "xlog": {"received_location": 1163803856, "replayed_location": 1163803856, "replayed_timestamp": "2026-12-07 01:36:17.784326+00:00", "paused": false}, "timeline": 2, "replication_state": "in archive recovery", "cluster_unlocked": true, "dcs_last_seen": 1796607404, "database_system_identifier": "7716363364255993892", "patroni": {"version": "4.1.5", "scope": "shop", "name": "pg3"}}
+2026-12-07 01:36:46,869 WARNING: Request failed to pg2: GET http://10.89.50.22:8008/patroni (HTTPConnectionPool(host='10.89.50.22', port=8008): Max retries exceeded with url: /patroni (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.22', port=8008) at 0x7f739d7e69e0>, 'Connection to 10.89.50.22 timed out. (connect timeout=2)')))
+2026-12-07 01:36:47,015 INFO: promoted self to leader by acquiring session lock
+2026-12-07 01:36:47,016 INFO: Lock owner: pg1; I am pg1
+2026-12-07 01:36:47,108 INFO: updated leader lock during promote
+2026-12-07 01:36:48,209 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:36:48,380 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:36:58,374 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:37:08,373 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:37:18,376 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:37:28,379 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:37:35,356 ERROR: watchprefix failed: <Unavailable error: 'error reading from server: EOF', code: 14>
+2026-12-07 01:37:35,356 ERROR: Request to server http://10.89.50.11:2379 failed: MaxRetryError('HTTPConnectionPool(host=\'10.89.50.11\', port=2379): Max retries exceeded with url: /v3/kv/range (Caused by NewConnectionError("HTTPConnection(host=\'10.89.50.11\', port=2379): Failed to establish a new connection: [Errno 111] Connection refused"))')
+2026-12-07 01:37:35,356 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:37:35,356 INFO: Retrying on http://10.89.50.12:2379
+2026-12-07 01:37:35,357 INFO: Selected new etcd server http://10.89.50.12:2379
+2026-12-07 01:37:36,501 ERROR: watchprefix failed: <Unavailable error: 'error reading from server: EOF', code: 14>
+2026-12-07 01:37:36,501 ERROR: Request to server http://10.89.50.12:2379 failed: MaxRetryError('HTTPConnectionPool(host=\'10.89.50.12\', port=2379): Max retries exceeded with url: /v3/kv/range (Caused by NewConnectionError("HTTPConnection(host=\'10.89.50.12\', port=2379): Failed to establish a new connection: [Errno 111] Connection refused"))')
+2026-12-07 01:37:36,501 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:37:36,501 INFO: Retrying on http://10.89.50.11:2379
+2026-12-07 01:37:38,170 ERROR: Request to server http://10.89.50.11:2379 failed: MaxRetryError("HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/kv/range (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f739d4cd150>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.6666666666666667)'))")
+2026-12-07 01:37:38,170 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:37:38,170 INFO: Retrying on http://10.89.50.13:2379
+2026-12-07 01:37:38,172 INFO: Selected new etcd server http://10.89.50.13:2379
+2026-12-07 01:37:39,841 ERROR: Failed to get list of machines from http://10.89.50.12:2379/v3: MaxRetryError("HTTPConnectionPool(host='10.89.50.12', port=2379): Max retries exceeded with url: /v3/cluster/member/list (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.12', port=2379) at 0x7f739d4cce20>, 'Connection to 10.89.50.12 timed out. (connect timeout=1.6666666666666667)'))")
+2026-12-07 01:37:39,843 INFO: Lock owner: pg1; I am pg1
+2026-12-07 01:37:43,182 ERROR: Request to server http://10.89.50.13:2379 failed: ReadTimeoutError("HTTPConnectionPool(host='10.89.50.13', port=2379): Read timed out. (read timeout=3.3332112544060997)")
+2026-12-07 01:37:43,182 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:37:43,182 INFO: Retrying on http://10.89.50.12:2379
+2026-12-07 01:37:44,851 ERROR: Request to server http://10.89.50.12:2379 failed: MaxRetryError("HTTPConnectionPool(host='10.89.50.12', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.12', port=2379) at 0x7f739d787bd0>, 'Connection to 10.89.50.12 timed out. (connect timeout=1.6666666666666667)'))")
+2026-12-07 01:37:44,851 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:37:44,851 INFO: Retrying on http://10.89.50.11:2379
+2026-12-07 01:37:46,521 ERROR: Request to server http://10.89.50.11:2379 failed: MaxRetryError("HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f739d787f00>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.6666666666666667)'))")
+2026-12-07 01:37:46,521 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:37:48,490 ERROR: Request to server http://10.89.50.13:2379 failed: ReadTimeoutError("HTTPConnectionPool(host='10.89.50.13', port=2379): Read timed out. (read timeout=1.3554780674166977)")
+2026-12-07 01:37:48,491 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:37:48,491 INFO: Retrying on http://10.89.50.12:2379
+2026-12-07 01:37:49,492 ERROR: Request to server http://10.89.50.12:2379 failed: MaxRetryError("HTTPConnectionPool(host='10.89.50.12', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.12', port=2379) at 0x7f739d4cd260>, 'Connection to 10.89.50.12 timed out. (connect timeout=1.0)'))")
+2026-12-07 01:37:49,492 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:37:49,495 ERROR: Error communicating with DCS
+2026-12-07 01:37:49,495 ERROR: watchprefix failed: ProtocolError('Response ended prematurely')
+2026-12-07 01:37:49,495 INFO: demoting self because DCS is not accessible and I was a leader
+2026-12-07 01:37:49,495 INFO: Demoting self (offline)
+2026-12-07 01:37:50,516 INFO: closed patroni connections to postgres
+2026-12-07 01:37:50,792 INFO: postmaster pid=1004
+2026-12-07 01:37:51,231 INFO: establishing a new patroni heartbeat connection to postgres
+2026-12-07 01:37:51,237 INFO: establishing a new patroni restapi connection to postgres
+2026-12-07 01:37:51,820 INFO: demoted self because DCS is not accessible and I was a leader
+2026-12-07 01:37:51,821 WARNING: Loop time exceeded, rescheduling immediately.
+2026-12-07 01:37:51,822 INFO: Lock owner: pg1; I am pg1
+2026-12-07 01:37:55,157 ERROR: Request to server http://10.89.50.13:2379 failed: ReadTimeoutError("HTTPConnectionPool(host='10.89.50.13', port=2379): Read timed out. (read timeout=3.332933323302617)")
+2026-12-07 01:37:55,157 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:37:55,157 INFO: Retrying on http://10.89.50.12:2379
+2026-12-07 01:37:56,827 ERROR: Request to server http://10.89.50.12:2379 failed: MaxRetryError("HTTPConnectionPool(host='10.89.50.12', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.12', port=2379) at 0x7f739d4ccaf0>, 'Connection to 10.89.50.12 timed out. (connect timeout=1.6666666666666667)'))")
+2026-12-07 01:37:56,827 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:37:56,827 INFO: Retrying on http://10.89.50.11:2379
+2026-12-07 01:37:58,496 ERROR: Request to server http://10.89.50.11:2379 failed: MaxRetryError("HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f739d4cc9e0>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.6666666666666667)'))")
+2026-12-07 01:37:58,496 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:37:59,748 ERROR: Request to server http://10.89.50.13:2379 failed: ReadTimeoutError("HTTPConnectionPool(host='10.89.50.13', port=2379): Read timed out. (read timeout=1.0384053971696023)")
+2026-12-07 01:37:59,749 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:37:59,749 INFO: Retrying on http://10.89.50.12:2379
+2026-12-07 01:38:00,750 ERROR: Request to server http://10.89.50.12:2379 failed: MaxRetryError("HTTPConnectionPool(host='10.89.50.12', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.12', port=2379) at 0x7f739d4cc490>, 'Connection to 10.89.50.12 timed out. (connect timeout=1.0)'))")
+2026-12-07 01:38:00,750 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:00,750 INFO: Retrying on http://10.89.50.11:2379
+2026-12-07 01:38:01,752 ERROR: Request to server http://10.89.50.11:2379 failed: MaxRetryError("HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f739d4cc270>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.0)'))")
+2026-12-07 01:38:01,752 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:01,754 ERROR: Error communicating with DCS
+2026-12-07 01:38:01,754 ERROR: watchprefix failed: ProtocolError('Response ended prematurely')
+2026-12-07 01:38:01,754 INFO: DCS is not accessible
+2026-12-07 01:38:01,843 INFO: Lock owner: pg1; I am pg1
+2026-12-07 01:38:05,182 ERROR: Request to server http://10.89.50.13:2379 failed: ReadTimeoutError("HTTPConnectionPool(host='10.89.50.13', port=2379): Read timed out. (read timeout=3.3331940723195053)")
+2026-12-07 01:38:05,182 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:05,182 INFO: Retrying on http://10.89.50.12:2379
+2026-12-07 01:38:06,851 ERROR: Request to server http://10.89.50.12:2379 failed: MaxRetryError("HTTPConnectionPool(host='10.89.50.12', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.12', port=2379) at 0x7f739d4cdd00>, 'Connection to 10.89.50.12 timed out. (connect timeout=1.6666666666666667)'))")
+2026-12-07 01:38:06,851 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:06,851 INFO: Retrying on http://10.89.50.11:2379
+2026-12-07 01:38:08,521 ERROR: Request to server http://10.89.50.11:2379 failed: MaxRetryError("HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f739d4cdf20>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.6666666666666667)'))")
+2026-12-07 01:38:08,521 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:10,611 ERROR: Request to server http://10.89.50.13:2379 failed: ReadTimeoutError("HTTPConnectionPool(host='10.89.50.13', port=2379): Read timed out. (read timeout=1.2352809857111424)")
+2026-12-07 01:38:10,611 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:10,611 INFO: Retrying on http://10.89.50.12:2379
+2026-12-07 01:38:11,613 ERROR: Request to server http://10.89.50.12:2379 failed: MaxRetryError("HTTPConnectionPool(host='10.89.50.12', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.12', port=2379) at 0x7f739d4ce360>, 'Connection to 10.89.50.12 timed out. (connect timeout=1.0)'))")
+2026-12-07 01:38:11,613 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:11,615 ERROR: Error communicating with DCS
+2026-12-07 01:38:11,615 ERROR: watchprefix failed: ProtocolError('Response ended prematurely')
+2026-12-07 01:38:11,615 INFO: DCS is not accessible
+2026-12-07 01:38:11,821 INFO: Lock owner: pg1; I am pg1
+2026-12-07 01:38:15,160 ERROR: Request to server http://10.89.50.13:2379 failed: ReadTimeoutError("HTTPConnectionPool(host='10.89.50.13', port=2379): Read timed out. (read timeout=3.3331335783780864)")
+2026-12-07 01:38:15,160 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:15,160 INFO: Retrying on http://10.89.50.11:2379
+2026-12-07 01:38:16,829 ERROR: Request to server http://10.89.50.11:2379 failed: MaxRetryError("HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f739d4ce9c0>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.6666666666666667)'))")
+2026-12-07 01:38:16,829 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:16,829 INFO: Retrying on http://10.89.50.12:2379
+2026-12-07 01:38:18,497 ERROR: Request to server http://10.89.50.12:2379 failed: MaxRetryError("HTTPConnectionPool(host='10.89.50.12', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.12', port=2379) at 0x7f739d4cebe0>, 'Connection to 10.89.50.12 timed out. (connect timeout=1.6666666666666667)'))")
+2026-12-07 01:38:18,497 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:20,403 ERROR: Request to server http://10.89.50.13:2379 failed: ReadTimeoutError("HTTPConnectionPool(host='10.89.50.13', port=2379): Read timed out. (read timeout=1.4216196903726086)")
+2026-12-07 01:38:20,403 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:20,403 INFO: Retrying on http://10.89.50.11:2379
+2026-12-07 01:38:21,405 ERROR: Request to server http://10.89.50.11:2379 failed: MaxRetryError("HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f739d4cf020>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.0)'))")
+2026-12-07 01:38:21,405 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:21,407 ERROR: Error communicating with DCS
+2026-12-07 01:38:21,407 ERROR: watchprefix failed: ProtocolError('Response ended prematurely')
+2026-12-07 01:38:21,407 INFO: DCS is not accessible
+2026-12-07 01:38:21,821 INFO: Lock owner: pg1; I am pg1
+2026-12-07 01:38:25,160 ERROR: Request to server http://10.89.50.13:2379 failed: ReadTimeoutError("HTTPConnectionPool(host='10.89.50.13', port=2379): Read timed out. (read timeout=3.33246985632771)")
+2026-12-07 01:38:25,160 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:25,160 INFO: Retrying on http://10.89.50.11:2379
+2026-12-07 01:38:26,830 ERROR: Request to server http://10.89.50.11:2379 failed: MaxRetryError("HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f739d787350>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.6666666666666667)'))")
+2026-12-07 01:38:26,830 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:26,830 INFO: Retrying on http://10.89.50.12:2379
+2026-12-07 01:38:28,500 ERROR: Request to server http://10.89.50.12:2379 failed: MaxRetryError("HTTPConnectionPool(host='10.89.50.12', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.12', port=2379) at 0x7f739d787bd0>, 'Connection to 10.89.50.12 timed out. (connect timeout=1.6666666666666667)'))")
+2026-12-07 01:38:28,500 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:29,684 ERROR: Request to server http://10.89.50.13:2379 failed: ReadTimeoutError("HTTPConnectionPool(host='10.89.50.13', port=2379): Read timed out. (read timeout=1.0700884244094293)")
+2026-12-07 01:38:29,684 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:29,684 INFO: Retrying on http://10.89.50.11:2379
+2026-12-07 01:38:30,685 ERROR: Request to server http://10.89.50.11:2379 failed: MaxRetryError("HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f739d4ce690>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.0)'))")
+2026-12-07 01:38:30,685 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:30,686 INFO: Retrying on http://10.89.50.12:2379
+2026-12-07 01:38:31,687 ERROR: Request to server http://10.89.50.12:2379 failed: MaxRetryError("HTTPConnectionPool(host='10.89.50.12', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.12', port=2379) at 0x7f739d4cee00>, 'Connection to 10.89.50.12 timed out. (connect timeout=1.0)'))")
+2026-12-07 01:38:31,687 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:31,689 ERROR: Error communicating with DCS
+2026-12-07 01:38:31,689 ERROR: watchprefix failed: ProtocolError('Response ended prematurely')
+2026-12-07 01:38:31,689 INFO: DCS is not accessible
+2026-12-07 01:38:31,821 INFO: Lock owner: pg1; I am pg1
+2026-12-07 01:38:35,159 ERROR: Request to server http://10.89.50.13:2379 failed: ReadTimeoutError("HTTPConnectionPool(host='10.89.50.13', port=2379): Read timed out. (read timeout=3.3331567622565976)")
+2026-12-07 01:38:35,159 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:35,159 INFO: Retrying on http://10.89.50.12:2379
+2026-12-07 01:38:36,828 ERROR: Request to server http://10.89.50.12:2379 failed: MaxRetryError("HTTPConnectionPool(host='10.89.50.12', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.12', port=2379) at 0x7f739d4ce7a0>, 'Connection to 10.89.50.12 timed out. (connect timeout=1.6666666666666667)'))")
+2026-12-07 01:38:36,828 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:36,828 INFO: Retrying on http://10.89.50.11:2379
+2026-12-07 01:38:38,498 ERROR: Request to server http://10.89.50.11:2379 failed: MaxRetryError("HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f739d4cc380>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.6666666666666667)'))")
+2026-12-07 01:38:38,498 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:40,608 ERROR: Request to server http://10.89.50.13:2379 failed: ReadTimeoutError("HTTPConnectionPool(host='10.89.50.13', port=2379): Read timed out. (read timeout=1.216278053005226)")
+2026-12-07 01:38:40,608 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:40,608 INFO: Retrying on http://10.89.50.12:2379
+2026-12-07 01:38:41,610 ERROR: Request to server http://10.89.50.12:2379 failed: MaxRetryError("HTTPConnectionPool(host='10.89.50.12', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.12', port=2379) at 0x7f739d4cd370>, 'Connection to 10.89.50.12 timed out. (connect timeout=1.0)'))")
+2026-12-07 01:38:41,610 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:41,612 ERROR: Error communicating with DCS
+2026-12-07 01:38:41,612 ERROR: watchprefix failed: ProtocolError('Response ended prematurely')
+2026-12-07 01:38:41,612 INFO: DCS is not accessible
+2026-12-07 01:38:41,821 INFO: Lock owner: pg1; I am pg1
+2026-12-07 01:38:45,157 ERROR: Request to server http://10.89.50.13:2379 failed: ReadTimeoutError("HTTPConnectionPool(host='10.89.50.13', port=2379): Read timed out. (read timeout=3.3331729833347103)")
+2026-12-07 01:38:45,157 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:45,157 INFO: Retrying on http://10.89.50.11:2379
+2026-12-07 01:38:46,827 ERROR: Request to server http://10.89.50.11:2379 failed: MaxRetryError("HTTPConnectionPool(host='10.89.50.11', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by ConnectTimeoutError(<HTTPConnection(host='10.89.50.11', port=2379) at 0x7f739d4cd8c0>, 'Connection to 10.89.50.11 timed out. (connect timeout=1.6666666666666667)'))")
+2026-12-07 01:38:46,827 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:46,827 INFO: Retrying on http://10.89.50.12:2379
+2026-12-07 01:38:47,833 ERROR: Request to server http://10.89.50.12:2379 failed: MaxRetryError('HTTPConnectionPool(host=\'10.89.50.12\', port=2379): Max retries exceeded with url: /v3/lease/keepalive (Caused by NewConnectionError("HTTPConnection(host=\'10.89.50.12\', port=2379): Failed to establish a new connection: [Errno 111] Connection refused"))')
+2026-12-07 01:38:47,833 INFO: Reconnection allowed, looking for another server.
+2026-12-07 01:38:48,425 INFO: promoted self to leader because I had the session lock
+2026-12-07 01:38:49,619 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:38:59,569 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:39:09,577 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:39:19,576 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:39:29,569 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:39:39,571 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:39:49,573 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:39:59,569 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:40:09,569 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:40:19,575 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:40:29,570 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:40:39,569 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:40:49,569 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:40:59,573 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:41:09,474 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:41:19,565 INFO: no action. I am (pg1), the leader with the lock
+2026-12-07 01:41:29,475 INFO: no action. I am (pg1), the leader with the lock

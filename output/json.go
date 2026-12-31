@@ -34,6 +34,10 @@ type SummaryJSON struct {
 	// use, so the Events section re-scopes on the same window as every other
 	// (wall-clock-compared) section. 0 for UTC logs.
 	UTCOffsetMinutes int `json:"utc_offset_minutes"`
+	// Timezone is the zone the log writes its times in, as it writes it
+	// ("CET", "UTC", "+08", "+0545"), shown next to the report's times;
+	// "CET/CEST" for a log that crosses a daylight saving change.
+	Timezone string `json:"timezone,omitempty"`
 }
 
 type SQLPerformanceJSON struct {
@@ -2087,7 +2091,7 @@ type sectionStreamer interface {
 // ExportJSONString returns the JSON export as a string instead of printing.
 // This is useful for WASM and other contexts where stdout is not available.
 func ExportJSONString(m analysis.AggregatedMetrics, sections []string) (string, error) {
-	return ExportJSONStringWithMeta(m, nil, sections, false, nil, false)
+	return ExportJSONStringWithMeta(m, nil, nil, false, sections, false, nil, false)
 }
 
 // MetaInfo contains optional metadata about the parsing process.
@@ -2100,16 +2104,23 @@ type MetaInfo struct {
 }
 
 // ExportJSONStringWithMeta returns the JSON export with optional metadata,
-// and the "pgbackrest" key when pbr is non-empty.
+// the "pgbackrest" key when pbr is non-empty and the "pgbouncer" key when
+// pgb is. pgbOnly marks a pure pgBouncer run, as in ExportHTMLCombined.
 // Uses streaming encoder to avoid triple buffering (map + []byte + string).
 // When compact is true, outputs JSON without indentation (smaller, lower memory).
-func ExportJSONStringWithMeta(m analysis.AggregatedMetrics, pbr []analysis.PgBackRestMetrics, sections []string, full bool, meta *MetaInfo, compact bool) (string, error) {
+func ExportJSONStringWithMeta(m analysis.AggregatedMetrics, pbr []analysis.PgBackRestMetrics, pgb []analysis.PgBouncerMetrics, pgbOnly bool, sections []string, full bool, meta *MetaInfo, compact bool) (string, error) {
 	data := buildJSONData(m, sections, full)
 	if meta != nil {
 		data["meta"] = meta
 	}
 	if len(pbr) > 0 {
 		data["pgbackrest"] = pgBackRestJSONList(pbr)
+	}
+	if len(pgb) > 0 {
+		data["pgbouncer"] = pgbouncerJSON(pgb)
+	}
+	if pgbOnly {
+		data["pgbouncer_only"] = true
 	}
 
 	// Section-by-section streaming into a buffer (same path as ExportJSONCombined).
@@ -2335,9 +2346,10 @@ func buildJSONData(m analysis.AggregatedMetrics, sections []string, full bool) m
 			ConnectionCount:       m.Connections.ConnectionReceivedCount,
 			AvgConnectionsPerHour: fmt.Sprintf("%.2f", float64(m.Connections.ConnectionReceivedCount)/durationHours),
 			DisconnectionCount:    m.Connections.DisconnectionCount,
+			// Over the sessions that carried a session time, as session_stats.
 			AvgSessionTime: func() string {
-				if m.Connections.DisconnectionCount > 0 {
-					return (m.Connections.TotalSessionTime / time.Duration(m.Connections.DisconnectionCount)).String()
+				if n := m.Connections.SessionStats.Count; n > 0 {
+					return (m.Connections.TotalSessionTime / time.Duration(n)).String()
 				}
 				return ""
 			}(),
@@ -2924,7 +2936,21 @@ func convertSummary(m analysis.AggregatedMetrics) SummaryJSON {
 		WarningCount:     m.Global.WarningCount,
 		LogCount:         m.Global.LogCount,
 		UTCOffsetMinutes: offSec / 60,
+		Timezone:         logTimezone(m.Global.MinTimestamp, m.Global.MaxTimestamp),
 	}
+}
+
+// logTimezone names the zone of the log's first and last times, both when
+// a daylight saving change lies between them. Empty without entries.
+func logTimezone(first, last time.Time) string {
+	if first.IsZero() {
+		return ""
+	}
+	start, end := first.Format("MST"), last.Format("MST")
+	if last.IsZero() || end == start {
+		return start
+	}
+	return start + "/" + end
 }
 
 // convertSQLPerformance processes SQL metrics to create a JSON structure.

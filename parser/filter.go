@@ -19,6 +19,9 @@ type LogFilters struct {
 	UserFilter  []string  // whitelist of users (extracted from "user=<name>")
 	ExcludeUser []string  // blacklist of users; takes precedence over UserFilter
 	AppFilter   []string  // whitelist of application names (extracted from "app=<name>")
+	// Instants marks BeginT/EndT as instants (--last counts back from now)
+	// instead of wall-clock bounds (--begin/--end).
+	Instants bool
 }
 
 // FilterStream reads log entries from the input channel, applies filters,
@@ -52,6 +55,16 @@ func (f LogFilters) IsEmpty() bool {
 func FilterStream(ctx context.Context, in <-chan []LogEntry, out chan<- []LogEntry, filters LogFilters) {
 	defer close(out)
 
+	// held keeps, per PID, a "connection received" line dropped by an
+	// attribute filter: that line is logged before PostgreSQL knows the
+	// database, user or application (db=[unknown]), so it is judged by the
+	// session's first later line whose attribute is known. Nil when no
+	// attribute filter is set, which keeps the common path unchanged.
+	var held map[string]LogEntry
+	if len(filters.DbFilter) > 0 || len(filters.UserFilter) > 0 || len(filters.AppFilter) > 0 {
+		held = make(map[string]LogEntry)
+	}
+
 	for {
 		select {
 		case <-ctx.Done():
@@ -66,10 +79,42 @@ func FilterStream(ctx context.Context, in <-chan []LogEntry, out chan<- []LogEnt
 			// Filter in place to avoid allocating a new slice when nothing
 			// is dropped. Most batches pass filters intact in the common case.
 			kept := batch[:0]
-			for _, e := range batch {
-				if PassesFilters(e, filters) {
+			copied := false
+			for i, e := range batch {
+				pass, unknown := filterVerdict(e, filters)
+				if pass {
+					if held == nil || e.PID == "" {
+						kept = append(kept, e)
+						continue
+					}
+					if h, ok := held[e.PID]; ok {
+						// The session passes: release its connection
+						// line ahead of it. Two writes at one read would
+						// overrun the unread entries, so move kept out
+						// of the batch first if it has caught up.
+						delete(held, e.PID)
+						if !copied && len(kept) >= i {
+							kept = append(getBatch(), kept...)
+							copied = true
+						}
+						kept = append(kept, h)
+					}
 					kept = append(kept, e)
+				} else if held != nil && e.PID != "" {
+					if unknown {
+						// Hold the connection line; other lines of a
+						// session not yet identified leave it waiting.
+						if strings.Contains(e.Message, "connection received") {
+							held[e.PID] = e
+						}
+					} else if len(held) > 0 {
+						// The session is known and filtered out.
+						delete(held, e.PID)
+					}
 				}
+			}
+			if copied {
+				PutBatch(batch)
 			}
 			if len(kept) == 0 {
 				// Whole batch filtered out — return its backing storage to
@@ -91,24 +136,43 @@ func FilterStream(ctx context.Context, in <-chan []LogEntry, out chan<- []LogEnt
 // PassesFilters checks if a log entry matches all filter criteria.
 // Returns true if the entry should be included in the output.
 func PassesFilters(entry LogEntry, filters LogFilters) bool {
+	pass, _ := filterVerdict(entry, filters)
+	return pass
+}
+
+// filterVerdict is PassesFilters, also telling whether a dropped entry
+// failed only for lack of a database, user or application value
+// ("[unknown]" before authentication, or empty): a later line of the same
+// session may still match.
+func filterVerdict(entry LogEntry, filters LogFilters) (pass, unknown bool) {
 	if entry.FromPgBackRest {
 		// The pgBackRest observer applies the time window itself, to
 		// record that it cut the history; the other filters mean nothing
 		// for pgBackRest.
-		return true
+		return true, false
 	}
 	// Time range filters. --begin/--end are wall-clock bounds: "09:00" means
 	// the instant the log clock reads 09:00, independent of the log's or the
 	// machine's timezone. BeginT/EndT are stored pre-projected onto that civil
 	// timeline (see buildLogFilters), so project the entry the same way before
-	// comparing. Skipped entirely when no time bound is set (the common path).
+	// comparing. --last bounds are instants, compared as such: the log and
+	// the machine may not share a zone. An entry written without a zone has
+	// no instant to compare: its clock is taken as the machine's, and the
+	// bounds are read on that clock. Skipped entirely when no time bound
+	// is set (the common path).
 	if !filters.BeginT.IsZero() || !filters.EndT.IsZero() {
-		wall := WallClock(entry.Timestamp)
-		if !filters.BeginT.IsZero() && wall.Before(filters.BeginT) {
-			return false
+		ts := entry.Timestamp
+		begin, end := filters.BeginT, filters.EndT
+		if !filters.Instants {
+			ts = WallClock(ts)
+		} else if ts.Location() == noZone {
+			begin, end = WallClock(begin.Local()), WallClock(end.Local())
 		}
-		if !filters.EndT.IsZero() && wall.After(filters.EndT) {
-			return false
+		if !begin.IsZero() && ts.Before(begin) {
+			return false, false
+		}
+		if !end.IsZero() && ts.After(end) {
+			return false, false
 		}
 	}
 
@@ -116,7 +180,7 @@ func PassesFilters(entry LogEntry, filters LogFilters) bool {
 	if len(filters.DbFilter) > 0 {
 		dbName := extractValue(entry.Message, "db=")
 		if dbName == "" || !contains(filters.DbFilter, dbName) {
-			return false
+			return false, dbName == ""
 		}
 	}
 
@@ -124,7 +188,7 @@ func PassesFilters(entry LogEntry, filters LogFilters) bool {
 	if len(filters.ExcludeUser) > 0 {
 		userName := extractValue(entry.Message, "user=")
 		if contains(filters.ExcludeUser, userName) {
-			return false
+			return false, false
 		}
 	}
 
@@ -132,7 +196,7 @@ func PassesFilters(entry LogEntry, filters LogFilters) bool {
 	if len(filters.UserFilter) > 0 {
 		userName := extractValue(entry.Message, "user=")
 		if userName == "" || !contains(filters.UserFilter, userName) {
-			return false
+			return false, userName == ""
 		}
 	}
 
@@ -140,11 +204,11 @@ func PassesFilters(entry LogEntry, filters LogFilters) bool {
 	if len(filters.AppFilter) > 0 {
 		appName := extractValue(entry.Message, "app=")
 		if appName == "" || !contains(filters.AppFilter, appName) {
-			return false
+			return false, appName == ""
 		}
 	}
 
-	return true
+	return true, false
 }
 
 // extractValue extracts the value following a key in the format "key=value".
@@ -169,15 +233,15 @@ func extractValue(line, key string) string {
 	// Extract text after the key
 	rest := line[idx+len(key):]
 
-	// When fields are comma-separated (comma before key), skip space as separator
+	// When fields are comma-separated (comma before key), skip space as separator.
+	// One pass to the first separator: a search per separator would scan the
+	// rest of the message for each one that does not occur.
 	commaSep := idx > 0 && line[idx-1] == ','
 	endPos := len(rest)
-	for _, sep := range []rune{' ', ',', '[', ']', '(', ')'} {
-		if sep == ' ' && commaSep {
-			continue
-		}
-		if pos := strings.IndexRune(rest, sep); pos != -1 && pos < endPos {
-			endPos = pos
+	for i := 0; i < len(rest); i++ {
+		if c := rest[i]; valueSeparator[c] && !(c == ' ' && commaSep) {
+			endPos = i
+			break
 		}
 	}
 	if commaSep {
@@ -193,6 +257,9 @@ func extractValue(line, key string) string {
 	value = strings.Trim(value, `"'`)
 	return value
 }
+
+// valueSeparator marks the bytes that end a value in extractValue.
+var valueSeparator = [256]bool{' ': true, ',': true, '[': true, ']': true, '(': true, ')': true}
 
 // findSeverityMarker returns the position of the first PostgreSQL severity
 // marker (" LOG:", " ERROR:", etc.) in s, or -1 if not found.

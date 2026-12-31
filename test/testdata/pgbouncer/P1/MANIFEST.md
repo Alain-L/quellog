@@ -1,6 +1,6 @@
 # Run P1 -- one pooler, full story
 
-Captured 2026-09-25 on lab machine `dalibo-pc` (Debian 13, podman 5.4.2 rootless).
+Captured 2026-09-25 on lab machine `labhost` (Debian 13, podman 5.4.2 rootless).
 All timestamps below are UTC, taken with `date -u +%FT%T.%3NZ` on the lab machine
 immediately before/after each action. Full raw orchestration log with every
 timestamp: `MANIFEST_timeline.log` (produced by `_lab/run_p1.sh`, which is the exact

@@ -330,7 +330,7 @@ test('a backend error is not proof that clients were served', () => {
     // The block still appears, still names the setting that governs it:
     // the absence is stated, not explained away and not accused.
     assert.ok(
-        html.includes('No data available') && html.includes('log_connections = 1'),
+        html.includes('Nothing logged in this period') && html.includes('log_connections = 1'),
         'the empty block should still name the setting that governs it',
     );
 });

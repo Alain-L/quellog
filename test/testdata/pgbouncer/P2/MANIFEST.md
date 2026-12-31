@@ -1,6 +1,6 @@
 # Run P2 -- two poolers in front of one PostgreSQL
 
-Captured 2026-09-25 on lab machine `dalibo-pc`. All timestamps UTC. Full
+Captured 2026-09-25 on lab machine `labhost`. All timestamps UTC. Full
 orchestration log: `MANIFEST_timeline.log` (produced by `_lab/run_p2.sh`).
 
 ## Versions / topology

@@ -222,12 +222,14 @@ export function binTempFilesData(events, minT, maxT, interval) {
  * @param {number} minT - Range start (Unix seconds)
  * @param {number} maxT - Range end (Unix seconds)
  * @param {number} interval - Bucket width in seconds; 0 = auto
+ * @param {number} [dataEnd] - End of the log (Unix seconds): buckets past it
+ *   stay empty, the log says nothing yet there (a running day shown whole)
  * @returns {{xData: Float64Array, yData: Float64Array,
  *   yPre: Float64Array|null, median: number, buckets: number}}
  *   yData is total peak concurrency; yPre (present only when some events
  *   have pre=true) is the pre-existing-session share at that peak
  */
-export function binConcurrentSessions(events, minT, maxT, interval) {
+export function binConcurrentSessions(events, minT, maxT, interval, dataEnd = Infinity) {
     const range = maxT - minT || 1;
     const buckets = computeBuckets(range, interval);
     const bucketSize = range / buckets;
@@ -252,6 +254,7 @@ export function binConcurrentSessions(events, minT, maxT, interval) {
     for (let b = 0; b < buckets; b++) {
         const bucketStart = minT + b * bucketSize;
         const bucketEnd = minT + (b + 1) * bucketSize;
+        if (bucketStart > dataEnd) break;
         let maxTotal = currentPre + currentNew;
         let preAtPeak = currentPre, newAtPeak = currentNew;
 
@@ -315,4 +318,19 @@ export function binCheckpointsByType(typeData, minT, maxT, interval) {
     });
 
     return { xData, series, buckets };
+}
+
+/**
+ * The time span of a chart: the data's own, or exactly the period on screen
+ * when a split report sets one, so a day reads from 00:00 to 24:00, the day
+ * still running too. Data outside the period, such as a session opened the
+ * day before, does not widen it: the concurrency binning carries such a
+ * session in at the left edge (its "Pre-log" share).
+ * @param {number} minT - First data time (Unix seconds)
+ * @param {number} maxT - Last data time (Unix seconds)
+ * @param {?number[]} period - [start, end] (Unix seconds), or null
+ * @returns {number[]} [start, end]
+ */
+export function spanOfPeriod(minT, maxT, period) {
+    return period ? [period[0], period[1]] : [minT, maxT];
 }

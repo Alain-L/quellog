@@ -31,11 +31,19 @@ type SplitBucket struct {
 
 // bucketStartFor floors t to the start of its interval, aligned to the
 // timestamp's own wall clock (so 24h -> local midnight, 3h -> 00/03/06…,
-// 5m -> :00/:05/:10), independent of the machine timezone.
+// 5m -> :00/:05/:10), independent of the machine timezone. The start is that
+// wall clock time in t's location: on a daylight saving day, midnight keeps
+// the offset of midnight, not the one of t.
 func bucketStartFor(t time.Time, interval time.Duration) time.Time {
-	_, off := t.Zone()
-	o := time.Duration(off) * time.Second
-	return t.Add(o).Truncate(interval).Add(-o)
+	w := wallBucket(t, interval)
+	return time.Date(w.Year(), w.Month(), w.Day(), w.Hour(), w.Minute(), w.Second(), 0, t.Location())
+}
+
+// wallBucket is the start of t's interval on its wall clock, read as UTC. It
+// keys the periods: the entries of a day written in two zones (CET, then
+// CEST; UTC, then a new log_timezone) share their day's period.
+func wallBucket(t time.Time, interval time.Duration) time.Time {
+	return parser.WallClock(t).UTC().Truncate(interval)
 }
 
 // splitLabel renders a period's display label: a date for >= 1 day intervals,
@@ -86,7 +94,7 @@ loop:
 					continue
 				}
 				bs := bucketStartFor(e.Timestamp, interval)
-				k := bs.Unix()
+				k := wallBucket(e.Timestamp, interval).Unix()
 				if _, seen := analyzers[k]; !seen {
 					if len(analyzers) >= maxSplitBuckets {
 						overflow = true
@@ -132,10 +140,11 @@ loop:
 	buckets := make([]SplitBucket, 0, len(keys))
 	for _, k := range keys {
 		s := starts[k]
+		e := time.Unix(k, 0).UTC().Add(interval)
 		buckets = append(buckets, SplitBucket{
 			Label:   splitLabel(s, interval),
 			Start:   s,
-			End:     s.Add(interval),
+			End:     time.Date(e.Year(), e.Month(), e.Day(), e.Hour(), e.Minute(), e.Second(), 0, s.Location()),
 			Metrics: finals[k],
 		})
 	}

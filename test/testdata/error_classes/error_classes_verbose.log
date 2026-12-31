@@ -1,0 +1,36 @@
+2025-11-15 12:33:04.817 CET [45807] LOG:  received SIGHUP, reloading configuration files
+2025-11-15 12:33:04.825 CET [45807] LOG:  parameter "logging_collector" cannot be changed without restarting the server
+2025-11-15 12:33:04.825 CET [45807] LOG:  00000: parameter "log_error_verbosity" changed to "verbose"
+2025-11-15 12:33:04.825 CET [45807] LOCATION:  ProcessConfigFileInternal, guc.c:570
+2025-11-15 12:33:04.825 CET [45807] LOG:  F0000: configuration file "/opt/homebrew/var/postgresql@18/postgresql.auto.conf" contains errors; unaffected changes were applied
+2025-11-15 12:33:04.825 CET [45807] LOCATION:  ProcessConfigFileInternal, guc.c:617
+2025-11-15 12:33:10.318 CET [62747] ERROR:  42P01: relation "nonexistent_table" does not exist at character 15
+2025-11-15 12:33:10.318 CET [62747] LOCATION:  parserOpenTable, parse_relation.c:1469
+2025-11-15 12:33:10.318 CET [62747] STATEMENT:  SELECT * FROM nonexistent_table;
+2025-11-15 12:33:10.371 CET [62747] ERROR:  23505: duplicate key value violates unique constraint "test_unique_pkey"
+2025-11-15 12:33:10.371 CET [62747] DETAIL:  Key (id)=(1) already exists.
+2025-11-15 12:33:10.371 CET [62747] LOCATION:  _bt_check_unique, nbtinsert.c:673
+2025-11-15 12:33:10.371 CET [62747] STATEMENT:  INSERT INTO test_unique VALUES (1, 'Bob');
+2025-11-15 12:33:10.371 CET [62747] ERROR:  42601: syntax error at or near "SELEC" at character 1
+2025-11-15 12:33:10.371 CET [62747] LOCATION:  scanner_yyerror, scan.l:1240
+2025-11-15 12:33:10.371 CET [62747] STATEMENT:  SELEC * FROM test_unique;
+2025-11-15 12:33:10.373 CET [62747] ERROR:  22012: division by zero
+2025-11-15 12:33:10.373 CET [62747] LOCATION:  int4div, int.c:843
+2025-11-15 12:33:10.373 CET [62747] STATEMENT:  SELECT 1 / 0;
+2025-11-15 12:33:10.379 CET [62747] ERROR:  23502: null value in column "name" of relation "test_notnull" violates not-null constraint
+2025-11-15 12:33:10.379 CET [62747] DETAIL:  Failing row contains (1, null).
+2025-11-15 12:33:10.379 CET [62747] LOCATION:  ReportNotNullViolationError, execMain.c:2205
+2025-11-15 12:33:10.379 CET [62747] STATEMENT:  INSERT INTO test_notnull (id) VALUES (1);
+2025-11-15 12:33:10.379 CET [62747] ERROR:  42703: column "nonexistent_column" does not exist at character 8
+2025-11-15 12:33:10.379 CET [62747] LOCATION:  errorMissingColumn, parse_relation.c:3827
+2025-11-15 12:33:10.379 CET [62747] STATEMENT:  SELECT nonexistent_column FROM test_unique;
+2025-11-15 12:33:10.380 CET [62747] ERROR:  22P02: invalid input syntax for type integer: "123abc" at character 8
+2025-11-15 12:33:10.380 CET [62747] LOCATION:  pg_strtoint32_safe, numutils.c:618
+2025-11-15 12:33:10.380 CET [62747] STATEMENT:  SELECT '123abc'::INTEGER;
+2025-11-15 12:33:10.380 CET [62747] ERROR:  42P07: relation "test_unique" already exists
+2025-11-15 12:33:10.380 CET [62747] LOCATION:  heap_create_with_catalog, heap.c:1179
+2025-11-15 12:33:10.380 CET [62747] STATEMENT:  CREATE TABLE test_unique (id INT);
+2025-11-15 12:33:10.398 CET [62747] ERROR:  23503: insert or update on table "child_table" violates foreign key constraint "child_table_parent_id_fkey"
+2025-11-15 12:33:10.398 CET [62747] DETAIL:  Key (parent_id)=(999) is not present in table "parent_table".
+2025-11-15 12:33:10.398 CET [62747] LOCATION:  ri_ReportViolation, ri_triggers.c:2783
+2025-11-15 12:33:10.398 CET [62747] STATEMENT:  INSERT INTO child_table VALUES (1, 999);

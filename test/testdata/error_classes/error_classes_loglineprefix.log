@@ -1,0 +1,21 @@
+2025-11-15 12:36:43.337 CET [63967] 42P01 ERROR:  relation "nonexistent_table" does not exist at character 15
+2025-11-15 12:36:43.337 CET [63967] 42P01 STATEMENT:  SELECT * FROM nonexistent_table;
+2025-11-15 12:36:43.350 CET [63967] 23505 ERROR:  duplicate key value violates unique constraint "test_unique_pkey"
+2025-11-15 12:36:43.350 CET [63967] 23505 DETAIL:  Key (id)=(1) already exists.
+2025-11-15 12:36:43.350 CET [63967] 23505 STATEMENT:  INSERT INTO test_unique VALUES (1, 'Bob');
+2025-11-15 12:36:43.350 CET [63967] 42601 ERROR:  syntax error at or near "SELEC" at character 1
+2025-11-15 12:36:43.350 CET [63967] 42601 STATEMENT:  SELEC * FROM test_unique;
+2025-11-15 12:36:43.350 CET [63967] 22012 ERROR:  division by zero
+2025-11-15 12:36:43.350 CET [63967] 22012 STATEMENT:  SELECT 1 / 0;
+2025-11-15 12:36:43.356 CET [63967] 23502 ERROR:  null value in column "name" of relation "test_notnull" violates not-null constraint
+2025-11-15 12:36:43.356 CET [63967] 23502 DETAIL:  Failing row contains (1, null).
+2025-11-15 12:36:43.356 CET [63967] 23502 STATEMENT:  INSERT INTO test_notnull (id) VALUES (1);
+2025-11-15 12:36:43.356 CET [63967] 42703 ERROR:  column "nonexistent_column" does not exist at character 8
+2025-11-15 12:36:43.356 CET [63967] 42703 STATEMENT:  SELECT nonexistent_column FROM test_unique;
+2025-11-15 12:36:43.356 CET [63967] 22P02 ERROR:  invalid input syntax for type integer: "123abc" at character 8
+2025-11-15 12:36:43.356 CET [63967] 22P02 STATEMENT:  SELECT '123abc'::INTEGER;
+2025-11-15 12:36:43.357 CET [63967] 42P07 ERROR:  relation "test_unique" already exists
+2025-11-15 12:36:43.357 CET [63967] 42P07 STATEMENT:  CREATE TABLE test_unique (id INT);
+2025-11-15 12:36:43.366 CET [63967] 23503 ERROR:  insert or update on table "child_table" violates foreign key constraint "child_table_parent_id_fkey"
+2025-11-15 12:36:43.366 CET [63967] 23503 DETAIL:  Key (parent_id)=(999) is not present in table "parent_table".
+2025-11-15 12:36:43.366 CET [63967] 23503 STATEMENT:  INSERT INTO child_table VALUES (1, 999);

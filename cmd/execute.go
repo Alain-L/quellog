@@ -48,6 +48,15 @@ func executeParsing(cmd *cobra.Command, args []string) error {
 		return err
 	}
 
+	// The analysis logs through a handler that does not repeat a notice: a
+	// file's format can be detected more than once in a run (the sharding
+	// gate samples it again), and --follow reads the same files every cycle.
+	// The follow loop's own lines go through the plain logger, so each cycle
+	// still says it is done.
+	plain := slog.Default()
+	slog.SetDefault(slog.New(newOnceHandler(plain.Handler())))
+	defer slog.SetDefault(plain)
+
 	if !followFlag {
 		return runAnalysisCycle(ctx, args)
 	}
@@ -58,28 +67,44 @@ func executeParsing(cmd *cobra.Command, args []string) error {
 		slog.Info("no time filter specified for follow mode, defaulting to --last 24h")
 	}
 
-	// Follow mode implementation
-	slog.Info("entering follow mode", "interval", intervalFlag)
+	// --follow --split --last keeps the periods the log has moved past from
+	// one cycle to the next (see splitFollow).
+	if splitFlag != "" && lastFlag != "" {
+		splitState = newSplitFollow()
+		defer func() { splitState = nil }()
+	}
+
+	// Follow mode implementation.
+	plain.Info("entering follow mode", "interval", intervalFlag)
 
 	ticker := time.NewTicker(intervalFlag)
 	defer ticker.Stop()
 
-	// Run first cycle immediately. In follow mode, errors are non-fatal —
-	// log them and wait for the next tick so transient failures (file
-	// rotated, no entries in the window, disk briefly full) do not kill
-	// the long-running process.
-	if err := runAnalysisCycle(ctx, args); err != nil {
-		slog.Error("analysis cycle failed", "err", err)
+	// In follow mode, errors are non-fatal — log them and wait for the next
+	// tick so transient failures (file rotated, no entries in the window,
+	// disk briefly full) do not kill the long-running process. A cycle that
+	// succeeds says so in one line: the detection notices are not repeated.
+	runCycle := func() {
+		start := time.Now()
+		if err := runAnalysisCycle(ctx, args); err != nil {
+			// Stopping --follow in the middle of a cycle is no failure.
+			if !errors.Is(err, errInterrupted) {
+				plain.Error("analysis cycle failed", "err", err)
+			}
+			return
+		}
+		plain.Info("cycle done", "duration", time.Since(start).Round(time.Millisecond))
 	}
+
+	// Run first cycle immediately.
+	runCycle()
 
 	for {
 		select {
 		case <-ticker.C:
-			if err := runAnalysisCycle(ctx, args); err != nil {
-				slog.Error("analysis cycle failed", "err", err)
-			}
+			runCycle()
 		case <-ctx.Done():
-			slog.Info("stopping follow mode")
+			plain.Info("stopping follow mode")
 			return nil
 		}
 	}
@@ -240,11 +265,28 @@ func runAnalysisCycle(ctx context.Context, args []string) error {
 	pb.Start()
 	defer pb.Finish()
 
+	// --follow --split: read again only what may hold the running period,
+	// from its start on (see splitFollow).
+	lowerT := beginT
+	if splitState != nil {
+		interval, err := parseDuration(splitFlag)
+		if err != nil || interval <= 0 {
+			return fmt.Errorf("invalid --split interval %q (use e.g. 1d, 3h, 5m): %v", splitFlag, err)
+		}
+		allFiles = splitState.filesToRead(allFiles)
+		lowerT = splitState.lowerBound(beginT, interval)
+	}
+
 	// Launch parallel file parsing (PostgreSQL track).
 	go parseFilesAsync(ctx, allFiles, rawLogs, &parsedAny, pb, track)
+	if splitState != nil {
+		observed := make(chan []parser.LogEntry, 64)
+		go splitState.observe(rawLogs, observed)
+		rawLogs = observed
+	}
 
 	// Step 4: Apply filters (skip channel hop when no filters are active)
-	filters := buildLogFilters(beginT, endT)
+	filters := buildLogFilters(lowerT, endT)
 	var analyzeInput <-chan []parser.LogEntry
 	if filters.IsEmpty() {
 		analyzeInput = rawLogs
@@ -274,7 +316,7 @@ func runAnalysisCycle(ctx context.Context, args []string) error {
 	// stream) still produced usable entries; ParsedEntries() catches that case
 	// so we don't claim "no files could be parsed" after already emitting an
 	// analysis for the recovered data.
-	if !parsedAny.Load() && parser.ParsedEntries() == 0 && patroniReport == nil {
+	if !parsedAny.Load() && parser.ParsedEntries() == 0 && patroniReport == nil && (splitState == nil || len(splitState.closed) == 0) {
 		return fmt.Errorf("no files could be parsed: check that files exist, are readable, and in a supported format")
 	}
 	return nil
@@ -520,19 +562,27 @@ func fanInWindow(files []string, numWorkers int) int {
 
 // buildLogFilters creates a LogFilters struct from command-line flags.
 //
-// Time bounds are projected onto the wall-clock timeline so a naive
-// --begin/--end ("2026-02-04 09:00:00", no zone) and the now-relative
-// --last/--window bounds (machine-local) compare consistently against log
-// entries in any timezone. See parser.WallClock and PassesFilters.
+// See timeBounds for the time bounds.
 func buildLogFilters(beginT, endT time.Time) parser.LogFilters {
-	return parser.LogFilters{
-		BeginT:      parser.WallClock(beginT),
-		EndT:        parser.WallClock(endT),
-		DbFilter:    dbFilter,
-		UserFilter:  userFilter,
-		ExcludeUser: excludeUser,
-		AppFilter:   appFilter,
+	f := timeBounds(beginT, endT)
+	f.DbFilter = dbFilter
+	f.UserFilter = userFilter
+	f.ExcludeUser = excludeUser
+	f.AppFilter = appFilter
+	return f
+}
+
+// timeBounds holds the time window of the zoned logs (PostgreSQL,
+// pgBouncer). A naive --begin/--end ("2026-02-04 09:00:00", no zone) is
+// projected onto the wall-clock timeline, so it compares against log
+// entries in any timezone (see parser.WallClock and PassesFilters).
+// --last counts back from now, an instant: it is compared as one, so a log
+// written in another zone than the machine's keeps its whole window.
+func timeBounds(beginT, endT time.Time) parser.LogFilters {
+	if lastFlag != "" {
+		return parser.LogFilters{BeginT: beginT, EndT: endT, Instants: true}
 	}
+	return parser.LogFilters{BeginT: parser.WallClock(beginT), EndT: parser.WallClock(endT)}
 }
 
 // exportFormatCount counts how many distinct export formats are requested.
@@ -589,9 +639,6 @@ func validateFlagCombinations() error {
 	if splitFlag != "" {
 		if !htmlFlag {
 			return fmt.Errorf("--split requires --html")
-		}
-		if followFlag {
-			return fmt.Errorf("--split is not supported with --follow (it would regenerate a multi-period report every cycle)")
 		}
 		if formatCount > 1 {
 			return fmt.Errorf("--split is only supported with --html (not alongside other export formats)")
@@ -656,6 +703,9 @@ func processAndOutput(ctx context.Context, filteredLogs <-chan []parser.LogEntry
 	if len(eventDetailFlag) > 0 {
 		metrics := analysis.AggregateMetricsObserved(ctx, filteredLogs, workers, pgbr)
 		pb.Finish()
+		if ctx.Err() != nil {
+			return errInterrupted
+		}
 		processingDuration := time.Since(startTime)
 		var pbr []analysis.PgBackRestMetrics
 		if pgbr != nil && pgBackRestInScope() {
@@ -729,6 +779,9 @@ func processAndOutput(ctx context.Context, filteredLogs <-chan []parser.LogEntry
 	// would otherwise fire too late, leaving the bar stuck next to the
 	// summary line.
 	pb.Finish()
+	if ctx.Err() != nil {
+		return errInterrupted
+	}
 	processingDuration := time.Since(startTime)
 
 	// The pipeline is drained: the observer has seen every entry.
@@ -929,6 +982,8 @@ func writeHTMLReport(inputArgs []string, totalFileSize int64, processingDuration
 		ProcessTime: float64(processingDuration.Milliseconds()),
 		Format:      detectedFormat,
 		Version:     version,
+
+		RefreshSeconds: followRefreshSeconds(),
 	}
 
 	if err := write(w, reportInfo); err != nil {
@@ -962,10 +1017,13 @@ func runSplitHTML(ctx context.Context, filteredLogs <-chan []parser.LogEntry, st
 
 	buckets, err := analysis.AggregateMetricsBySplit(ctx, filteredLogs, interval)
 	pb.Finish()
+	if ctx.Err() != nil {
+		return errInterrupted
+	}
 	if err != nil {
 		return err
 	}
-	if len(buckets) == 0 {
+	if len(buckets) == 0 && (splitState == nil || len(splitState.closed) == 0) {
 		return fmt.Errorf("no timestamped log entries to split into periods")
 	}
 	processingDuration := time.Since(startTime)
@@ -987,15 +1045,24 @@ func runSplitHTML(ctx context.Context, filteredLogs <-chan []parser.LogEntry, st
 		ProcessTime: float64(processingDuration.Milliseconds()),
 		Format:      detectedFormat,
 		Version:     version,
+
+		RefreshSeconds: followRefreshSeconds(),
 	}
-	if err := output.ExportHTMLSplit(w, buckets, reportInfo, buildSectionList()); err != nil {
+	periods, err := output.CompressSplitPeriods(buckets, reportInfo, buildSectionList())
+	if err != nil {
+		return fmt.Errorf("failed to write split HTML report: %w", err)
+	}
+	if splitState != nil {
+		periods = splitState.periods(buckets, periods)
+	}
+	if err := output.ExportHTMLSplitPeriods(w, periods, reportInfo); err != nil {
 		return fmt.Errorf("failed to write split HTML report: %w", err)
 	}
 	if err := closer(); err != nil {
 		return err
 	}
 	if !followFlag {
-		fmt.Printf("Report saved to %s (%d periods)\n", outputName, len(buckets))
+		fmt.Printf("Report saved to %s (%d periods)\n", outputName, len(periods))
 	}
 	if openFlag {
 		openInBrowser(outputName)
@@ -1100,6 +1167,8 @@ func renderMultipleFormats(rw reportWriters, inputArgs []string, totalFileSize i
 			ProcessTime: float64(processingDuration.Milliseconds()),
 			Format:      detectedFormat,
 			Version:     version,
+
+			RefreshSeconds: followRefreshSeconds(),
 		}
 		if err := write("html", func(w io.Writer) error {
 			return rw.html(w, reportInfo)
@@ -1218,6 +1287,15 @@ func reportEntries(m analysis.AggregatedMetrics, pgb []analysis.PgBouncerMetrics
 	return analysis.PgBackRestLinesRead(pbr)
 }
 
+// followRefreshSeconds is the reload interval of an HTML report written by
+// --follow: the cycle interval, at least a second. 0 outside --follow.
+func followRefreshSeconds() int {
+	if !followFlag {
+		return 0
+	}
+	return max(1, int(intervalFlag.Round(time.Second)/time.Second))
+}
+
 // PrintProcessingSummary displays a summary line showing processing statistics.
 // The build version is prefixed so pasted output is self-identifying ("dev" for
 // local builds, the real tag for goreleaser builds).
@@ -1238,25 +1316,114 @@ func PrintProcessingSummary(numEntries int, duration time.Duration, fileSize int
 // Close (catching deferred errors on networked filesystems). Without this,
 // a report written to a full disk would silently truncate and quellog
 // would still exit 0.
+//
+// A regular file is written to a temporary file of the same directory that
+// the closer renames over path (over a symbolic link's target): a reader (a
+// web server serving the report, the next --follow cycle) never sees it
+// empty or half written, and a run stopped while writing leaves the
+// previous report whole. A device or a pipe (/dev/stdout, a FIFO), a report
+// in a directory where no file can be created, and one whose owner or group
+// cannot be given to its replacement, are written in place as before. The closer acts once; callers that defer it and also call it
+// get nil the second time.
 func createOutputWriter(path string) (io.Writer, func() error, error) {
 	if path == "" {
 		return os.Stdout, func() error { return nil }, nil
 	}
-	f, err := os.Create(path)
+	inPlace := func() (io.Writer, func() error, error) {
+		f, err := os.Create(path)
+		if err != nil {
+			return nil, nil, fmt.Errorf("failed to create output file %q: %w", path, err)
+		}
+		return bufferedCloser(f, path, nil)
+	}
+	// A symbolic link keeps pointing at the report: write next to its target.
+	target := path
+	if real, err := filepath.EvalSymlinks(path); err == nil {
+		target = real
+	} else if li, lerr := os.Lstat(path); lerr == nil && li.Mode()&os.ModeSymlink != 0 {
+		// A link to a report that does not exist yet: there is nothing to
+		// replace, create it through the link.
+		return inPlace()
+	}
+	fi, statErr := os.Stat(target)
+	if statErr == nil && !fi.Mode().IsRegular() {
+		return inPlace()
+	}
+	f, err := createTempBeside(target)
 	if err != nil {
+		if statErr == nil {
+			// A report the directory does not let us replace, but that we
+			// may still overwrite: write it in place, as before.
+			return inPlace()
+		}
 		return nil, nil, fmt.Errorf("failed to create output file %q: %w", path, err)
 	}
-	bw := bufio.NewWriter(f)
-	return bw, func() error {
-		if ferr := bw.Flush(); ferr != nil {
+	if statErr == nil {
+		// Keep the replaced report's owner, group and permissions, as
+		// os.Create would. An owner the system does not let us give is
+		// kept by writing in place.
+		if !keepOwner(f, fi) {
 			f.Close()
-			return fmt.Errorf("failed to write output file %q: %w", path, ferr)
+			os.Remove(f.Name())
+			return inPlace()
 		}
-		if cerr := f.Close(); cerr != nil {
-			return fmt.Errorf("failed to close output file %q: %w", path, cerr)
+		f.Chmod(fi.Mode().Perm())
+	}
+	return bufferedCloser(f, path, func() error { return os.Rename(f.Name(), target) })
+}
+
+// bufferedCloser wraps f in a bufio.Writer and returns the closer of
+// createOutputWriter: flush, sync and close f, then publish it (rename a
+// temporary file over path) when publish is set. On failure a temporary
+// file is removed.
+func bufferedCloser(f *os.File, path string, publish func() error) (io.Writer, func() error, error) {
+	bw := bufio.NewWriter(f)
+	done := false
+	return bw, func() error {
+		if done {
+			return nil
+		}
+		done = true
+		fail := func(what string, err error) error {
+			if publish != nil {
+				os.Remove(f.Name())
+			}
+			return fmt.Errorf("failed to %s output file %q: %w", what, path, err)
+		}
+		if err := bw.Flush(); err != nil {
+			f.Close()
+			return fail("write", err)
+		}
+		if publish != nil {
+			if err := f.Sync(); err != nil {
+				f.Close()
+				return fail("write", err)
+			}
+		}
+		if err := f.Close(); err != nil {
+			return fail("close", err)
+		}
+		if publish != nil {
+			if err := publish(); err != nil {
+				return fail("write", err)
+			}
 		}
 		return nil
 	}, nil
+}
+
+// createTempBeside creates a new file next to path under a name no other
+// file has, with the mode os.Create would give it (0666 less the umask):
+// a web server running under another account keeps reading the report.
+func createTempBeside(path string) (*os.File, error) {
+	dir, base := filepath.Split(path)
+	for i := 0; ; i++ {
+		name := filepath.Join(dir, "."+base+".tmp-"+strconv.Itoa(os.Getpid())+"-"+strconv.Itoa(i))
+		f, err := os.OpenFile(name, os.O_RDWR|os.O_CREATE|os.O_EXCL, 0o666)
+		if err == nil || !errors.Is(err, os.ErrExist) || i == 99 {
+			return f, err
+		}
+	}
 }
 
 // shardWorkers picks the analysis PID-shard count for an input set. It
@@ -1342,6 +1509,11 @@ func isCompressedInput(name string) bool {
 // file, so the message points at both.
 var errNoEntries = errors.New("no log entries to analyze: check that the files are readable and in a supported format, and that the filters match some entries")
 
+// errInterrupted is returned in place of a report when a signal stopped the
+// run while it read the logs: the report would hold only part of them, and
+// replace a whole one.
+var errInterrupted = errors.New("interrupted while reading the logs: no report written")
+
 // errPgBackRestOutOfScope replaces errNoEntries when pgBackRest lines were
 // read but the options leave the pgBackRest report out.
 var errPgBackRestOutOfScope = errors.New("no PostgreSQL log entries to analyze (check that the filters match some entries); the pgBackRest lines read are reported only without --dbname, --dbuser, --exclude-user, --appname or a section option")
@@ -1355,6 +1527,9 @@ func requireMetrics(ctx context.Context, filteredLogs <-chan []parser.LogEntry, 
 	// (PrintProcessingSummary, slog warnings, …) so the redrawn line
 	// doesn't clobber them.
 	pb.Finish()
+	if ctx.Err() != nil {
+		return analysis.AggregatedMetrics{}, 0, errInterrupted
+	}
 	processingDuration := time.Since(startTime)
 	if metrics.Global.Count == 0 {
 		return analysis.AggregatedMetrics{}, 0, errNoEntries

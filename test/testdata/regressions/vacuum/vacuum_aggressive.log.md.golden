@@ -10,7 +10,7 @@ This _quellog_ report summarizes **3** log entries collected between 19 Apr 2026
 
 - **Vacuum count**: 3
   - *of which aggressive*: 3
-    - *anti-wraparound*: 1
+  - *anti-wraparound*: 1
 - **Cumulated time**: 2m26s
 - **Tuples removed**: 110407
 - **Space recovered**: 7.28 MB

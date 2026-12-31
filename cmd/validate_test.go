@@ -66,7 +66,7 @@ func TestValidateFlagCombinations(t *testing.T) {
 		{"open without html", func() { openFlag = true }, true},
 		{"open with follow", func() { htmlFlag = true; openFlag = true; followFlag = true }, true},
 		{"split without html", func() { splitFlag = "1d" }, true},
-		{"split with follow", func() { htmlFlag = true; splitFlag = "1d"; followFlag = true }, true},
+		{"split with follow (a day-by-day dashboard)", func() { htmlFlag = true; splitFlag = "1d"; followFlag = true }, false},
 		{"json + json-compact", func() { jsonFlag = true; jsonCompactFlag = true }, true},
 		{"multi-format + output", func() { jsonFlag = true; htmlFlag = true; outputFlag = "x" }, true},
 		{"split + sql-detail", func() { htmlFlag = true; splitFlag = "1d"; sqlDetailFlag = []string{"q1"} }, true},

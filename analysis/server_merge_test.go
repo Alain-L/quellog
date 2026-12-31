@@ -121,7 +121,7 @@ func TestServerShardMergeParity_Synthetic(t *testing.T) {
 // TestServerShardMergeParity_Fixtures proves parity on real parsed corpora
 // that carry server-lifecycle lines; skips gracefully otherwise.
 func TestServerShardMergeParity_Fixtures(t *testing.T) {
-	fixtures := []string{"stderr.log", "test_summary.log", "sql_extended.log"}
+	fixtures := []string{"stderr.log", "sql_extended.log"}
 	checked := false
 	for _, fx := range fixtures {
 		path := filepath.Join("..", "test", "testdata", fx)

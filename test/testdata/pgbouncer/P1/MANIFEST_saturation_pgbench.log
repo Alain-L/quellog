@@ -18,7 +18,7 @@ pgbench: error: client 35 script 0 aborted in command 1 query 0: FATAL:  query_w
 pgbench: error: client 4 script 0 aborted in command 1 query 0: FATAL:  query_wait_timeout
 pgbench: error: client 36 script 0 aborted in command 1 query 0: FATAL:  query_wait_timeout
 pgbench: error: client 5 script 0 aborted in command 1 query 0: FATAL:  query_wait_timeout
-transaction type: /home/alain/pgb-lab/p1/sleep.sql
+transaction type: /home/lab/pgb-lab/p1/sleep.sql
 scaling factor: 1
 query mode: simple
 number of clients: 42

@@ -1,6 +1,8 @@
 package parser
 
 import (
+	"log/slog"
+	"strings"
 	"sync"
 	"sync/atomic"
 	"time"
@@ -24,6 +26,13 @@ func normalizeZone(t time.Time) time.Time {
 	return t
 }
 
+// noZone is the location of a timestamp written without a zone (BSD
+// syslog's "Dec 19 20:45:14"). It reads and prints as UTC, the instant the
+// reports have always given such a line, but the true instant is unknown:
+// the fields are those of the clock of the machine that wrote the log.
+// PassesFilters compares such an entry to --last on the wall clock.
+var noZone = time.FixedZone("UTC", 0)
+
 // WallClock projects a timestamp onto its own wall clock, expressed as the
 // equivalent civil instant in UTC: a value whose UTC fields read exactly what
 // the original displayed in its zone (e.g. 09:00 CET -> 09:00 UTC). This lets
@@ -42,10 +51,76 @@ func WallClock(t time.Time) time.Time {
 // All parsers should use this helper instead of time.Parse directly.
 func parseTime(layout, value string) (time.Time, error) {
 	t, err := time.Parse(layout, value)
+	if err != nil && strings.HasSuffix(layout, "MST") {
+		// "MST" reads tzdata's whole-hour numeric zones ("+08") but not
+		// the half-hour ones ("+0545", "-0330"), which "-0700" does.
+		if t2, err2 := time.Parse(strings.TrimSuffix(layout, "MST")+"-0700", value); err2 == nil {
+			t, err = t2, nil
+		}
+	}
 	if err != nil {
 		return t, err
 	}
+	// time.Parse reads an abbreviation the machine does not know with a
+	// zero offset: give it its own.
+	if name, off := t.Zone(); off == 0 && name != "" && name != "UTC" && name != "GMT" {
+		if o, ok := zoneOffset(name); ok && o != 0 {
+			t = time.Date(t.Year(), t.Month(), t.Day(), t.Hour(), t.Minute(), t.Second(), t.Nanosecond(), time.FixedZone(name, o))
+		}
+	}
 	return normalizeZone(t), nil
+}
+
+// zoneOffsets holds the abbreviations tzdata writes in a log, each with the
+// UTC offset it stands for (the daylight name carries its own), so a log
+// keeps its offset on a machine whose zone does not know them. PST is the
+// Pacific's, though the Philippines write it too.
+var zoneOffsets = map[string]int{
+	"WET": 0, "WEST": 1, "CET": 1, "CEST": 2, "EET": 2, "EEST": 3, "MSK": 3,
+	"EST": -5, "EDT": -4, "MST": -7, "MDT": -6, "PST": -8, "PDT": -7,
+	"AKST": -9, "AKDT": -8, "HST": -10, "AST": -4, "ADT": -3,
+	"BST": 1, "IDT": 3, "WAT": 1, "CAT": 2, "EAT": 3, "SAST": 2,
+	"PKT": 5, "WIB": 7, "WITA": 8, "WIT": 9, "HKT": 8, "JST": 9, "KST": 9,
+	"AWST": 8, "AEST": 10, "AEDT": 11, "NZST": 12, "NZDT": 13,
+}
+
+// halfHourZones are the abbreviations whose offset is not a whole hour,
+// in minutes.
+var halfHourZones = map[string]int{"NST": -210, "NDT": -150, "ACST": 570, "ACDT": 630}
+
+// ambiguousZones are abbreviations tzdata gives to more than one offset
+// (CST: Chicago, Shanghai, Havana; IST: India, Ireland, Israel): they stay
+// at a zero offset, with a warning.
+var ambiguousZones = map[string]bool{"CST": true, "CDT": true, "IST": true}
+
+var warnedZones sync.Map
+
+// zoneOffset returns the UTC offset, in seconds, of a zone abbreviation the
+// machine does not know: a name of zoneOffsets or a whole-hour numeric one
+// tzdata writes for many zones ("+08", "-03"). ok is false otherwise,
+// after a warning (once per name) that the times are read as UTC.
+func zoneOffset(name string) (int, bool) {
+	if h, ok := zoneOffsets[name]; ok {
+		return h * 3600, true
+	}
+	if m, ok := halfHourZones[name]; ok {
+		return m * 60, true
+	}
+	if len(name) == 3 && (name[0] == '+' || name[0] == '-') && isDigitByte(name[1]) && isDigitByte(name[2]) {
+		off := (int(name[1]-'0')*10 + int(name[2]-'0')) * 3600
+		if name[0] == '-' {
+			off = -off
+		}
+		return off, true
+	}
+	if _, warned := warnedZones.LoadOrStore(name, true); !warned {
+		why := "unknown"
+		if ambiguousZones[name] {
+			why = "ambiguous"
+		}
+		slog.Warn("time zone "+why+" to this machine; its times are read as UTC (set log_timezone to UTC or to this machine's zone)", "zone", name)
+	}
+	return 0, false
 }
 
 // zoneCache memoizes timezone-name → *time.Location resolutions for
@@ -70,6 +145,7 @@ var lastZone atomic.Pointer[zoneEntry]
 //   - the machine's local zone names (standard AND daylight) →
 //     time.Local, so time.Date resolves the per-date DST offset just
 //     like time.Parse does
+//   - an abbreviation of zoneOffsets (or numeric) → its own offset
 //   - any other abbreviation → FixedZone(name, 0), which
 //     normalizeZone then folds to UTC — same as the slow path
 func resolveZoneName(name string) *time.Location {
@@ -85,7 +161,8 @@ func resolveZoneName(name string) *time.Location {
 		if name == winter || name == summer {
 			loc = time.Local
 		} else {
-			loc = time.FixedZone(name, 0)
+			off, _ := zoneOffset(name)
+			loc = time.FixedZone(name, off)
 		}
 	}
 	zoneCache.Store(name, loc)

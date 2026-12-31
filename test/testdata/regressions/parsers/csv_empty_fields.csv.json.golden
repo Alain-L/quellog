@@ -95,7 +95,7 @@
         ],
         "top_hosts": [
           {
-            "name": "127.0.0.1:54321",
+            "name": "127.0.0.1",
             "count": 1
           }
         ]
@@ -113,7 +113,8 @@
     "panic_count": 0,
     "warning_count": 0,
     "log_count": 3,
-    "utc_offset_minutes": 0
+    "utc_offset_minutes": 0,
+    "timezone": "UTC"
   },
   "top_events": [
     {

@@ -151,7 +151,7 @@ Example:
 ## HTML report
 
 !!! tip "Demo"
-    **[Open the demo on a Patroni lab run →](https://alain-l.github.io/quellog/demo.html?demo=patroni)**: three members' Patroni and PostgreSQL logs, analyzed in your browser.
+    **[Open the demo on its Patroni section →](https://alain-l.github.io/quellog/demo.html?demo=patroni)**: a lab cluster's three members, their Patroni and PostgreSQL logs (`samples/`), analyzed in your browser.
 
 The leader lock of each member over time, the leader changes with what PostgreSQL logged around them, and the warnings and errors.
 

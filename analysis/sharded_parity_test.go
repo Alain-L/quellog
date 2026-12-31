@@ -142,7 +142,6 @@ func TestEventShardMergeParity_Fixtures(t *testing.T) {
 		"stderr.log",
 		"sql_extended.log",
 		"repro_fatal.log",
-		"test_summary.log",
 	}
 	spread := false
 	for _, fx := range fixtures {

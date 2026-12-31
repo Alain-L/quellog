@@ -110,7 +110,10 @@ var replMarkerPatterns = []struct {
 	{"terminating connection due to conflict with recovery", replMarkerConflictTerminate},
 	{"canceling statement due to conflict with recovery", replMarkerConflictCancel},
 
-	// Slot management.
+	// Slot management. PostgreSQL 13+ logs the invalidation itself as
+	// "invalidating obsolete replication slot"; "has been invalidated"
+	// is the older wording.
+	{"invalidating obsolete replication slot", replMarkerSlotInvalidated},
 	{"has been invalidated", replMarkerSlotInvalidated},
 }
 

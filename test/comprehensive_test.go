@@ -362,6 +362,41 @@ func TestComprehensiveCompression(t *testing.T) {
 		}
 	})
 
+	// Test tar archives, built here around the reference file
+	for _, name := range []string{"stderr.tar", "stderr.tgz", "stderr.tar.zst"} {
+		t.Run(name, func(t *testing.T) {
+			data := mustRead(t, baseFile)
+			archive := tempDir + "/" + name
+			if name == "stderr.tar.zst" {
+				plain := tempDir + "/plain.tar"
+				writeArchive(t, plain, []string{"stderr.log"}, [][]byte{data})
+				if err := os.WriteFile(archive, zstdBytes(t, mustRead(t, plain)), 0o644); err != nil {
+					t.Fatal(err)
+				}
+			} else {
+				writeArchive(t, archive, []string{"stderr.log"}, [][]byte{data})
+			}
+
+			cmd := exec.Command(quellogBinary, archive, "--json")
+			var stdout bytes.Buffer
+			cmd.Stdout = &stdout
+			if err := cmd.Run(); err != nil {
+				t.Fatalf("failed to run quellog on %s: %v", name, err)
+			}
+
+			var result map[string]interface{}
+			if err := json.Unmarshal(stdout.Bytes(), &result); err != nil {
+				t.Fatalf("invalid JSON from %s: %v", name, err)
+			}
+
+			metrics := extractKeyMetrics(t, result)
+			if !reflect.DeepEqual(referenceMetrics, metrics) {
+				t.Errorf("%s result differs from uncompressed:\n  uncompressed: %+v\n  %s: %+v",
+					name, referenceMetrics, name, metrics)
+			}
+		})
+	}
+
 	// Test 7z archive
 	t.Run("7z", func(t *testing.T) {
 		szFile := "testdata/stderr.7z"

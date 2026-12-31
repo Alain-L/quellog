@@ -35,7 +35,13 @@ Except in the CLI JSON/YAML of a pgBackRest-only or Patroni-only run (see
 Read by: `app.js`, `js/period-nav.js`, `js/sections/events.js`.
 `entries` (parsed log entries), `filename`, `filesize` (bytes), `format`
 (`stderr`/`csv`/`json`/`syslog`), `parse_time_ms`, `sections` (CLI section list,
-`["all"]` for a default report).
+`["all"]` for a default report). In an HTML report written by `--follow`,
+`refresh_seconds` (the cycle interval, the page reloads at it). In each period
+of a split report, `period_start`/`period_end` (the period's bounds, wall-clock
+strings `YYYY-MM-DD HH:MM:SS`), which the period's charts span. The split
+report's page also sets `window.REPORT_INFO` (`filename`, `filesize`,
+`parse_time_ms` of the run that wrote it), read over each period's own: a
+`--follow` report keeps the periods it has already computed.
 
 ### summary — always present
 Except in the CLI JSON/YAML and browser payloads of a pgBackRest-only run
@@ -49,7 +55,14 @@ rewritten by `js/report-filter.js` when a time filter is applied.
 `fatal_count`, `panic_count`, `warning_count`, `log_count`, and
 `utc_offset_minutes` (always present, int minutes east of UTC, 0 for UTC
 logs) — the time filter uses it to convert slider bounds to the epoch basis
-of `top_events[].timestamps`.
+of `top_events[].timestamps`. `timezone` (absent without entries) names the
+log's zone as the log writes it (`CET`, `UTC`, `+08`, `+0545`; `CET/CEST`
+across a daylight saving change), shown next to the time slider.
+When `log_timezone` changes in the window, `timezone` names both zones
+(`UTC/CET`) and `start_date`/`end_date` each read on the clock the log had
+then, as every display string of the report does; `utc_offset_minutes` is
+the first entry's. The text and Markdown summaries give both in the last
+entry's zone.
 
 ### events — severity distribution
 Read by: `app.js`, `js/charts.js`, `js/sections/events.js`.

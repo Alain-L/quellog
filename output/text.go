@@ -47,8 +47,9 @@ func PrintMetrics(m analysis.AggregatedMetrics, sections []string, full bool) {
 	// General summary header.
 	if has("summary") {
 		fmt.Println(bold + "\nSUMMARY\n" + reset)
-		fmt.Printf("  %-25s : %s\n", "Start date", m.Global.MinTimestamp.Format("2006-01-02 15:04:05 MST"))
-		fmt.Printf("  %-25s : %s\n", "End date", m.Global.MaxTimestamp.Format("2006-01-02 15:04:05 MST"))
+		start, end := summaryBounds(m.Global.MinTimestamp, m.Global.MaxTimestamp)
+		fmt.Printf("  %-25s : %s\n", "Start date", start.Format("2006-01-02 15:04:05 MST"))
+		fmt.Printf("  %-25s : %s\n", "End date", end.Format("2006-01-02 15:04:05 MST"))
 		fmt.Printf("  %-25s : %s\n", "Duration", duration)
 		fmt.Printf("  %-25s : %d\n", "Total entries", m.Global.Count)
 		if duration > 0 {
@@ -550,7 +551,7 @@ func PrintMetrics(m analysis.AggregatedMetrics, sections []string, full bool) {
 		}
 		if m.Connections.SessionStats.Count > 0 {
 			// Average
-			avgSessionTime := time.Duration(float64(m.Connections.TotalSessionTime) / float64(m.Connections.DisconnectionCount))
+			avgSessionTime := time.Duration(float64(m.Connections.TotalSessionTime) / float64(m.Connections.SessionStats.Count))
 			fmt.Printf("  %-25s : %s\n", "Avg session time", formatSessionDuration(avgSessionTime))
 			// Median (P²-estimated; <5% error after 50 samples)
 			fmt.Printf("  %-25s : %s\n", "Median session time", formatSessionDuration(m.Connections.SessionStats.Median))
